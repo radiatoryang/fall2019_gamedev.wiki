@@ -2,7 +2,7 @@
 - Slack: #u121-2_interdev
 
 ### DEVLOGS:
-- you can use any blogging site or service, or a personal website; you can password protect it if you want (as long as you include the password here)
+- you can use any blogging site or service (Blogger, Wordpress, Tumblr, etc.) or a personal website; you can password protect it if you want (as long as you include the password here)
 - if you don't have a blog, you can use a GitHub wiki page
     - click the green "New Page" button in the upper-right
     - title your new wiki page with your name, e.g. "Devlog: Robert"
@@ -15,4 +15,31 @@
 homework goes below here
 ***
 
-# HOMEWORK
+![doors](https://hoj.net/wp-content/uploads/2018/06/HOJ_0009_DOCK-AND-DOOR.jpg)
+
+# WEEK 1 HOMEWORK, due Sept 9
+### PREP: 
+- download and install Maya 2019 [free student edition](https://www.autodesk.com/education/free-software/maya)
+- download and install VS Code with Unity C# support [guide is here](https://docs.google.com/document/d/1l2McapbkUh0_ud3AJbGucTr2HWSDerG-BqcbSFrSyX0/edit?usp=sharing)
+### HANDOUT: complete "intro to code: variables"
+- we will go over this next week in-class, but it is NOT for a grade... it is to review code + gauge your comfort level with code
+- you can do this with a classmate, but make sure you understand each other's answers, don't just copy responses
+### DEVLOG 01: read ["the door problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/) and write 100+ words on [your devlog page](https://github.com/radiatoryang/fall2019_gamedev/wiki/#devlogs) and answer these questions:
+- Which industry role(s) sound the best and/or worst to you?
+- Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
+### IN UNITY: re-create any place in NYC with a door (your apartment, including the door? the front of the Empire State Building? etc) using 3D primitives 
+- place at least ~150 objects (cubes, cylinders, spheres, etc.) AND/OR spend at least 2-3 hours on building the scene (hint: remember to use Ctrl+D / Cmd+D to Duplicate objects!)
+- add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )
+- make a custom skybox [video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
+- add custom music (school-appropriate) [video tutorial HERE](https://www.youtube.com/watch?v=OvM5kW8PdGo)
+- import a custom font (www.dafont.com) (http://docs.unity3d.com/Manual/class-Font.html)
+- add a text label (what is this place?) using 3D Text / "Text Mesh"
+- static camera ONLY! no player controllers or input allowed!
+- build out to WebGL, upload to itch.io
+- examples: https://sushismooth.itch.io/the-met / https://connor-allen-kilpatrick.itch.io/intgamedev-room
+
+***
+paste links to your WebGL player on itch.io below here!
+***
+
+- (just write your name, and paste the itch URL... e.g.) Robert: https://radiatoryang.itch.io/shapeshit
