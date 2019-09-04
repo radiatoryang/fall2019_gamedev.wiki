@@ -21,7 +21,7 @@ homework goes below here
 ### PREP: 
 - download and install Maya 2019 [free student edition](https://www.autodesk.com/education/free-software/maya)
 - download and install VS Code with Unity C# support [guide is here](https://docs.google.com/document/d/1l2McapbkUh0_ud3AJbGucTr2HWSDerG-BqcbSFrSyX0/edit?usp=sharing)
-### HANDOUT: complete "code diagnostic"
+### HANDOUT: complete "code diagnostic" and turn-in on monday
 - answer to the best of your ability, it will NOT count against your grade in this class
 - but also, don't cheat / copy answers, or else it makes it harder for us to teach you
 ### DEVLOG 01: read ["the door problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/) and write 100+ words on [your devlog page](https://github.com/radiatoryang/fall2019_gamedev/wiki/#devlogs) and answer these questions:
