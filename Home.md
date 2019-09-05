@@ -39,7 +39,7 @@ homework goes below here
 - examples: https://sushismooth.itch.io/the-met / https://connor-allen-kilpatrick.itch.io/intgamedev-room
 
 ***
-paste links to your WebGL player on itch.io below here!
+paste links to (1) your itch.io WebGL player and (2) your devlog
 ***
 
-- (just write your name, and paste the itch URL... e.g.) Robert: https://radiatoryang.itch.io/shapeshit
+- (just write your name, and paste the itch URL... e.g.) Robert: https://radiatoryang.itch.io/shapeshit // https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Robert
