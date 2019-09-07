@@ -45,3 +45,4 @@ paste links to (1) your itch.io WebGL player and (2) your devlog
 - (just write your name, and paste the itch URL... e.g.) Robert: https://radiatoryang.itch.io/shapeshit // https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Robert
 
 George: https://jaminzabar.itch.io/the-riverside-rings // 
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
