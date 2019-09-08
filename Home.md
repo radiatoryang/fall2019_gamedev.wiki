@@ -52,3 +52,6 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
 
 Abigail: https://kirijo.itch.io/week1-hw-abigail //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
+
+Ivory: https://ivoryx.itch.io/room
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
