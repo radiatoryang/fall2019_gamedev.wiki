@@ -46,3 +46,6 @@ paste links to (1) your itch.io WebGL player and (2) your devlog
 
 George: https://jaminzabar.itch.io/the-riverside-rings // 
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
+
+Coop: https://splendid-mandax.itch.io/hobbithouses  
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
