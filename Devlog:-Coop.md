@@ -1,3 +1,6 @@
 **Week1_9.5**
 1. Which industry role(s) sound the best and/or worst to you?
+I feel like the creative designer and audio engineer are the best jobs for me. I choose the creative designer because the job sounds incredibly fun and interesting. I always have a lot of ideas but not capable of making them myself. So thinking of a great idea and handing them to someone else sounds great to me. 
+I always have great interests in audio works. Giving a game some vibe and atmosphere can all be achieved by different audio effects. And I want to be the guy to do that.
 2. Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
+QA job was kind of boring and tedious to me. _“I walked to the door. I ran to the door. I jumped at the door. I stood in the doorway until it closed. I saved and reloaded and walked to the door. I died and reloaded then walked to the door. I threw grenades at the door.”_ The job is to test the quality of a level and it ruins the fun of playing games.
