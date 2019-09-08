@@ -1,1 +1,5 @@
-Abigail Yaffe's devlog wiki page.
+# Abigail Yaffe's devlog wiki page.
+
+
+## Which industry role(s) sound the best and/or worst to you?
+Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
