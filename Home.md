@@ -51,3 +51,4 @@ Coop: https://splendid-mandax.itch.io/hobbithouses
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
 
 Abigail: https://kirijo.itch.io/week1-hw-abigail //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
