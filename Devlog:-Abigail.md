@@ -2,7 +2,7 @@
 
 ## Devlog for 9/8/2918
 ### Which industry role(s) sound the best and/or worst to you?
+So I have a lot of interests and I could see myself fitting comfortable into most roles in the industry. I'd be happy either being a creative director or an "underling," as long as I believe the creative director is doing good work. Of course it would take some time for me to get to my ideal position, which is creative director, but these other jobs are the things I think I'd have most fun doing in a meditative, service-giving way. I'm lucky to love so many parts of making games, and all of the things I've listed are things I've tried out on my own before.
 The best: art director, animator, composer, writer, gameplay programmer, level designer, creative director, UI designer
+Combat designer feels like a silly role to me, that should just go with level designer, I don't think there needs to be a specific "combat designer." It also reinforces the game industry tendency, which I admit to have fallen into myself at times, to have combat as a necessity when making games. I would hate being a QA tester, because I know that if I were one I would probably be doing it for a project I wasn't super passionate about, instead to get experience or connections or money. For core engine programmer... wow I could never do that. I'll stick to pre-made engines or working with my CS friends because like, I struggle with Unity and Gamemaker by themselves I could never do that.
 The worst: combat designer, QA tester, core engine programmer
-### Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
-asdlkgjasldkjg
