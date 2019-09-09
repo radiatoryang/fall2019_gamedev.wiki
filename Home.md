@@ -59,5 +59,5 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
 Mickey: https://mickeymouska.itch.io/the-living-room //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
 
-Sammy: https://penguincoco.itch.io/gimbels
+Sammy: https://penguincoco.itch.io/gimbels //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
