@@ -61,3 +61,6 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
 
 Sammy: https://penguincoco.itch.io/gimbels //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
+
+Frank: https://zz2194.itch.io/ginga-subway //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
