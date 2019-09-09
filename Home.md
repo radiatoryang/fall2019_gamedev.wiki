@@ -80,4 +80,4 @@ James: https://hoshikawaginza4chome.itch.io/room-1613-2-gold-st //
 Carsen: https://loch-nesrac.itch.io/courant-3d //
         https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
 
-Lianna: https://lp1826.itch.io/177a-bleecker-st // 
+Lianna: https://lp1826.itch.io/177a-bleecker-st // https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
