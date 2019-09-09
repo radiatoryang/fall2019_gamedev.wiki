@@ -83,4 +83,4 @@ Carsen: https://loch-nesrac.itch.io/courant-3d //
 Lianna: https://lp1826.itch.io/177a-bleecker-st // https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
 
 Leo: https://phive.itch.io/my-room
-https://https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo
