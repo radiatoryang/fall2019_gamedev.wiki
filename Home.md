@@ -64,3 +64,6 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 
 Frank: https://zz2194.itch.io/ginga-subway //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
+
+Ginele: https://gt1113.itch.io/dream-apartment-tour //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
