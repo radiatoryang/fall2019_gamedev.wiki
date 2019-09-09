@@ -73,3 +73,6 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
 Jacquelyn: https://jacquelynz.itch.io/washington-square-park
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
+
+James: https://hoshikawaginza4chome.itch.io/room-1613-2-gold-st //
+       https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
