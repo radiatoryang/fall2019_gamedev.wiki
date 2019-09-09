@@ -70,3 +70,6 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 
 Adam: https://adamax.itch.io/guggenheim
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
+
+Jacquelyn: https://jacquelynz.itch.io/washington-square-park
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
