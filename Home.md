@@ -67,3 +67,6 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
 Ginele: https://gt1113.itch.io/dream-apartment-tour //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
+
+Adam: https://adamax.itch.io/guggenheim
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
