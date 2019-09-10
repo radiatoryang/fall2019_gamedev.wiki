@@ -17,7 +17,7 @@ homework goes below here
 
 ![treasuremap](https://previews.123rf.com/images/milannea/milannea1504/milannea150400010/39371282-illustrated-pirate-treasure-map.jpg)
 
-# WEEK 2 HOMEWORK, due Sept 18
+# WEEK 2 HOMEWORK, due Sept 16
 
 ## devlog: watch [“3D Graphics: Crash Course CS #27”](https://youtube.com/watch?v=TEAtmCYYKZA)
 write 100+ words total, answering the following:
