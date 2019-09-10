@@ -19,14 +19,16 @@ homework goes below here
 
 # WEEK 2 HOMEWORK, due Sept 16
 
-## devlog: watch [“3D Graphics: Crash Course CS #27”](https://youtube.com/watch?v=TEAtmCYYKZA)
+## devlog 2: watch [“3D Graphics: Crash Course CS #27”](https://youtube.com/watch?v=TEAtmCYYKZA)
 write 100+ words total, answering the following:
 - Why do we rely on triangles instead of quads (squares) in 3D graphics?
 - What’s the difference between Painter’s Algorithm vs Z-Buffer?
 - What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
 - Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 
-## complete the *vector math handout* (try your best, I only log whether you completed it) and we'll go over it in class on Monday
+## complete the *vector math handout* 
+- (try your best, I only log whether you completed it)
+- we'll go over it in class on Monday
 
 ## develop: a small 2-3 minute "treasure hunt" game prototype
 - **follow the instructions here:** https://github.com/radiatoryang/fall2019_gamedev/wiki/LAB:-Treasure-Hunt
