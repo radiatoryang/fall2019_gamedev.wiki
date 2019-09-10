@@ -15,6 +15,48 @@
 homework goes below here
 ***
 
+![treasuremap](https://previews.123rf.com/images/milannea/milannea1504/milannea150400010/39371282-illustrated-pirate-treasure-map.jpg)
+
+# WEEK 2 HOMEWORK, due Sept 18
+
+## devlog: watch [“3D Graphics: Crash Course CS #27”](https://youtube.com/watch?v=TEAtmCYYKZA)
+write 100+ words total, answering the following:
+- Why do we rely on triangles instead of quads (squares) in 3D graphics?
+- What’s the difference between Painter’s Algorithm vs Z-Buffer?
+- What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
+- Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+
+## complete the *vector math handout* (try your best, I only log whether you completed it) and we'll go over it in class on Monday
+
+## develop: a small 2-3 minute "treasure hunt" game prototype
+- **follow the instructions here:** https://github.com/radiatoryang/fall2019_gamedev/wiki/LAB:-Treasure-Hunt
+- Code and tune basic keyboard movement, with text clues appearing when near landmarks (have at least 4 clues)
+- Prototype core functionality with gray cubes / sphere before art-passing in Maya
+- Spend 1-2+ hours making stuff in Maya, even if you feel like you’re bad at it, just do it anyway!
+     - Model a [“Basic Boat”](https://youtube.com/watch?v=4XknV_B9bno) in Maya (if you can make something better without a tutorial, then do that)
+     - Model at least 4 more objects in Maya: 3 landmarks and 1 "treasure" object
+- camera perspective can be 2.5D "top down" / or a "third person" mode, up to you?
+     - if you know how, you can write camera follow code... OR you can just parent the camera to your player object, that's easier
+- examples from previous semesters: 
+[Mid-Life Crisis](https://mguimaraes42.itch.io/treasure-hunt?secret=dN2RrBArpjNjIxgNv2qdaI6gUA) | [Martian Treasure Hunt](https://katesmith.itch.io/martian-treasure-hunt)
+
+***
+paste links to (1) itch.io WebGL player + (2) your devlog
+***
+
+
+
+
+
+
+
+
+
+
+
+
+***
+
 ![doors](https://hoj.net/wp-content/uploads/2018/06/HOJ_0009_DOCK-AND-DOOR.jpg)
 
 # WEEK 1 HOMEWORK, due Sept 9
