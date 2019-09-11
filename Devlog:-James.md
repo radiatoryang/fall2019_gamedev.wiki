@@ -1,7 +1,5 @@
 week 2:
 
-write 100+ words total, answering the following:
-
 Why do we rely on triangles instead of quads (squares) in 3D graphics?
 Because three points in space unambiguously define a plane.
 
