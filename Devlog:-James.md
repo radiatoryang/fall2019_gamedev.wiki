@@ -1,4 +1,5 @@
-week 2:/n
+week 2:
+
 write 100+ words total, answering the following:
 
 Why do we rely on triangles instead of quads (squares) in 3D graphics?
