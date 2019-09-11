@@ -5,3 +5,23 @@ If I'm supposed to answer by my personal romanticism, then I would say "Designer
 I’ve always been working on my own or in small groups until now (mostly on my own). It was the vibe of participation and personal expression that drove me into this industry. I’m fine with being solely a branch worker instead of drawing the frame but being the one in control of what the game’s general direction is satisfying even considering the stakes.
 
 I remember when I was taking Jesse’s Intermediate Game Design. He talked about what the game industry nowadays mostly need is actually the “Legal”, especially if you aren’t going to work in one of those leviathan companies. But who knows, usually its already likely to be too late to follow the trend when things are becoming a trend already.
+
+--
+03 Crash Course 3D Graphics Response
+Spe 11th/2019
+
+-Why do we rely on triangles instead of quads (squares) in 3D graphics?
+
+        This is because of the fact that three dots are the exact minimum number we need to define a 2D surface. 
+
+-What’s the difference between Painter’s Algorithm vs Z-Buffer?
+
+        Painter's Algorithm would Render every single polygon's every single pixel from back to front. Z-buffering instead, would first sort every pixel, making sure that only the front-most surface's (towards the camera) pixel would be rendered. (which means overlapped pixels won't be rendered at all) Generally, Z-Buffer would save more processing power when occlusion happens.
+
+-What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
+
+        It's the y-axis. Since my face isn't necessarily flat, there isn't a specific normal then. But if I have to give an estimation then I would say where my nose is pointing at.
+
+-Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+
+        For real, I've only had rough and blur knowledge on how exactly the Graphics Card works and why do we need a separate processer only for image rendering. I've never thought that the computer has to (and is able to) do sort of a raycast check for eversingle pixel of a 3d game.
