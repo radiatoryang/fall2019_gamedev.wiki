@@ -1,15 +1,22 @@
 week 2:
 
 Why do we rely on triangles instead of quads (squares) in 3D graphics?
+
 Because three points in space unambiguously define a plane.
 
+
 What’s the difference between Painter’s Algorithm vs Z-Buffer?
+
 Painter's Algorithm first sorts the polygons according to their distance, then render the polygons from the furthest to the nearest; Z-Buffer stores all the distance in each pixel, then compare the distances stored in each polygon and replace the higher distance with a lower one, finally, it renders the polygons based on the distance on each pixel.
 
+
 What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
+
 It is the 3d direction the polygon faces. It is perpendicular to my face.
 
+
 Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+
 I love the part where the video showcases the back-face culling with Rainbow Six: Siege. That makes so much sense as it reminds me of all the bugs I encountered when playing Ubisoft's games and explains many of them. Still, I have no idea why the character models can be distorted so badly sometimes in the game.
 
 
