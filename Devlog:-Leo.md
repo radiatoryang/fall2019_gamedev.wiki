@@ -1,5 +1,3 @@
-Link to My Itch.io
-
 01 Intro
 Spe 9th/2019
 
