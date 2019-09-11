@@ -15,6 +15,7 @@ Pick a part of the video where you thought either "wow that makes so much sense"
 I love the part where the video showcases the back-face culling with Rainbow Six: Siege. That makes so much sense as it reminds me of all the bugs I encountered when playing Ubisoft's games and explains many of them. Still, I have no idea why the character models can be distorted so badly sometimes in the game.
 
 
-
+----------------------
 week 1:
+
 Though the roles sound oversimplified to me and I guess they can be very different in different companies, I feel like Creative Director is my favorite. Though the names of Combat Designer and System Designer really interest me, their examples in the blog sound not that exciting. I thought a System Designer should be designing systems like designing a system based around the door mechanic in the game, but it sounds more like a numerical designer who balances the game through numbers. And the Combat Designer sounds like a level designer who, in my previous knowledge, arranges the layout of the level and the enemies. I thought this role was supposed to design the combat system, which I am very interested in. I am definitely not a programmer, and I am not very into music and making graphic assets, but I do like deciding and controlling the tone and the major systems when making a game. So I guess my ultimate goal is to be a director or something like that.
