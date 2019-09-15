@@ -8,7 +8,7 @@ The idea of being a Creative Director sounds exciting to me, even if it is a cur
 
 A non-creative role, such as legal, monetization, or usability researcher sound boring to me, as someone who wants to maximize creative input in whichever job I end up in. The roles of PR, community manager, and customer support also sound stressful to me, as I personally am not someone whose strengths lie in engaging with large numbers of other people, whether online or in person.
 
-#Devlog 2: September 16, 2019
+# Devlog 2: September 16, 2019
 
 * Why do we rely on triangles instead of quads (squares) in 3D graphics?
 * What’s the difference between Painter’s Algorithm vs Z-Buffer?
