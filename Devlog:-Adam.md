@@ -10,7 +10,7 @@ Painter's Algorithm sorts the order of polygons in the scene from farthest to ne
 
 * **What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?**
 
-The surface normal of the floor in Vector3 notation would be the Y-Axis. The surface normal of my face would be perpendicular to it.
+The surface normal of the floor in Vector3 notation would be the Y-Axis. The surface normal of my face would be whichever axis is perpendicular to it.
 
 * **Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"**
 
