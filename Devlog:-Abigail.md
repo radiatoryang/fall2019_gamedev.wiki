@@ -13,6 +13,7 @@ The "combat designer" surprises and bores me. There are level, game, and systems
 
 ## Devlog for 9/16/2019
 ### Why do we rely on triangles instead of quads (squares) in 3D graphics?
+Because a only a plane will always be made between three points on a 3D axis, triangles are safer to use. Four or more points creating a polygon may result in not being just one plane and additional math is needed to be done by the computer in order to render them properly.
 ### What’s the difference between Painter’s Algorithm vs Z-Buffer?
 ### What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
 ### Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
