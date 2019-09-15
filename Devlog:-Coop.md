@@ -1,17 +1,17 @@
 # Week2_9.15
-1. Why do we rely on triangles instead of quads (squares) in 3D graphics?
+**1. Why do we rely on triangles instead of quads (squares) in 3D graphics?**
 * Because of simplicity: three points define a plane. Three is a minimal and perfect number.
-2. What’s the difference between Painter’s Algorithm vs Z-Buffer?
+**2. What’s the difference between Painter’s Algorithm vs Z-Buffer?**
 Painter's Algorithm is to sort the distance of objects first and rendered them from the farthest. Z-Buffer is to compare every pixel's Z-Buffer without sorting the objects, and then render the picture. 
-3. What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
+**3. What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?**
 * It's the y-axis. It's perpendicular to every part of my face.
-4. Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+**4. Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"**
 * When she talked about the Z-Buffer rendering and the FPS examples, I immediately knew why it would go wrong. If two objects have the same distance, the computer cannot decide which one appears in the front. That's why sometimes the objects are flickering. And in Unity, if I put two objects in the same distance (against camera), the view in the editor may be different from actual games. 
 
 ***
 # Week1_9.5
-1. Which industry role(s) sound the best and/or worst to you?
+**1. Which industry role(s) sound the best and/or worst to you?**
 * I feel like the creative designer and audio engineer are the best jobs for me. I choose the creative designer because the job sounds incredibly fun and interesting. I always have a lot of ideas but not capable of making them myself. So thinking of a great idea and handing them to someone else sounds great to me. 
 * I always have great interests in audio works. Giving a game some vibe and atmosphere can all be achieved by different audio effects. And I want to be the guy to do that.
-2. Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
+**2. Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?**
 * QA job was kind of boring and tedious to me. _“I walked to the door. I ran to the door. I jumped at the door. I stood in the doorway until it closed. I saved and reloaded and walked to the door. I died and reloaded then walked to the door. I threw grenades at the door.”_ The job is to test the quality of a level and it ruins the fun of playing games.
