@@ -11,6 +11,12 @@ A non-creative role, such as legal, monetization, or usability researcher sound 
 # Devlog 2: September 16, 2019
 
 * Why do we rely on triangles instead of quads (squares) in 3D graphics?
+For simplicity: three points in space define a plane and are the minimum amount of points required to do so.
+
 * What’s the difference between Painter’s Algorithm vs Z-Buffer?
+Painter's Algorithm sorts the order of polygons in the scene from farthest to nearest, then fills each polygon one at a time in the same order. Z-Buffer doesn't sort any polygons; it initializes every pixel in the scene to infinity, then checks the distance of a polygon versus what is in the buffer. It records the lower of the two values, which is always the polygon's. Then it moves on to the next in the list and does the same, and whether or not this polygon's distance is farther or nearer the previous one it overlaps will determine if some of the pixels will be behind or in front.
+
 * What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
+
+
 * Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
