@@ -1,5 +1,5 @@
-**_Devlog 1:_**
-_September 9, 2019_
+# **_Devlog 1:_**
+# _September 9, 2019_
 
 **Which industry role(s) sound the best and/or worst to you?**
 
@@ -9,8 +9,8 @@ The idea of being a Creative Director sounds exciting to me, even if it is a cur
 
 A non-creative role, such as legal, monetization, or usability researcher sound boring to me, as someone who wants to maximize creative input in whichever job I end up in. The roles of PR, community manager, and customer support also sound stressful to me, as I personally am not someone whose strengths lie in engaging with large numbers of other people, whether online or in person.
 
-**_Devlog 2:_**
-_September 16, 2019_
+# **_Devlog 2:_**
+# _September 16, 2019_
 
 * Why do we rely on triangles instead of quads (squares) in 3D graphics?
 * What’s the difference between Painter’s Algorithm vs Z-Buffer?
