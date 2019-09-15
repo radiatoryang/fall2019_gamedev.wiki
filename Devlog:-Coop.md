@@ -3,6 +3,7 @@
 * Because of simplicity: three points define a plane. Three is a minimal and perfect number.
 2. What’s the difference between Painter’s Algorithm vs Z-Buffer?
 3. What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
+4. Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 
 ***
 # Week1_9.5
