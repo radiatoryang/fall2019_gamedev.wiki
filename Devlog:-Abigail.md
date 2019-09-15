@@ -9,3 +9,6 @@ The worst: combat designer, QA tester, core engine programmer
 
 ### Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
 The "combat designer" surprises and bores me. There are level, game, and systems designers already, combat is like a vestige of a game design not a core part of making any game. This like honestly pisses me off a bit, just thinking about its implications for our society and whatever. The most expensive jobs sound like the UI or lighting ones, probably jobs that require people to make specific textures, also the the core engine programmer sounds expensive to hell and back, just because like... getting someone to make your engine for you? Wow!
+
+
+##Devlog for 9/16/2019
