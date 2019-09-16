@@ -11,5 +11,5 @@ It is the simplest way to create a plane. Also, there is no other option to rend
 Painter's algorithm uses scanline to fill in polygon one at a time from the farthest to the closest. Whereas the Z-Buffer sets the background as infinite, and fill in each polygon with a number, smaller one always replace larger one to form a distance.
 **What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face? ** 
 The direction a polygon faces (forward, left, right...) is called the surface normal; thus the floor's surface normal would be upward, whereas my face's surface normal would be forward.
-Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?" ** **
+**Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?" **
 I was wondering how those crazy bugs in Zelda, CS:GO, Rainbow Six where you can indefinitely free-fall happened. Now I know they were caused by back-face culling.
