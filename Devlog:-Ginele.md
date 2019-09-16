@@ -3,3 +3,12 @@ I always develop new interests and appreciation for a variety things that have t
 
 
 
+Week 2 
+
+We use triangles for meshes rather than squares because of simplicity. It’s much easier to draw a plain through, also known as scanline rendering
+
+ painters algorithm sorts and fills objects in a specific order (farthest to closest) whereas z buffering uses memory and doesn’t need to sort objects into a specific order
+
+The surface normal of a floor would be (0, 1, 0) and the surface normal of a face is the perpendicular axis.
+
+I was really intrigued by the difference between the painters algorithm and z buffering (two terms i’ve never heard of before). To me, the painters algorithm makes more sense in a way because though I imagine it would take up more time, it ignores weird color glitches. I can understand using z buffering in a situation where a game had a certain amount of objects, but for a higher quality game I feel like it would be hard to prevent glitches from occuring. 
