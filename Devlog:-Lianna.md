@@ -1,2 +1,12 @@
 **Week 1: The Door Problem** :
      The best job seems to be the environment artist. Environment artists have the job of forming the actual world of the game, bringing it to life and fleshing it out with details taken from the story, characters, etc. to do environmental storytelling. The worst/most boring sounding job to me seems to be the CEO with its extremely lackluster and un-involved job description. Perhaps the revenue coming from the project is nice, but it seems so much more satisfying to have a more direct part in it. However, something like the Creative Director, while also in a head position, sounds much more appealing as they oversee the entire process and get/give direct feedback from everybody else.
+
+**Week 2: "3D Graphics: Crash Course CS #27"** :
+* Why do we rely on triangles instead of quads (squares) in 3D graphics?
+     Triangles are the simplest shape that can create a plane in a 3D space. A quad has one extra vertex.
+* What’s the difference between Painter’s Algorithm vs Z-Buffer?
+     Painter's Algorithm is ordering objects from farthest to nearest first and then rendering the whole object in that order. Z-Buffering doesn't need to order anything as it keeps track of the closest value for a pixel. Thus it only ever "paints" the closest picture for that pixel instead of the whole thing and having to overlap some parts.
+* What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
+     The surface normal for the floor would be (0,1,0). The surface normal of my face would be (0,0,1).
+* Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"* 
+     Something I thought made a lot of sense was how 3D objects are shaded using surface normals to see how far from a light source the area is. While it doesn't look smooth in low-poly, I thought it still looked really cool in that style. 
