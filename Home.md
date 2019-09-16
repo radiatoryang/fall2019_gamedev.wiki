@@ -1,4 +1,4 @@
-# NOTES / ANNOUNCEMENTS
+<!--# NOTES / ANNOUNCEMENTS
 - Slack: #u121-2_interdev
 
 ### DEVLOGS:
@@ -6,30 +6,13 @@
 - if you don't have a blog, you can use a GitHub wiki page
     - click the green "New Page" button in the upper-right
     - title your new wiki page with your name, e.g. "Devlog: Robert"
-    - update and maintain your wiki page, and paste a link to it for homework
+    - update and maintain your wiki page, and paste a link to it for homework-->
 
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS: 
 - [tutorial slides (NYU login required)](https://docs.google.com/presentation/d/1QftsyvJcZOqQ2Gj3yvnNYLYK0187NpRHPtRa43u12Pw/)
 
 ***
-homework goes below here
-
-Sammy: https://penguincoco.itch.io/the-great-banana-hunt // https://penguincoco.itch.io/boatsboatsboats //
-https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
-
-Carsen: https://loch-nesrac.itch.io/forest-treasure-hunt //
-https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
-
-Ginele: https://gt1113.itch.io/self-care-the-game //
-https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
-
-Ivory: https://ivoryx.itch.io/the-overlook-maze
-https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
-
-George: https://jaminzabar.itch.io/tony-bobby //
-https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
-
-
+your homework assignments will be listed below here...
 ***
 
 ![treasuremap](https://previews.123rf.com/images/milannea/milannea1504/milannea150400010/39371282-illustrated-pirate-treasure-map.jpg)
@@ -74,6 +57,22 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
 Adam: https://adamax.itch.io/body-snatched
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
+
+Sammy: https://penguincoco.itch.io/the-great-banana-hunt // https://penguincoco.itch.io/boatsboatsboats //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
+
+Carsen: https://loch-nesrac.itch.io/forest-treasure-hunt //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
+
+Ginele: https://gt1113.itch.io/self-care-the-game //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
+
+Ivory: https://ivoryx.itch.io/the-overlook-maze
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
+
+George: https://jaminzabar.itch.io/tony-bobby //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
+
 
 
 
