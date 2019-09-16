@@ -49,7 +49,8 @@ write 100+ words total, answering the following:
 ***
 paste links to (1) itch.io WebGL player + (2) your devlog
 ***
-
+Frank: https://zz2194.itch.io/canadian-robber
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
 
 
