@@ -14,7 +14,7 @@
 ***
 homework goes below here
 
-Sammy: https://penguincoco.itch.io/the-great-banana-hunt //
+Sammy: https://penguincoco.itch.io/the-great-banana-hunt // https://penguincoco.itch.io/boatsboatsboats //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 
 Carsen: https://loch-nesrac.itch.io/forest-treasure-hunt //
