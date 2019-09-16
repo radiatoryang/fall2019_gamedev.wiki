@@ -5,6 +5,33 @@
 your homework assignments will be listed below here...
 ***
 
+![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Rube_Goldberg%27s_%22Self-Operating_Napkin%22_%28cropped%29.gif)
+# WEEK 3 HOMEWORK, due Sept 23
+## devlog: “Messing Around in 3D Studio R4” https://youtube.com/watch?v=BayZZQFFO_s 
+- Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+- Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+     - bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc
+- What year is 3DS 4 from? Google / name two 3D games from that year.
+- Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
+
+## handout: "vector math"
+
+## develop: a Rube Goldberg machine with 7 phases / stages
+- follow the instructions here: https://github.com/radiatoryang/fall2019_gamedev/wiki/LAB:-Rube-Goldberg-Machine
+- it should begin when we press [SPACE]
+- you must have at least 3 camera changes, using physics triggers
+- model at least four (4) 3D objects in Maya, and at least 2 of those objects must use static no-rigidbody Mesh Colliders (e.g. a funnel, a ramp, etc)
+- there should be some kind of finale, activated by a physics trigger
+- add school-appropriate music (but OK Go is banned)
+
+***
+add links to (1) Rube Goldberg WebGL players + (2) your Devlog page below
+***
+
+
+
+
+
 ![treasuremap](https://previews.123rf.com/images/milannea/milannea1504/milannea150400010/39371282-illustrated-pirate-treasure-map.jpg)
 
 # WEEK 2 HOMEWORK, due Sept 16
