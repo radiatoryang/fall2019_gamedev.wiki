@@ -1,11 +1,11 @@
 Why do we rely on triangles instead of quads (squares) in 3D graphics?
 
--Because three point is the most efficient way to define a plane.
+- Because three point is the most efficient way to define a plane.
 
 
 What’s the difference between Painter’s Algorithm vs Z-Buffer?
 
--Painter's Algorith sorts different objects from furthest to nearest and fill them in this order whereas Z-buffer uses its memory to compare each pixels' distance with infinity, and only shows the smaller pixel.
+- Painter's Algorith sorts different objects from furthest to nearest and fill them in this order whereas Z-buffer uses its memory to compare each pixels' distance with infinity, and only shows the smaller pixel.
 
 What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
 - Surface normal is the direction the polygon on the surface of an object is facing. The surfave normal of my face is varied for different part of my face, for example, the tip of my nose's surface normal would be front, however, the surface normal of the side of my nose would be horizontal.
