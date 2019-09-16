@@ -26,6 +26,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 Ivory: https://ivoryx.itch.io/the-overlook-maze
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
 
+George: https://jaminzabar.itch.io/tony-bobby
+
 
 ***
 
