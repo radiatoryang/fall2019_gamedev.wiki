@@ -1,3 +1,5 @@
+2019-9-15
+
 Why do we rely on triangles instead of quads (squares) in 3D graphics?
 
 - Because three point is the most efficient way to define a plane.
@@ -13,7 +15,7 @@ What is the surface normal of the floor in Vector3 notation? What is the surface
 Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 - For me the most interesting part is Antialising, because I alwaying wonder why the edge of most pictures are blurry while zooming in, but not having clean edges like pixel arts. Now after watching this video, the blurry edges totally make sense to me.
 
-
+2019-9-6
 
 The Door Problem Devlog: 
 
