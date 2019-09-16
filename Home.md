@@ -55,6 +55,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 Abigail [unfinished]: https://kirijo.itch.io/treasure-hunt
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 
+Jacquelyn: https://jacquelynz.itch.io/treasure-hunt-game
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
+
 
 
 
