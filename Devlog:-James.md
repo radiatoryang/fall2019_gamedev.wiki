@@ -9,7 +9,7 @@ Painter's Algorithm first sorts the polygons according to their distance, then r
 
 
 //What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
-It is the 3d direction the polygon faces. It is perpendicular to my face.
+It is the 3d direction the polygon faces. (0,1,0); It is perpendicular to my face.
 
 
 //Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
