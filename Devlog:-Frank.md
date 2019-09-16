@@ -6,7 +6,7 @@ It appears to me that the simple formation of a door is pale, pointless, dead - 
 I believe that each individual who contributed to a collective project deserved recognition and appreciation. Does that sound familiar? Yes, I've been working in a position where like-minded people call me "Chief Inspector" - I suppose it is a small studio equivalent of "CEO". Seriously, I didn't want to be called a "CEO" over 6 people, that's a larger corporate thing - and I think this role is rather interesting and expensive. How so? Well, I have to manage people on their schedules - when-to-make-what kind of thing - as well as writing their paychecks. A smaller boat is surprisingly easy to tilt, you write and communicate in great detail to help create the ultimate agenda, and people will be happy to follow it. Not much office politics and all that shady stuff. I loved that environment.  
 # **Week2**
 **Why do we rely on triangles instead of quads (squares) in 3D graphics?**  
-It is the simplest way to create a plane. Also, there is no other option to render a plane with only 3 dots. Thus, 3 became the perfect and minimal answer for 3D graphics.
+It is the simplest way to create a plane. Also, there is no other option to render a plane with only 3 dots. Thus, 3 became the perfect and minimal answer for 3D graphics.  
 **What’s the difference between Painter’s Algorithm vs Z-Buffer?**  
 Painter's algorithm uses scanline to fill in polygon one at a time from the farthest to the closest. Whereas the Z-Buffer sets the background as infinite, and fill in each polygon with a number, smaller one always replace larger one to form a distance.  
 **What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?**  
