@@ -13,7 +13,7 @@ What is the surface normal of the floor in Vector3 notation? What is the surface
 - Surface normal is the direction the polygon on the surface of an object is facing. The surfave normal of my face is varied for different part of my face, for example, the tip of my nose's surface normal would be front, however, the surface normal of the side of my nose would be horizontal.
 
 Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
-- For me the most interesting part is Antialising, because I alwaying wonder why the edge of most pictures are blurry while zooming in, but not having clean edges like pixel arts. Now after watching this video, the blurry edges totally make sense to me.
+- For me the most interesting part is Antialising, because I alwaying wonder why the edge of most pictures are blurry while zooming in, but not having clean edges like pixel arts. Now after watching this video, the blurry edges totally make sense to me, it also helped me understand how regular scanline rendering work because it is a solution to solve the problem caused by scanline rendering.
 
 2019-9-6
 
