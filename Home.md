@@ -69,6 +69,7 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
 Mickey: https://mickeymouska.itch.io/treasure-hunt // 
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
 
+Cooper: https://splendid-mandax.itch.io/m87life //
 
 
 
