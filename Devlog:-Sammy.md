@@ -1,10 +1,14 @@
 Week 2 - "3D Graphics - Crash Course Computer Science #27"
+
 _1. Why do we rely on triangles instead of quads (squares) in 3D graphics?_
 Simplicity. Three points in space can clearly define a single plane. Squares and other shapes with more sides have multiple possible planes. 
+
 _2. What’s the difference between Painter’s Algorithm vs Z-Buffer?_
 The Painter’s Algorithm: organises and render all polygons in a scene from farthest to nearest. Alternatively, Z-Buffering is faster and keeps track of the closest distance to a polygon for every pixel on the screen. It works similarly to Scanline rendering but instead of filling in the pixels, it records the distance of the polygon with the Z-buffer distance. Furthermore, it also tests to see if a specific pixel would even be visible in the scene. 
+
 _3. What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?_
 The surface normal of the floor is the perpendicular axis: the y-axis. In Vector3 notation that would be (0, 1, 0). The surface normal of a face is the perpendicular axis. 
+
 _4. Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"_
 It took me a little while to wrap my head around Z-Buffering! I couldn't understand what it meant at first by "the closest distance to a polygon for every pixel in the scene". I wasn't sure what "a polygon" referred to (any polygon?).
 
