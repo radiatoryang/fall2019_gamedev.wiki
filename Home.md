@@ -13,6 +13,9 @@
 
 ***
 homework goes below here
+
+Sammy: https://penguincoco.itch.io/the-great-banana-hunt //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 ***
 
 ![treasuremap](https://previews.123rf.com/images/milannea/milannea1504/milannea150400010/39371282-illustrated-pirate-treasure-map.jpg)
