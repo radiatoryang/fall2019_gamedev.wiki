@@ -51,6 +51,7 @@ paste links to (1) itch.io WebGL player + (2) your devlog
 ***
 Frank: https://zz2194.itch.io/canadian-robber
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
+
 Abigail [unfinished]: https://kirijo.itch.io/treasure-hunt
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 
