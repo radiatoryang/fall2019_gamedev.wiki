@@ -22,6 +22,11 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
 
 Ginele: https://gt1113.itch.io/self-care-the-game //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
+
+Ivory: https://ivoryx.itch.io/the-overlook-maze
+
+
+
 ***
 
 ![treasuremap](https://previews.123rf.com/images/milannea/milannea1504/milannea150400010/39371282-illustrated-pirate-treasure-map.jpg)
