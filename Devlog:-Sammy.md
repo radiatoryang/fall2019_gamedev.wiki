@@ -10,7 +10,7 @@ _3. What is the surface normal of the floor in Vector3 notation? What is the sur
 The surface normal of the floor is the perpendicular axis: the y-axis. In Vector3 notation that would be (0, 1, 0). The surface normal of a face is the perpendicular axis. 
 
 _4. Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"_
-It took me a little while to wrap my head around Z-Buffering! I couldn't understand what it meant at first by "the closest distance to a polygon for every pixel in the scene". I wasn't sure what "a polygon" referred to (any polygon?).
+I didn't know there was such thing as a "Painter's Algorithm". And I'm curious about how Z-Buffering works when it comes to the "pixels that don't appear in a scene". What if the camera shifts around and a pixel that previously wasn't seen comes into view somehow? How does the algorithm deal with that? 
 
 * * * * *
 
