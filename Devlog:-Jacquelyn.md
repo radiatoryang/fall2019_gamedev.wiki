@@ -6,3 +6,15 @@ Which industry role(s) sound the best and/or worst to you?
 Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
 
 Animators and composers are hard roles since animation is really a hard one to work on and composers need to start from a completely blank page. Lighter sounds like an easy role but any roles that require a cohesive message to other roles is harder.
+
+Why do we rely on triangles instead of quads (squares) in 3D graphics?
+3 points are able to define a plane. 2 points are not able to define a plane so three is the perfect and minimal number to do 3D rendering. 
+
+What’s the difference between Painter’s Algorithm vs Z-Buffer?
+Painter's Algorithm uses scanline to paint each polygon from the furthest to the nearest, while Z-Buffer sets the background as infinity and detect the distance between each polygon and the infinite "Z-Buffer" background. Polygons with a larger number are replaced by those with a smaller number.
+
+What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
+The direction a polygon faces is the surface normal of that polygon. The surface normal of the floor should be upwards and the surface normal of my face is forward. 
+
+Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+The explanation of massive parallelization makes so much sense as it shows how CPU rending things by dividing a 3D scene in to many smaller pieces parallelly. 
