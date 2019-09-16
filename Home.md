@@ -58,8 +58,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 Jacquelyn: https://jacquelynz.itch.io/treasure-hunt-game
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
-
-
+Adam: https://adamax.itch.io/body-snatched
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
 
 
