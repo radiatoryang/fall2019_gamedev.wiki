@@ -14,7 +14,7 @@ What’s the difference between Painter’s Algorithm vs Z-Buffer?
 Painter's Algorithm uses scanline to paint each polygon from the furthest to the nearest, while Z-Buffer sets the background as infinity and detect the distance between each polygon and the infinite "Z-Buffer" background. Polygons with a larger number are replaced by those with a smaller number.
 
 What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
-The direction a polygon faces is the surface normal of that polygon. The surface normal of the floor should be upwards and the surface normal of my face is forward. 
+The direction a polygon faces is the surface normal of that polygon. The surface normal of the floor should be upwards (0,1,0) and the surface normal of my face is forward. (0,0,1) 
 
 Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 The explanation of massive parallelization makes so much sense as it shows how CPU rending things by dividing a 3D scene in to many smaller pieces parallelly. 
