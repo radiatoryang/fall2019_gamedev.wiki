@@ -2,3 +2,13 @@ Devlog 1:
 Since I started teaching myself unity doing that incredibly basic roll-a-ball tutourial I've thought that I’d be doing small indie dev stuff either solo or in a small team so, filling a lot if not all roles. Mostly making experimental art games that are wildly solipsistic for a time and if someone can find meaning in them that might resonate with them, siiiiiick. I’m tired of things being centered around white bodies and their stories but I also don’t want to be pigeon-holed as a “black developer” obviously everything I make will reflect some of that experience because it is mine, some of it will be intentional and some not. At the same time, I think the world is hot ass and I come from an organizing background and I’d love to make things that galvanize people.
 
  I’ve known the industry in large AAA studios has been trash for a very long time and if I were to be at a large studio it would be to salt and organize a union if this hypothetical studio already had a union and a healthy and equitable work environment I’d love to be a creative director, designer, level designer, gameplay programmer, producer, writer, or project manager.  The worst roles, in my opinion, would def be legal and customer support fuck talking to an incel for an hour about how he’s mad that you can’t make your character male or x female characters tits are too small.
+
+Devlog 2:
+
+We rely on triangles instead of quads because they are the simplest shapes that can clearly define a plane, there is only one answer for what a plane can be with three points, this isn’t true for quads or polygons.
+Painter’s Algorithm renders polygons from furthest to nearest. Z-Buffering doesn’t sort polygons it keeps track of the closest pixel to every polygon and initializes them to infinity. It compares the polygon distance to its buffer and if the value is lower it renders that pixel.
+No clue papa the video mentioned surface normal in passing and I never got passed algebra.
+The shit that really bugged me out wat the fact that there is a glitch called “zed fighting” and no one has ever made a game about it.
+
+
+
