@@ -17,12 +17,13 @@ I was wondering how those crazy bugs in Zelda, CS:GO, Rainbow Six where you can 
 > **ROBERT:** physics freefall bugs aren't exactly caused by backface culling though, but it's sometimes related... if you want to learn more about game physics, see: https://www.toptal.com/game/video-game-physics-part-ii-collision-detection-for-solid-objects (it's more about penetration depth / bugs with the pushback vector)
 
 # **Week3**
-Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?  
-
-Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.  
-
+**Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?**  
+To make the wireframes a visible object. Nowadays I think the render in Maya works in real-time, so we don't have to manually click "render" to manifest the object.  
+**Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.**  
+Auto Smooth in 3DS vs. Smooth in Maya, Grouping elements, Selecting either face, element, or object.  
 bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it:https://www.youtube.com/watch?v=JYTCtUn_WGc  
 
-What year is 3DS 4 from? Google / name two 3D games from that year.  
-
-Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?  
+**What year is 3DS 4 from? Google / name two 3D games from that year. ** 
+1994. Doom II. Donkey Kong Country.
+**Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?**  
+Sketch Up is a relatively intuitive 3D modeling software that was mainly used for construction and architecture. But I got to know it through the UCBerkely summer school program. It seems they want to use Sketch Up for educational proposes. I would like to use it because it is simple, but maybe for animation and video games I would rather use Blender or Maya. Max is cool but I work on both PC & Mac platform, making it difficult to port projects through different computers.
