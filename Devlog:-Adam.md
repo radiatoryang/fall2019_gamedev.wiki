@@ -1,3 +1,13 @@
+# Devlog 3: September 23, 2019
+
+* **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?**
+
+* **Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.**
+
+* **What year is 3DS 4 from? Google / name two 3D games from that year.**
+
+* **Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?**
+
 # Devlog 2: September 16, 2019
 
 * **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
