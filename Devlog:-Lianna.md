@@ -9,4 +9,6 @@
 * What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?
      The surface normal for the floor would be (0,1,0). The surface normal of my face would be (0,0,1).
 * Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"* 
-     Something I thought made a lot of sense was how 3D objects are shaded using surface normals to see how far from a light source the area is. While it doesn't look smooth in low-poly, I thought it still looked really cool in that style. 
+     Something I thought made a lot of sense was how 3D objects are shaded using surface normals to see how far from a light source the area is. While it doesn't look smooth in low-poly, I thought it still looked really cool in that style.
+
+> **ROBERT:** if you want to learn more about 3D lighting, see https://learnopengl.com/PBR/Lighting ... the basis of the surface normal lighting equation is "n dot l" (dot = dot product) 
