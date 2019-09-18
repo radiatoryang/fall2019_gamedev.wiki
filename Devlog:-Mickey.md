@@ -9,6 +9,8 @@ Week 2: </br>
 * Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 <br>The Painters Algorithm sounded cool but the Z buffet was difficult for me to understand completely. Like I said earlier too, surface normal didn't make much sense to me either. I did think that it was interesting seeing how different types of shading work in these programs, and the visuals for how triangles worked with filling in shapes was a welcome visual for understanding what she was talking about. 
 
+> **ROBERT:** images of a ZBuffer (aka depth buffer) might help you visualize how it works... white means closer, black means further (or the other way around) https://www.google.com/search?q=zbuffer&source=lnms&tbm=isch
+
 ***
 
 Week 1: </br>
