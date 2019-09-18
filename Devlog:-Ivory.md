@@ -15,6 +15,9 @@ What is the surface normal of the floor in Vector3 notation? What is the surface
 Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 - For me the most interesting part is Antialising, because I alwaying wonder why the edge of most pictures are blurry while zooming in, but not having clean edges like pixel arts. Now after watching this video, the blurry edges totally make sense to me, it also helped me understand how regular scanline rendering work because it is a solution to solve the problem caused by scanline rendering.
 
+> **ROBERT**: there's actually many types of AA too... MSAA is the common old-fashioned way (https://www.khronos.org/opengl/wiki/Multisampling) but many modern games use TAA (https://en.wikipedia.org/wiki/Temporal_anti-aliasing)
+
+
 2019-9-6
 
 The Door Problem Devlog: 
