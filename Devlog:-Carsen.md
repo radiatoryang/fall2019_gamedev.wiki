@@ -13,3 +13,5 @@ Painter's Algorithm takes the distance values of each polygon in the scene and s
 The surface normal of the floor I would think could be something like (0, 1, 0), as long as the light source is directly above the floor. As for a/my face, it seems a bit more complicated since there are so many different angles and contours to consider, but I'm just gonna simplify it and say something like (1, 0, 0)?
 
 One interesting part of the video was where they mentioned anti-aliasing. Honestly, while I knew what it was and what it does, I never really thought too much about the actual process of how the edges are smoothed out. Combined with the explanation of how scan line rendering works, it makes total sense as to how things become jagged and how it's fixed!
+
+**ROBERT: there's actually many types of AA too... MSAA is the common old-fashioned way (https://www.khronos.org/opengl/wiki/Multisampling) but many modern games use TAA (https://en.wikipedia.org/wiki/Temporal_anti-aliasing)**
