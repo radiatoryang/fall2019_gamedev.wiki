@@ -15,3 +15,14 @@ The direction a polygon faces (forward, left, right...) is called the surface no
 I was wondering how those crazy bugs in Zelda, CS:GO, Rainbow Six where you can indefinitely free-fall happened. Now I know they were caused by back-face culling.
 
 > **ROBERT:** physics freefall bugs aren't exactly caused by backface culling though, but it's sometimes related... if you want to learn more about game physics, see: https://www.toptal.com/game/video-game-physics-part-ii-collision-detection-for-solid-objects (it's more about penetration depth / bugs with the pushback vector)
+
+# **Week3**
+Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?  
+
+Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.  
+
+bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it:https://www.youtube.com/watch?v=JYTCtUn_WGc  
+
+What year is 3DS 4 from? Google / name two 3D games from that year.  
+
+Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?  
