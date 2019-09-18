@@ -16,7 +16,7 @@ The surface normal of the floor in Vector3 notation would be the Y-Axis. The sur
 
 I thought the section on wireframe rendering and the use of triangles for simplicity's sake made a lot of sense, since it seems like the most logical way to reduce processing power needed to render the object. The concept of Z-buffering was a little confusing, although I can see its purpose as a more efficient method of polygon sorting than the Painter's Algorithm.
 
-**ROBERT: images of a ZBuffer (aka depth buffer) might help you realize too... white means closer, black means further (usually) https://www.google.com/search?q=zbuffer&source=lnms&tbm=isch **
+> **ROBERT:** images of a ZBuffer (aka depth buffer) might help you realize too... white means closer, black means further (usually) https://www.google.com/search?q=zbuffer&source=lnms&tbm=isch
 
 # Devlog 1: September 9, 2019
 
