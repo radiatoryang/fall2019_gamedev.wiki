@@ -1,4 +1,4 @@
-
+# devlog 1
 Which industry role(s) sound the best and/or worst to you?
 
 "Doors" constantly work as a basic element in games while if designing doors, which means doors serve as the main objects in the game, I think concept designer sounds the best to me. During designing, concepts are the fundamental ideas generated initially which cause a huge influence on further game development. I like doing earlier jobs for game design and I like collecting ideas in life. Writer and Network Programmer sounds the worst to me only because I'm not good at either writing or programming. I'd rather do more abstract and artistic work on designing.
@@ -6,6 +6,8 @@ Which industry role(s) sound the best and/or worst to you?
 Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
 
 Animators and composers are hard roles since animation is really a hard one to work on and composers need to start from a completely blank page. Lighter sounds like an easy role but any roles that require a cohesive message to other roles is harder.
+
+# devlog 2
 
 Why do we rely on triangles instead of quads (squares) in 3D graphics?
 3 points are able to define a plane. 2 points are not able to define a plane so three is the perfect and minimal number to do 3D rendering. 
@@ -18,3 +20,5 @@ The direction a polygon faces is the surface normal of that polygon. The surface
 
 Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 The explanation of massive parallelization makes so much sense as it shows how CPU rending things by dividing a 3D scene in to many smaller pieces parallelly. 
+
+> **ROBERT:** if you want to know more about how a GPU parallelizes operations, read Render Hell: https://simonschreibt.de/gat/renderhell/
