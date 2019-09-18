@@ -10,7 +10,7 @@ Painter’s Algorithm renders polygons from furthest to nearest. Z-Buffering doe
 No clue papa the video mentioned surface normal in passing and I never got passed algebra.
 The shit that really bugged me out wat the fact that there is a glitch called “zed fighting” and no one has ever made a game about it.
 
-> **ROBERT:** I found a game about Z-fighting https://www.youtube.com/watch?v=r2R9aaFIMgc
+> **ROBERT:** I found a game about Z-fighting https://www.youtube.com/watch?v=r2R9aaFIMgc ... ok but in all seriousness, if you want to learn more about Z-fighting in Unity and possible solutions, see https://www.unity3dtips.com/unity-z-fighting-solutions/
 
 
 
