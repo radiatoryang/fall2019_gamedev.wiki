@@ -12,6 +12,8 @@ The surface normal of the floor is the perpendicular axis: the y-axis. In Vector
 _4. Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"_
 I didn't know there was such thing as a "Painter's Algorithm". And I'm curious about how Z-Buffering works when it comes to the "pixels that don't appear in a scene". What if the camera shifts around and a pixel that previously wasn't seen comes into view somehow? How does the algorithm deal with that? 
 
+**(ROBERT: the game engine synchronizes z-buffer refresh rate + your display refresh rate... when these are out of sync, you actually get screen tearing, which is what "VSync" solves... see https://www.digitaltrends.com/computing/what-is-vsync/ .... this isn't a GPU problem necessarily, it's an architectural problem of how graphics work)**
+
 * * * * *
 
 Week 1 - "The Door Problem"
