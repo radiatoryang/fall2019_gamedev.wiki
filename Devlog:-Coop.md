@@ -8,6 +8,8 @@ Painter's Algorithm is to sort the distance of objects first and rendered them f
 4. **Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"**
 * When she talked about the Z-Buffer rendering and the FPS examples, I immediately knew why it would go wrong. If two objects have the same distance, the computer cannot decide which one appears in the front. That's why sometimes the objects are flickering. And in Unity, if I put two objects in the same distance (against camera), the view in the editor may be different from actual games. 
 
+> **ROBERT:** to read more about z-fighting and solutions in Unity, see https://www.unity3dtips.com/unity-z-fighting-solutions/
+
 ***
 # Week1_9.5
 1. **Which industry role(s) sound the best and/or worst to you?**
