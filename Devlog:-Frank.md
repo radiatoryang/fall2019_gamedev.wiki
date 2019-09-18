@@ -13,3 +13,5 @@ Painter's algorithm uses scanline to fill in polygon one at a time from the fart
 The direction a polygon faces (forward, left, right...) is called the surface normal; thus the floor's surface normal would be upward, whereas my face's surface normal would be forward.  
 **Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"**  
 I was wondering how those crazy bugs in Zelda, CS:GO, Rainbow Six where you can indefinitely free-fall happened. Now I know they were caused by back-face culling.
+
+> **ROBERT:** physics freefall bugs aren't exactly caused by backface culling though, but it's sometimes related... if you want to learn more about game physics, see: https://www.toptal.com/game/video-game-physics-part-ii-collision-detection-for-solid-objects (it's more about penetration depth / bugs with the pushback vector)
