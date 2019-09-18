@@ -15,6 +15,8 @@ It is the 3d direction the polygon faces. (0,1,0); It is perpendicular to my fac
 //Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 I love the part where the video showcases the back-face culling with Rainbow Six: Siege. That makes so much sense as it reminds me of all the bugs I encountered when playing Ubisoft's games and explains many of them. Still, I have no idea why the character models can be distorted so badly sometimes in the game.
 
+> **ROBERT:** keep in mind that Ubisoft devs are professionals who know about the bugs! but they have to spend time on what the company says is important, and what's important is new DLC! it's not their fault! they wish they could fix bugs too
+
 
 ----------------------
 week 1:
