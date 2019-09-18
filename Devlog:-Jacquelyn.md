@@ -22,3 +22,25 @@ Pick a part of the video where you thought either "wow that makes so much sense"
 The explanation of massive parallelization makes so much sense as it shows how CPU rending things by dividing a 3D scene in to many smaller pieces parallelly. 
 
 > **ROBERT:** if you want to know more about how a GPU parallelizes operations, read Render Hell: https://simonschreibt.de/gat/renderhell/
+
+# devlog 3
+
+Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+Today, Maya is rendering the models at the same time we are working on them so we don't have to make renders manually, while in 3D studio you have to do so.
+
+Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+Auto Smooth/Smooth(in Maya)
+Grounp/Group(in Maya)
+Choose (Object, Vertex, Face)/Same choosing functions in Maya
+
+bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc
+
+What year is 3DS 4 from? Google / name two 3D games from that year.
+1994.
+Donkey Kong Country
+Doom II
+
+Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
+Sculptris-Pixologic.
+Companies ranging from ILM and Weta Digital to Epic Games and Electronic Arts used it to do high resolution models.
+Yes, I'd like to use it because it seems interesting to build models by pulling and pushing clay which simulates real sculpturing in real world.
