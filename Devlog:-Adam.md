@@ -2,11 +2,14 @@
 
 * **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?**
 
-While the user is working in 3DS 4, the 3D objects viewed have wireframes only, perhaps due to the limited ability computers had at the time to display a full render constantly while editing. In Maya, since we have both the ability to fully view a 3D object from every angle,
+While the user is working in 3DS 4, the 3D objects viewed have wireframes only, perhaps due to the limited ability computers had at the time to display a full render constantly while editing. In Maya, we now have the ability to fully view a 3D object from every angle, and in a more complete form than just the wireframe. This speaks to the advancement of the software along with technology, which is now at the point where constant renders are unnecessary to see an object in its near-completed state.
 
 * **Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.**
 
+The Move, Rotate, and Scale tools were all visible in 3DS 4. The option to view a 3D model through a four-angle camera in Maya also seems to be the _only_ way to do so in 3DS 4.
+
 * **What year is 3DS 4 from? Google / name two 3D games from that year.**
+It was released in 1994. 3D games also released that year included _The Elder Scrolls: Arena_ and _System Shock_.
 
 * **Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?**
 
