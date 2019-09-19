@@ -1,6 +1,7 @@
 # Devlog 3: September 23, 2019
 
 * **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?**
+While the user is working in 3DS 4, the 3D views that are given are wireframes only.
 
 * **Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.**
 
