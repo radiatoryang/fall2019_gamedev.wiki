@@ -9,6 +9,7 @@ While the user is working in 3DS 4, the 3D objects viewed have wireframes only, 
 The Move, Rotate, and Scale tools were all visible in 3DS 4. The option to view a 3D model through a four-angle camera in Maya also seems to be the _only_ way to do so in 3DS 4.
 
 * **What year is 3DS 4 from? Google / name two 3D games from that year.**
+
 It was released in 1994. 3D games also released that year included _The Elder Scrolls: Arena_ and _System Shock_.
 
 * **Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?**
