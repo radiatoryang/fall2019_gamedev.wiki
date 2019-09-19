@@ -14,6 +14,8 @@ It was released in 1994. 3D games also released that year included _The Elder Sc
 
 * **Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?**
 
+_Autodesk Fusion 360_: It seems to be primarily used to model objects for 3D printing, thus it is probably used mainly by 3D printer modelers. If I were in a situation where I needed to 3D print something (merchandise?) then perhaps I would consider taking time to learn Fusion 360.
+
 # Devlog 2: September 16, 2019
 
 * **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
