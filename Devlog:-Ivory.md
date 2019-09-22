@@ -1,3 +1,20 @@
+2019-9-21
+Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+
+The user make renders because he wants to see if the shape is right and see the model's effect. We dont't regularly make renders in Maya because we can see the model instantly in Maya's render.
+
+Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+
+The move, rotate and scale functions are also in Maya.
+
+What year is 3DS 4 from? Google / name two 3D games from that year.
+
+3DS 4 is released on 1994. Doom 2 and Final Fantasy VI are also released from that year.
+
+Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
+
+
+
 2019-9-15
 
 Why do we rely on triangles instead of quads (squares) in 3D graphics?
