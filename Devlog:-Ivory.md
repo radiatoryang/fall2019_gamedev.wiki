@@ -13,6 +13,7 @@ What year is 3DS 4 from? Google / name two 3D games from that year.
 
 Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
 
+- I found zbrush on Google and it was another famous 3D modeling tool. Many of the AAA games nowadays are using Zbrush like God of War. It seems like Zbrush can really make realistic and detailed models with various of textures, so I really want to try using it. Also, the system of Zbrush is more like a drawing system where you can use "pen" to carve out the shape like doing sculpture, so this makes this tool really convinient for details.
 
 
 2019-9-15
