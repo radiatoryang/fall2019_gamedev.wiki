@@ -25,6 +25,8 @@ I think I was really confused by Z-Buffer, but the more I think about it, the mo
 
 ## Devlog for 9/23/2016
 ### Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+I'm assuming the user renders the models at those times so they can check out how the final project looks with the applied textures and camera angles. In Maya, it us much easier to see quickly how the final product looks because it is shown in the engine itself while you're working on it/textures can be applied while you're working on it, smoothing and polygons can be shown while you're working on it.
 ### Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+Under the "Objects" tab there is the "move," "rotate," and "scale" buttons, all paramount to the Maya toolkit. Although for 3DS I believe that these may only apply to whole obejcts whereas with Maya you can do this with objects, edges, vertices, and planes. There is also the "auto smooth" button which if I remember correctly Maya has and uses. Finally, in 3DS you can create Boxes, which I assume are pretty similar to cubes, other than the fact that the process of creating them on the screen is a little more memory-based in 3DS and a little more intuitive in Maya.
 ### What year is 3DS 4 from? Google / name two 3D games from that year.
 ### Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
