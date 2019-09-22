@@ -24,3 +24,7 @@ I think I was really confused by Z-Buffer, but the more I think about it, the mo
 > **ROBERT:** images of a ZBuffer (aka depth buffer) might make more sense... white means closer, black means further (usually, sometimes it's the other way around) https://www.google.com/search?q=zbuffer&source=lnms&tbm=isch
 
 ## Devlog for 9/23/2016
+### Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+### Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+### What year is 3DS 4 from? Google / name two 3D games from that year.
+### Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
