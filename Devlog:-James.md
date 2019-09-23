@@ -10,6 +10,8 @@ What year is 3DS 4 from? Google / name two 3D games from that year.
 Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
 1994. FF7 and Donkey Kong Country
 
+Zbrush. I saw many games used it, maybe it's powerful?
+
 week 2:
 
 //Why do we rely on triangles instead of quads (squares) in 3D graphics?
