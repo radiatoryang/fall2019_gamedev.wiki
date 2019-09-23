@@ -13,4 +13,16 @@ The shit that really bugged me out wat the fact that there is a glitch called â€
 > **ROBERT:** I found a game about Z-fighting https://www.youtube.com/watch?v=r2R9aaFIMgc ... ok but in all seriousness, if you want to learn more about Z-fighting in Unity and possible solutions, see https://www.unity3dtips.com/unity-z-fighting-solutions/
 
 
+Devlog 3:
+
+1. Feel like they rendered at both those points because they were working with only lines and vertices. In Maya, you at least have a grey mesh rendered all of  the time
+
+2. Rotate, scale, move
+
+3. 1994, Megaman X and donkey kong country
+
+4. Siemens Solid Edge is you exclusively by engineers and for the precise manufacture of parts both large and incredibly small. I normally wouldn't but I want to for making interesting alt controllers and installations
+
+
+
 
