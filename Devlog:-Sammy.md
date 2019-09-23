@@ -10,8 +10,8 @@ _2. Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 simila
 3. (Implemented a little differently, but setting the material of the object. The user was manipulating the light on the object). 
 
 _3. What year is 3DS 4 from? Google / name two 3D games from that year._ 
-1990. 
-Alpha Waves and G-LOC: Air Battle
+1994. 
+Donkey Kong Country. Tekken. 
 
 _4. Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?_ 
 Cinema 4D Studio. It’s used by graphics artists, architects, designers and 3D animators and widely used in the film industry.
