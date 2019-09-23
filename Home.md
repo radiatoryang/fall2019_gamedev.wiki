@@ -31,8 +31,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 ***
 add links to (1) Rube Goldberg WebGL players + (2) your Devlog page below
 ***
-
-
+Frank: https://zz2194.itch.io/leisure-spiner
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
 
 
