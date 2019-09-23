@@ -10,7 +10,7 @@ To check lighting so they can see how the model is shaping, if it's correct or n
 bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc <br><br>
 
 * What year is 3DS 4 from? Google / name two 3D games from that year.<br>
-1990s, 1996. Year of Tomb Raider and Quake. <br><br>
+1990s, 1996. Year of Tomb Raider and Quake. edit: I was wrong, it's 1994. Donkey Kong & Final Fantasy VI.<br><br>
 
 * Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?<br>
 I found one called "Houdini" which, when I googled it the first video talked about how Houdini is the best 3D modeling software available right now, I couldn't tell much from the video I was watching to see how it worked, but I looked similar enough to Maya. The guy doing the tutorial was copying from a lego blueprint to make a 3D version of a lego character, which I thought was a cool approach but I don't know if that's independent of Maya. 
