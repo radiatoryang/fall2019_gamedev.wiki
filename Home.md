@@ -3,13 +3,6 @@
 
 ***
 your homework assignments will be listed below here...
-
-Sammy: https://penguincoco.itch.io/whoopi-goldberg-machine //
-https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
-
-Carsen: https://loch-nesrac.itch.io/confetti-goldberg //
-https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
-
 ***
 
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Rube_Goldberg%27s_%22Self-Operating_Napkin%22_%28cropped%29.gif)
@@ -51,6 +44,15 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
 
 Cooper: https://splendid-mandax.itch.io/rube-goldberg //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
+
+Sammy: https://penguincoco.itch.io/whoopi-goldberg-machine //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
+
+Carsen: https://loch-nesrac.itch.io/confetti-goldberg //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
+
+
+
 
 
 ![treasuremap](https://previews.123rf.com/images/milannea/milannea1504/milannea150400010/39371282-illustrated-pirate-treasure-map.jpg)
