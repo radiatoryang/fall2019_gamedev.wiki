@@ -1,3 +1,15 @@
+week 3:
+Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+because the user can't see the render right away like we can in Maya.
+
+Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc
+scale, move, and rotate
+
+What year is 3DS 4 from? Google / name two 3D games from that year.
+Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
+1994. FF7 and Donkey Kong Country
+
 week 2:
 
 //Why do we rely on triangles instead of quads (squares) in 3D graphics?
