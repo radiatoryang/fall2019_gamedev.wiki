@@ -1,3 +1,25 @@
+Week 3 - "Messing Around in 3D Studio R4"
+
+_1. Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?_
+Perhaps because it would take a very long time?
+Maya already does part of it for us? 
+
+_2. Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities. (bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc)_
+1. Free-hand drawing. Drawing lines. 
+2. Move Vertex.
+3. (Implemented a little differently, but setting the material of the object. The user was manipulating the light on the object). 
+
+_3. What year is 3DS 4 from? Google / name two 3D games from that year._
+1990. 
+Alpha Waves and G-LOC: Air Battle
+
+_4. Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?_
+Cinema 4D Studio. It’s used by graphics artists, architects, designers and 3D animators and widely used in the film industry.
+I would be interested in learning Cinema 4D Studio--I watched a 8-minute tutorial clip of basic functions and it looks (relatively) straightforward. The interface also seems very user-friendly (there aren’t too many buttons, and the buttons are big with clear images, rotating around the object/scene is simple, etc…). It looks like a very powerful tool, though, which is a little bit daunting and exciting at the same time. 
+
+
+
+
 Week 2 - "3D Graphics - Crash Course Computer Science #27"
 
 _1. Why do we rely on triangles instead of quads (squares) in 3D graphics?_
