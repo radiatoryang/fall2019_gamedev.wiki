@@ -46,6 +46,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 Adam: https://adamax.itch.io/how-to-make-a-decision
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
+George: https://georgemachado.itch.io/multi-love //
+
+
 ![treasuremap](https://previews.123rf.com/images/milannea/milannea1504/milannea150400010/39371282-illustrated-pirate-treasure-map.jpg)
 
 # WEEK 2 HOMEWORK, due Sept 16
