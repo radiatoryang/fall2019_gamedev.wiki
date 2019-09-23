@@ -61,7 +61,7 @@ Leo: https://phive.itch.io/rube-goldberg //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo
 
 James: https://hoshikawaginza4chome.itch.io/rube-goldberg-machine-feat-do-i-wanna-know//
-https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James //sorry, i forgot the devlog, I watched the video though:>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 
 
 
