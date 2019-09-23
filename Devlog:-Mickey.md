@@ -1,3 +1,21 @@
+Week 3: </br>
+* Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?<br>
+To check lighting so they can see how the model is shaping, if it's correct or not. We don't need to do these renders now because that lighting element is built into the program.<br><br>
+
+* Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.<br>
+1. There's a smoothing element in 3DS like in Maya. <br>
+2. There's a  tool to assign a "material" to an object. We haven't used it yet in class, but it's possible to add material or image overlays onto our objects in Maya too. 
+3. The tools like Scale/Rotate/etc. are all in 3DS like how they are in Maya too, from what I could tell. 
+
+bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc <br><br>
+
+* What year is 3DS 4 from? Google / name two 3D games from that year.<br>
+1990s, 1996. Year of Tomb Raider and Quake. <br><br>
+
+* Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?<br>
+I found one called "Houdini" which, when I googled it the first video talked about how Houdini is the best 3D modeling software available right now, I couldn't tell much from the video I was watching to see how it worked, but I looked similar enough to Maya. The guy doing the tutorial was copying from a lego blueprint to make a 3D version of a lego character, which I thought was a cool approach but I don't know if that's independent of Maya. 
+
+***
 Week 2: </br>
 
 * Why do we rely on triangles instead of quads (squares) in 3D graphics?
