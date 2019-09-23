@@ -63,7 +63,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo
 James: https://hoshikawaginza4chome.itch.io/rube-goldberg-machine-feat-do-i-wanna-know//
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 
-
+Ivory:https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
+https://ivoryx.itch.io/rubegoldberg
 
 ![treasuremap](https://previews.123rf.com/images/milannea/milannea1504/milannea150400010/39371282-illustrated-pirate-treasure-map.jpg)
 
