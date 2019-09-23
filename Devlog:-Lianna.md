@@ -12,3 +12,9 @@
      Something I thought made a lot of sense was how 3D objects are shaded using surface normals to see how far from a light source the area is. While it doesn't look smooth in low-poly, I thought it still looked really cool in that style.
 
 > **ROBERT:** if you want to learn more about 3D lighting, see https://learnopengl.com/PBR/Lighting ... the basis of the surface normal lighting equation is "n dot l" (dot = dot product) 
+
+**Week 3:**
+* I thought it was maybe because the program would store the render for later use so that it didnt have to recalculate the lighting and the object. Maybe Maya stores information from each render and it takes up space? Or maybe it's just not practical to keep rendering as machines run a fair bit quicker nowadays (so there's no need). 
+* Some similarities between Maya and 3D Studio R4 is that both have 4 views for the user to switch between, both have a rendering tool to emulate an object in a scene, both have the basic move tool and vertex edit tools, and both have material assignment. 
+* 3D Studio R4 was released in 1995. Some 3D games released in 1995 are Twisted Metal, a racing combat game, and Battle Arena Toshinden, a weapons fighting game. 
+* Fusion 360 is another 3D modeling program. It seems like it's used most to make printable objects and parts for use in the real world. 
