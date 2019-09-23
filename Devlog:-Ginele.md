@@ -14,3 +14,11 @@ The surface normal of a floor would be (0, 1, 0) and the surface normal of a fac
 I was really intrigued by the difference between the painters algorithm and z buffering (two terms i’ve never heard of before). To me, the painters algorithm makes more sense in a way because though I imagine it would take up more time, it ignores weird color glitches. I can understand using z buffering in a situation where a game had a certain amount of objects, but for a higher quality game I feel like it would be hard to prevent glitches from occuring. 
 
 > **ROBERT:** remember that in games, we actually use both! Z-Buffer is for opaque objects, Painters is for transparent / see-through objects
+
+
+Week 3
+
+1) The 3D objects only have wired frames whereas in maya we have the ability to view 3D objects from any angle, allowing us to make out the entire object. 
+2) Scale, rotate, and 4 window options were all available
+3) 1994. 3D Games such as Tekken and The Need For Speed were released during this time. 
+4)There's a very recent program called Wings3D that's used for "low to mid-ranged polygons". Based on the list of features, I would most likely use it because it has the same tools as maya, however, it can only be used for modeling, not animation.
