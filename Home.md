@@ -51,7 +51,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 Carsen: https://loch-nesrac.itch.io/confetti-goldberg //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
 
-
+Ginele: https://gt1113.itch.io/rube-goldberg //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 
 
 
