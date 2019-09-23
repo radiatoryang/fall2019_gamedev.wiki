@@ -49,6 +49,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 George: https://georgemachado.itch.io/multi-love //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
 
+Cooper: https://splendid-mandax.itch.io/rube-goldberg //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
+
 
 ![treasuremap](https://previews.123rf.com/images/milannea/milannea1504/milannea150400010/39371282-illustrated-pirate-treasure-map.jpg)
 
