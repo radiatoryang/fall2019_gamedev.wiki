@@ -1,5 +1,5 @@
 01 Intro
-Spe 9th/2019
+Sep 9th/2019
 
 If I'm supposed to answer by my personal romanticism, then I would say "Designer". It most closely resembles my (very arrogant and tunnel-visioned) dream of being an indie game developer.
 I’ve always been working on my own or in small groups until now (mostly on my own). It was the vibe of participation and personal expression that drove me into this industry. I’m fine with being solely a branch worker instead of drawing the frame but being the one in control of what the game’s general direction is satisfying even considering the stakes.
@@ -8,7 +8,7 @@ I remember when I was taking Jesse’s Intermediate Game Design. He talked about
 
 ------------------
 03 Crash Course 3D Graphics Response
-Spe 11th/2019
+Sep 11th/2019
 
 Why do we rely on triangles instead of quads (squares) in 3D graphics?
 
@@ -25,3 +25,30 @@ It's the y-axis. Since my face isn't necessarily flat, there isn't a specific no
 Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 
 For real, I've only had rough and blur knowledge on how exactly the Graphics Card works and why do we need a separate processer only for image rendering. I've never thought that the computer has to (and is able to) do sort of a raycast check for every single pixel of a 3d game.
+
+------------------
+04 3D Studio R4
+Sep 23rd/2019
+
+Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+
+He could only see the mesh outline of his cup while editing, and he needs to see how the cup looks after rendering and if the computer is only creating the intended surfaces. We don't do that because Maya today already constantly renders our model for us.
+
+Which functions/buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+
+The ability to create basic shapes like boxes.
+The ability to Scale/Move/Rotate objects.
+The ability to Mirror objects.
+
+What year is 3DS 4 from? Google / name two 3D games from that year.
+
+It's from 1994. 
+Both _Tekken_ by Namco and _The Need for Speed_ by Electronic Arts are 3D games of that year and the beginning of on-going franchises.
+
+Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
+
+I've used Google SketchUp before. It requires less processing power and is much easier to pick up, but I'm pretty sure it lacks a lot of advanced modeling tools. In recent versions, SketchUp files can now be processed by Unity, but it doesn't export FBX files which we are told to use. And most importantly, you can't automatically triangulate your models in SketchUp. I would personally stick with Maya for the sake of quality.
+
+Source:
+https://winworldpc.com/product/3d-studio/4
+https://en.wikipedia.org/wiki/1994_in_video_gaming
