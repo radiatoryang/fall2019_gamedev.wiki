@@ -43,6 +43,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 Jacquelyn: https://jacquelynz.itch.io/dreamy-rube-goldberg-machine
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
+Adam: https://adamax.itch.io/how-to-make-a-decision
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
 ![treasuremap](https://previews.123rf.com/images/milannea/milannea1504/milannea150400010/39371282-illustrated-pirate-treasure-map.jpg)
 
