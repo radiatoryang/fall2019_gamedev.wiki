@@ -4,7 +4,7 @@
 2. **Which functions/buttons from 3DS 4 are in Maya too? Name at least 3 similarities.**
 * First, they both have a lightning function. Second, they can both use different kinds of textures. They can also adjust the position of the polygon. 
 3. **What year is 3DS 4 from? Google/name two 3D games from that year.**
-* 1994. Donkey Kong Country; Doom 2; System Shock. 
+*  1994. Donkey Kong Country; Doom 2; System Shock. 
 4. **Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?**
 * Houdini. It is an extremely powerful 3D animation and modeling software. It's mainly used by movie industry and CG because it can be highly customized. I would not use it for now because it is too complicated for me and I do not need all those functions. 
 ***
