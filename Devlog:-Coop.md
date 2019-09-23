@@ -1,3 +1,11 @@
+1. Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+
+2. Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+
+3. What year is 3DS 4 from? Google / name two 3D games from that year.
+
+4. Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
+
 # Week2_9.15
 1. **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
 * Because of simplicity: three points define a plane. Three is a minimal and perfect number.
