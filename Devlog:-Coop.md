@@ -1,16 +1,19 @@
-1. Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
-
-2. Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
-
-3. What year is 3DS 4 from? Google / name two 3D games from that year.
-
-4. Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
+# Week3_9.22
+1. **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?**
+* The user wants to make sure the model is in the right shape because it is hard to tell from the outlines. GPU today is much powerful than it used to be, so MAYA would be able to render it every frame.
+2. **Which functions/buttons from 3DS 4 are in Maya too? Name at least 3 similarities.**
+* First, they both have a lightning function. Second, they can both use different kinds of textures. They can also adjust the position of the polygon. 
+3. **What year is 3DS 4 from? Google/name two 3D games from that year.**
+* 1994. Donkey Kong Country; Doom 2; System Shock. 
+4. **Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?**
+* Houdini. It is an extremely powerful 3D animation and modeling software. It's mainly used by movie industry and CG because it can be highly customized. I would not use it for now because it is too complicated for me and I do not need all those functions. 
+***
 
 # Week2_9.15
 1. **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
 * Because of simplicity: three points define a plane. Three is a minimal and perfect number.
 2. **What’s the difference between Painter’s Algorithm vs Z-Buffer?**
-Painter's Algorithm is to sort the distance of objects first and rendered them from the farthest. Z-Buffer is to compare every pixel's Z-Buffer without sorting the objects, and then render the picture. 
+* Painter's Algorithm is to sort the distance of objects first and rendered them from the farthest. Z-Buffer is to compare every pixel's Z-Buffer without sorting the objects, and then render the picture. 
 3. **What is the surface normal of the floor in Vector3 notation? What is the surface normal of your face?**
 * It's the y-axis. It's perpendicular to every part of my face.
 4. **Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"**
