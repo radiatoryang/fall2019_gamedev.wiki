@@ -15,3 +15,13 @@ The surface normal of the floor I would think could be something like (0, 1, 0),
 One interesting part of the video was where they mentioned anti-aliasing. Honestly, while I knew what it was and what it does, I never really thought too much about the actual process of how the edges are smoothed out. Combined with the explanation of how scan line rendering works, it makes total sense as to how things become jagged and how it's fixed!
 
 **ROBERT: there's actually many types of AA too... MSAA is the common old-fashioned way (https://www.khronos.org/opengl/wiki/Multisampling) but many modern games use TAA (https://en.wikipedia.org/wiki/Temporal_anti-aliasing)**
+
+# Week 3: 3D Studio R4
+
+It seems to me that the user made renders at those points in order to show off a little bit of how the process of modeling works in the program. They kind of did renders at specific steps in the process, like before and after adding lighting, to show off the difference. It also helps to visualize how the model looks when its actually covered with a "surface" and not just a wireframe. In Maya today, it already does some of these steps for us as we create the model, as we can see how the actual 3D object might look instead of being restricted to the wireframe. Otherwise, we don't make specific renders because they can take ages, especially for more high poly models.
+
+A stand-out similarity between Maya and 3DS is the main ways to view and select the elements of the model, like vertex, face, and object displays. It also has the different types of primitive creation tools, like boxes, cylinders, tubes, etc. I'm pretty sure that Maya also has some sort of smoothing tool like you can see in the video around 3:30. 
+
+3DS 4 was released in 1994, the same year as games like System Shock and Doom 2.
+
+I know that Google Sketch-Up is a 3D design/modeling program, but it seems to be more focused on architecture and interior design. I've used it before, and while it is interesting to play around in, it is nowhere near as robust as something like Maya. It's not very good for what a game design student might want to do.
