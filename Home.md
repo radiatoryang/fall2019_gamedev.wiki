@@ -3,6 +3,10 @@
 
 ***
 your homework assignments will be listed below here...
+
+Sammy: https://penguincoco.itch.io/whoopi-goldberg-machine //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
+
 ***
 
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Rube_Goldberg%27s_%22Self-Operating_Napkin%22_%28cropped%29.gif)
