@@ -5,6 +5,30 @@
 your homework assignments will be listed below here...
 ***
 
+## WEEK 4: MIDTERM MILESTONE 1, due Sept 30
+### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
+- which of Michael Brough's steps seem most important to you? why?
+- so... what is your midterm game concept? (2-3 sentences maximum)
+- what will happen in it? how big will your game world be? can you build all that?
+- what will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+### complete the first page of the Git handout
+- and follow the instructions to make a GitHub repo for your midterm project
+
+### prototype player movement, camera, and mechanic (with basic test level)
+- you have learned how to make third person and first person games; choose one
+- build a simple test level, it's OK if it's just gray boxes
+- **AVOID WORKING IN MAYA**, don't do your artpass yet, **focus on prototyping your game functionality**
+- from now on, you must also link to your GitHub repo... [read the Git guide](https://github.com/radiatoryang/fall2019_gamedev/blob/master/GitHub%20%2B%20Unity%20%2B%20SourceTree%2C%20Part%201.pdf)
+
+***
+add links to (1) WebGL prototype, (2) your GitHub repo, and (3) your devlog below here...
+***
+
+
+
+***
+
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Rube_Goldberg%27s_%22Self-Operating_Napkin%22_%28cropped%29.gif)
 # WEEK 3 HOMEWORK, due Sept 23
 ## devlog: “Messing Around in 3D Studio R4” https://youtube.com/watch?v=BayZZQFFO_s 
