@@ -5,7 +5,7 @@
 your homework assignments will be listed below here...
 ***
 
-# MIDTERM: AUTOBIOGRAPHICAL GAME, due Oct 21
+# MIDTERM: AUTOBIO GAME, due Oct 21
 - choose a memory, moment, or aspect of your real life / daily routine / identity
 - keep it small (you have 4 weeks), keep it short (1-4 minutes long)
 - must have 1 interaction / mechanic / verb other than basic movement (e.g. jump, pick-up, vomit, sing, dance, etc.)
