@@ -1,3 +1,13 @@
+# Devlog 4: September 30, 2019
+* **which of Michael Brough's steps seem most important to you? why?**
+
+* **so... what is your midterm game concept? (2-3 sentences maximum)**
+
+* **what will happen in it? how big will your game world be? can you build all that?**
+
+* **what will be hard to make? foresee any difficulties? what do you need to learn to do?**
+
+
 # Devlog 3: September 23, 2019
 
 * **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?**
