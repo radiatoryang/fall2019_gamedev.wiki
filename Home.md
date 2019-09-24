@@ -5,6 +5,19 @@
 your homework assignments will be listed below here...
 ***
 
+# MIDTERM: AUTOBIOGRAPHICAL GAME, due Oct 21
+- choose a memory, moment, or aspect of your real life / daily routine / identity
+- keep it small (you have 4 weeks), keep it short (1-4 minutes long)
+- must have 1 interaction / mechanic / verb other than basic movement (e.g. jump, pick-up, vomit, sing, dance, etc.)
+- must be "character based" (control a character in a game world)
+- must use 3D assets (a "2.5D" game is OK)
+- you must model at least one of each in Maya:
+    - a character (player or npc)
+    - gameplay object / powerup / pickup / item
+    - world object / decoration
+- must maintain a Git repo on GitHub and update it each week, or I will give you a lower midterm grade
+- TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED, NO OK GO MUSIC, ONLY A LITTLE ANIME ALLOWED (5% maximum)... you must write the majority of the code and make the majority of 3D assets
+
 ## WEEK 4: MIDTERM MILESTONE 1, due Sept 30
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
 - which of Michael Brough's steps seem most important to you? why?
