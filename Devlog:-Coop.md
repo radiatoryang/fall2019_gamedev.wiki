@@ -1,11 +1,11 @@
 # Week4_9.25
-1. which of Michael Brough's steps seem most important to you? why?
+1. **which of Michael Brough's steps seem most important to you? why?**
 * Keep playing the game. Because during game development, there would be lots of accidents. And playing the game can give you the direction.
-2. so... what is your midterm game concept? (2-3 sentences maximum)
+2. **so... what is your midterm game concept? (2-3 sentences maximum)**
 * It's about a Keirin Bicycle Race. I am one of the racers. Player needs to control the pace and their stamina.
-3. what will happen in it? how big will your game world be? can you build all that?
+3. **what will happen in it? how big will your game world be? can you build all that?**
 * It is a bicycle circuit race and it will happen in a stadium. I think I can because the model part is not intense.
-4. what will be hard to make? foresee any difficulties? what do you need to learn to do?
+4. **what will be hard to make? foresee any difficulties? what do you need to learn to do?**
 * I guess it will be hard because this is the first time I worked on 3D projects. The game is very action-based so I guess the programming part especially the AI part will be difficult. Lots of things, let's see ;)
 
 ***
