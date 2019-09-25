@@ -27,3 +27,13 @@ bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how t
 1994. Doom II. Donkey Kong Country. ->  Changed to Tekken on Lecture.  
 **Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?**  
 Sketch Up is a relatively intuitive 3D modeling software that was mainly used for construction and architecture. But I got to know it through the UCBerkely summer school program. It seems they want to use Sketch Up for educational proposes. I would like to use it because it is simple, but maybe for animation and video games I would rather use Blender or Maya. Max is cool but I work on both PC & Mac platform, making it difficult to port projects through different computers.
+
+# **Week4**
+**which of Michael Brough's steps seem most important to you? why?**  
+I think step 6 is pretty sick. Not catching up to the original idea due to lack of time and an underestimation of efficiency is a norm in making games(or anything!) in a fixed timeframe. I think maybe still have to think big and choose what to drop. If the world is perfect so that there is no sorrow, war, and poverty, I wouldn't have to drop any idea neither.  
+**so... what is your midterm game concept? (2-3 sentences maximum)**  
+I was originally thinking about making a game regarding my child experience of a brain surgery I took. It was really personal and a strong story to tell. This is not a game that meant to disgust people with blood and organs, it is rather emotional, imaginational, and aesthetical.   
+**what will happen in it? how big will your game world be? can you build all that?**  
+The main control would be moving around in a 2.5D "world" (the hospital ward), main control would be "shrink" into picking up items and pass it to a surgeon. I think to model the basic medical tools and the characters in a low poly kind of way don't cause too much turmoil to my brain cells. 
+**what will be hard to make? foresee any difficulties? what do you need to learn to do?**  
+I think the most difficult part would be the characters. A ward can't only have 1 surgeon and 1 nurse. I will also have to make their action look animated.  
