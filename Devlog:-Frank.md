@@ -34,6 +34,6 @@ I think step 6 is pretty sick. Not catching up to the original idea due to lack 
 **so... what is your midterm game concept? (2-3 sentences maximum)**  
 I was originally thinking about making a game regarding my child experience of a brain surgery I took. It was really personal and a strong story to tell. This is not a game that meant to disgust people with blood and organs, it is rather emotional, imaginational, and aesthetical.   
 **what will happen in it? how big will your game world be? can you build all that?**  
-The main control would be moving around in a 2.5D "world" (the hospital ward), main control would be "shrink" into picking up items and pass it to a surgeon. I think to model the basic medical tools and the characters in a low poly kind of way don't cause too much turmoil to my brain cells. 
+The main control would be moving around in a 2.5D "world" (the hospital ward), main control would be "shrink" into picking up items and pass it to a surgeon. I think to model the basic medical tools and the characters in a low poly kind of way don't cause too much turmoil to my brain cells.  
 **what will be hard to make? foresee any difficulties? what do you need to learn to do?**  
 I think the most difficult part would be the characters. A ward can't only have 1 surgeon and 1 nurse. I will also have to make their action look animated.  
