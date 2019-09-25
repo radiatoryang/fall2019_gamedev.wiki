@@ -42,5 +42,20 @@ Doom II
 
 Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
 Sculptris-Pixologic.
-Companies ranging from ILM and Weta Digital to Epic Games and Electronic Arts used it to do high resolution models.
-Yes, I'd like to use it because it seems interesting to build models by pulling and pushing clay which simulates real sculpturing in real world.
+Companies ranging from ILM and Weta Digital to Epic Games and Electronic Arts used it to do high-resolution models.
+Yes, I'd like to use it because it seems interesting to build models by pulling and pushing clay which simulates real sculpturing in the real world.
+
+# devlog 4
+
+which of Michael Brough's steps seem most important to you? why?
+I think the eighth step seems most important to me because I constantly lose the sense of what I want my game to simulate after coding for a long time. Thus, it is always important to keep playing and try to find that sense and atmosphere I intend to create.
+
+so... what is your midterm game concept? (2-3 sentences maximum)
+I have made a game about waiting for the NYU shuttle bus to come when I was a freshman. At that time, I was thinking about how cool it will be if I can do a 3D version of it. Basically, it will be a first-person walking, picking up stuff, and catching the school bus game (However it's not easy to catch because of diverse factors).
+
+what will happen in it? how big will your game world be? can you build all that?
+The game world is not that big. It will only contain the school buildings, bus stop and the places around it.
+I think I can build all of that. In my previous 2D version, I created some wind that was blowing outside so that the player has to find ways to warm himself/herself instead of losing health. There are Time table of the school bus and "Real time table of school bus" that player is able to check them, and there are also "fake" buses coming all the time so you have to catch the right purple NYU shuttle bus in order to get to class on time.
+
+what will be hard to make? foresee any difficulties? what do you need to learn to do?
+Some mechanics including camera moving and connecting the time table with the bus are foreseen to be hard. I'm also trying to create some mechanics that makes the player feel dizzy and tired along with the time passing and I think that's what I need to learn before making.
