@@ -1,3 +1,15 @@
+# Week4_9.25
+1. which of Michael Brough's steps seem most important to you? why?
+* Keep playing the game. Because during game development, there would be lots of accidents. And playing the game can give you the direction.
+2. so... what is your midterm game concept? (2-3 sentences maximum)
+* It's about a Keirin Bicycle Race. I am one of the racers. Player needs to control the pace and their stamina.
+3. what will happen in it? how big will your game world be? can you build all that?
+* It is a bicycle circuit race and it will happen in a stadium. I think I can because the model part is not intense.
+4. what will be hard to make? foresee any difficulties? what do you need to learn to do?
+* I guess it will be hard because this is the first time I worked on 3D projects. The game is very action-based so I guess the programming part especially the AI part will be difficult. Lots of things, let's see ;)
+
+***
+
 # Week3_9.22
 1. **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?**
 * The user wants to make sure the model is in the right shape because it is hard to tell from the outlines. GPU today is much powerful than it used to be, so MAYA would be able to render it every frame.
@@ -7,6 +19,7 @@
 *  It's 1994. Donkey Kong Country; Doom 2; System Shock. 
 4. **Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?**
 * Houdini. It is an extremely powerful 3D animation and modeling software. It's mainly used by the movie industry and CG because it can be highly customized. I would not use it for now because it is too complicated for me and I do not need all those functions. 
+
 ***
 
 # Week2_9.15
@@ -22,6 +35,7 @@
 > **ROBERT:** to read more about z-fighting and solutions in Unity, see https://www.unity3dtips.com/unity-z-fighting-solutions/
 
 ***
+
 # Week1_9.5
 1. **Which industry role(s) sound the best and/or worst to you?**
 * I feel like the creative designer and audio engineer are the best jobs for me. I choose the creative designer because the job sounds incredibly fun and interesting. I always have a lot of ideas but not capable of making them myself. So thinking of a great idea and handing them to someone else sounds great to me. 
