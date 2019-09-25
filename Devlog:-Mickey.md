@@ -1,3 +1,12 @@
+* which of Michael Brough's steps seem most important to you? why? <br>
+<p> tbd
+* so... what is your midterm game concept? (2-3 sentences maximum)
+* what will happen in it? how big will your game world be? can you build all that?
+* what will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+***
+
+
 Week 3: </br>
 * Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?<br>
 To check lighting so they can see how the model is shaping, if it's correct or not. We don't need to do these renders now because that lighting element is built into the program.<br><br>
