@@ -24,5 +24,18 @@ Devlog 3:
 4. Siemens Solid Edge is you exclusively by engineers and for the precise manufacture of parts both large and incredibly small. I normally wouldn't but I want to for making interesting alt controllers and installations
 
 
+Devlog 4
+
+Step 7 in "how to do a game jam" seems the most salient and helpful to me. It frames how to reassess scope really succinctly in my opinion. The examples of combining half-finished systems and characters to create some new and not being particularly tied to the outcome because the next step is to playtest forever. It reminds me to not being so wedded to ideas and allowing them to grow and change.
+
+My midterm is about this school being too fucking expensive and the fact that my life and social media has begun a constant performance asking wealthy people for money. 
+
+I'm designing a space that will be some physical manifestation of twitter, I'm not entirely sure what it will look like yet but I have a few ideas. In the game, you'll supplicate at the alter of net-worth over and over again until someone deems you worthy or needy enough to be blessed with capital. I'm going to make the space fairly sparse with mostly floating twitter profiles that are just beveled rectangles that I've made already.
+
+I have no idea how to texture things so I need to learn how to do that to make the profiles. Modeling a body that is standing and one that is bowing will be a challenge. Also building the system that rewards you is something I need to figure out.
+
+
+
+
 
 
