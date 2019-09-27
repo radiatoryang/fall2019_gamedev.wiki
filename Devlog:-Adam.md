@@ -1,12 +1,19 @@
 # Devlog 4: September 30, 2019
 * **which of Michael Brough's steps seem most important to you? why?**
 
+I think Step 10, the last one, is the most important, because it speaks to the nature of the creative process. If things are going well, then keep on working until it's complete; prioritize making a good game over constraining yourself based off a deadline.
+
 * **so... what is your midterm game concept? (2-3 sentences maximum)**
+
+My concept is you are a camp counselor playing dodgeball with against a small army of children, throwing balls at them and dodging what they throw back at you.
 
 * **what will happen in it? how big will your game world be? can you build all that?**
 
+You will be able to pick up and throw dodgeballs, and you must avoid the balls being thrown at you. The game world will be pretty small, with the arena being a tiny fraction of a soccer field. I don't think building the actual area will be too challenging.
+
 * **what will be hard to make? foresee any difficulties? what do you need to learn to do?**
 
+Programming the AI to throw the balls back at you will be difficult, not to mention getting my own player character to pick up and throw things is something I need to learn how to do.
 
 # Devlog 3: September 23, 2019
 
