@@ -32,3 +32,9 @@ Under the "Objects" tab there is the "move," "rotate," and "scale" buttons, all 
 3D Studio R4 I believe was released in 1994, as was Donky Kong Country, a game infamous for its high quality 3d art at the time. Another game that looks like it used 3D graphics that was released in 1994 is System Shock. Also, Earthbound was released then, but no way does that use 3D graphics. I personally think my favorite 3D art game from that era is Grim Fandango, but that was a little later being made in 1998.
 ### Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? Who uses it? Would YOU want to use it?
 There's ZBrush, which I think is the descendant of Sculptris or by the same company or something. I believe a lot of AAA games use it, as it says on Wikipedia that it's use for "high poly" models, notably used by Epic Games and EA. ZBrush I guess is for the really high quality stuff. I would like to use it if I were working for one of these companies, but for solodev I don't know if my style really needs super high quality models, I sort of like working with stuff that looks like it could be from older eras when I'm doing art direction, sort of like purposefully-placed low-poly.
+
+## Devlog for 9/30/19
+### which of Michael Brough's steps seem most important to you? why?
+### so... what is your midterm game concept? (2-3 sentences maximum)
+### what will happen in it? how big will your game world be? can you build all that?
+### what will be hard to make? foresee any difficulties? what do you need to learn to do?
