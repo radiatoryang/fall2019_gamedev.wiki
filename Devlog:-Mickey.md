@@ -1,8 +1,11 @@
 * which of Michael Brough's steps seem most important to you? why? <br>
-<p> tbd
-* so... what is your midterm game concept? (2-3 sentences maximum)
-* what will happen in it? how big will your game world be? can you build all that?
-* what will be hard to make? foresee any difficulties? what do you need to learn to do?
+I think the step that says to start with the smallest thing and build from there, I get very caught up in the more complicated details and forget that I need to start with the basics before I can do anything else, and that it'll be much easier if I just start little by little. 
+* so... what is your midterm game concept? (2-3 sentences maximum) <br>
+My game concept is based on a house that went all out over Halloween when I was a little kid. The goal is to make it to the top of the driveway to get the King Sized Candy Bar.   
+* what will happen in it? how big will your game world be? can you build all that? <br>
+The game world will be confined to this one driveway, but I'm going to make it look a little larger to accentuate a kid's perspective. As the player goes up the driveway there will be "scary" halloween-monsters that pop up based on location, and you will gather more and more "bravery" as you go up, if the player has over 5 things of bravery they receive the candy bar, if not, they instantly run down the driveway back to their mom.  
+* what will be hard to make? foresee any difficulties? what do you need to learn to do?<br>
+figuring out the system for collecting items and setting all the different triggers are what I'm most worried about, specifically keeping all the triggers straight in my mind and organized.  
 
 ***
 
