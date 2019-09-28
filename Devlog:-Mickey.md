@@ -1,3 +1,4 @@
+Week 4: <br>
 * which of Michael Brough's steps seem most important to you? why? <br>
 I think the step that says to start with the smallest thing and build from there, I get very caught up in the more complicated details and forget that I need to start with the basics before I can do anything else, and that it'll be much easier if I just start little by little. 
 * so... what is your midterm game concept? (2-3 sentences maximum) <br>
