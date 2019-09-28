@@ -35,6 +35,9 @@ There's ZBrush, which I think is the descendant of Sculptris or by the same comp
 
 ## Devlog for 9/30/19
 ### which of Michael Brough's steps seem most important to you? why?
+"2) Believe that it's a real game. It already exists, in a sense; games are mathematical objects, they have independent existence in the Platonic world of forms. Or something. Whatever it takes to convince you that it will work."
+This seems really important to me because it gives me confidence in my ideas and desire to be a game developer, like I don't need to pass some special test in order to have a game idea and want to make it. It also intrinsically motivates me, it's sort of the feeling like "I'm given a block of marble, there is a man waiting to come out that I will uncover through my practice," which artistically feels really rewarding as a form of self expression. I don't know if this ideas is important to me just for a gamejam, but for long solo projects that I do more on my own, mainly because that mindset I believe could keep me motivated for a long while.
+
 ### so... what is your midterm game concept? (2-3 sentences maximum)
 ### what will happen in it? how big will your game world be? can you build all that?
 ### what will be hard to make? foresee any difficulties? what do you need to learn to do?
