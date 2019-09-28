@@ -42,6 +42,12 @@ Abigail:
  https://github.com/ASYelsub/Violin-Sim
  https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 
+George:
+https://georgemachado.itch.io/supplicate //
+https://github.com/George-Machado/SupplicateMidterm //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
+
+
 
 ***
 
