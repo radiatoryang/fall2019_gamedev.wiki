@@ -1,3 +1,19 @@
+# Week 4 - "How to do a Game Jam" 
+
+_1. Which of Michael Brough's steps seem most important to you? Why?_
+Step 2. It’s all about believing what you’re doing will work. Trusting the idea is the hardest part, everything else after that is just the nitty gritty (physical) stuff. And, in contrast, step 9 also carries some weight. Although it’s never good to give up and lose faith in your idea (which is what it seems to be in the context of his list), there is also a point in which you just might have to stop pursuing a certain idea if it isn’t working… And that’s okay! 
+Step 10. Maybe not the most important step, but just something important to me personally. Step 10 reminded me of Miyamoto’s quote, “A delayed game is eventually good. But a rushed game is forever bad.”
+
+_2. So... what is your midterm game concept? (2-3 sentences maximum)_
+I’m a very short person--just this morning I couldn’t reach the toilet paper in the cabinet above the fridge. So… “Elf Trying to Reach the Shelf” (working title) will be a (physics) game in which players stack items to be able to reach high-up places.
+
+_3. What will happen in it? how big will your game world be? can you build all that?_
+You can walk around, pick up items, and stack them! (and maybe, if time permits, do the physical action of climbing up the objects to reach whatever object is out of reach).
+I certainly hope I can build all of it. 
+
+_4. What will be hard to make? foresee any difficulties? what do you need to learn to do?_
+The climbing feature and fine-tuning the physics might be tough. Also figuring out how to implement stacking items visually will take some thought (throwing the object up? Or when you’re near the stack just simple ‘press __ to stack’?) 
+Presently, I’ve gotten the ability to pick up objects to work, but I’m struggling with trying to make it so the player can only carry one object at a time--it might take some script reorganisation to get it to work properly. 
 
 
 # Week 3 - "Messing Around in 3D Studio R4"
