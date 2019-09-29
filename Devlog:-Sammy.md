@@ -20,9 +20,7 @@ Cinema 4D Studio. It’s used by graphics artists, architects, designers and 3D 
 I would be interested in learning Cinema 4D Studio--I watched a 8-minute tutorial clip of basic functions and it looks (relatively) straightforward. The interface also seems very user-friendly (there aren’t too many buttons, and the buttons are big with clear images, rotating around the object/scene is simple, etc…). It looks like a very powerful tool, though, which is a little bit daunting and exciting at the same time. 
 
 
-
-
-Week 2 - "3D Graphics - Crash Course Computer Science #27"
+# Week 2 - "3D Graphics - Crash Course Computer Science #27"
 
 _1. Why do we rely on triangles instead of quads (squares) in 3D graphics?_
 Simplicity. Three points in space can clearly define a single plane. Squares and other shapes with more sides have multiple possible planes. 
@@ -38,9 +36,8 @@ I didn't know there was such thing as a "Painter's Algorithm". And I'm curious a
 
 **(ROBERT: the game engine synchronizes z-buffer refresh rate + your display refresh rate... when these are out of sync, you actually get screen tearing, which is what "VSync" solves... see https://www.digitaltrends.com/computing/what-is-vsync/ .... this isn't a GPU problem necessarily, it's an architectural problem of how graphics work)**
 
-* * * * *
 
-Week 1 - "The Door Problem"
+# Week 1 - "The Door Problem"
 1. Which industry role(s) sound the best and/or worst to you? 
 They all sound a little bad and good in many ways. 
 The Creative Director simultaneously sounds like the worst and best role because it involves making decisions which will impact everyone in every department but also might be a little bit easier because as things change over time, artists, programmers, etc… will have to constantly be going back and changing their hard work. For example, if the art director part way through decided that they wanted another style of door, that creates a whole extra set of work for the environment artist and animator. 
