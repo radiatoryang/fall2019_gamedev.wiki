@@ -1,4 +1,6 @@
-Week 3 - "Messing Around in 3D Studio R4"
+
+
+### ## # Week 3 - "Messing Around in 3D Studio R4"
 
 _1. Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?_ 
 Perhaps because it would take a very long time?
