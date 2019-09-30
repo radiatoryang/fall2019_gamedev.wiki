@@ -18,3 +18,14 @@
 * Some similarities between Maya and 3D Studio R4 is that both have 4 views for the user to switch between, both have a rendering tool to emulate an object in a scene, both have the basic move tool and vertex edit tools, and both have material assignment. 
 * 3D Studio R4 was released in 1995. Some 3D games released in 1995 are Twisted Metal, a racing combat game, and Battle Arena Toshinden, a weapons fighting game. [Oops, I accidentally looked up the CD version. Some games from 1994 are Tekken and System Shock. Donkey Kong is not 3D (they rendered into 2D sprites!)]
 * Fusion 360 is another 3D modeling program. It seems like it's used most to make printable objects and parts for use in the real world. 
+
+**Week 4 : "how to do a gamejam" by Michael Brough** :
+
+* Which of Michael Brough's steps seem most important to you? Why?
+     I think #3 and #4 go hand in hand in being very important. Without the basics of the game, it's impossible to see it going anywhere and it'll feel exceptionally hard to continue. Also, having good controls gives the illusion of mechanic, so spending a bit of extra time on it wouldn't hurt. 
+* So... what is your midterm game concept? (2-3 sentences maximum)
+     I recently had a few face-to-face encounters with my fear of heights so I wanted to try and do a game about navigating some type of obstacle at a "high altitude." Parkour will most likely be the main gameplay. 
+* What will happen in it? How big Will your game world be? Can you build all that?
+     I'm not currently sure how to exaggerate the height aspect as being able to see outside into the Unity skybox sort of gives the impression of floating in space, but I wanted to make some assets to give the idea of being above a city or maybe some type of gap in land (a crevice?). If I do that though, it means I'll have to pull back on the detail and keep things pretty simple looking. 
+* What will be hard to make? Foresee any difficulties? What do you need to learn to do?
+     I think making a good immersion with assets and controls will probably be the hardest part (emphasizing the height). Also because I'll probably have to make a fair amount of assets, scoping the details might be a bit hard. I still need to learn to texture models in Maya, and most likely learn a but more about fine-tuning player movement. 
