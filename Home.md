@@ -67,6 +67,11 @@ Itch page -
 Devlog - https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
 Repo - https://github.com/carsendecker/IGD-Midterm-Game
 
+Adam:
+https://adamax.itch.io/interdev-midterm-milestone-1
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
+https://github.com/Adamaximum/InterDevMidterm
+
 
 ***
 
