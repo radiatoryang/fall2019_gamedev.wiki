@@ -93,9 +93,9 @@ https://github.com/mickeytorres/ScaryHouse [yikes need help]<br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
 
 Lianna: 
-- WebGL: https://lp1826.itch.io/week-4-midterm-1
-- Repo: https://github.com/the-imitator/Fear-Factor
-- Devlog: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
+WebGL: https://lp1826.itch.io/week-4-midterm-1
+Repo: https://github.com/the-imitator/Fear-Factor
+Devlog: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
 
 
 ***
