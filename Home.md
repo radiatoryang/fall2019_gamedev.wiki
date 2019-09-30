@@ -18,6 +18,33 @@ your homework assignments will be listed below here...
 - must maintain a Git repo on GitHub and update it each week, or I will give you a lower midterm grade
 - TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED, NO OK GO MUSIC, ONLY A LITTLE ANIME ALLOWED (5% maximum)... you must write the majority of the code and make the majority of 3D assets
 
+# week 5, midterm milestone 2 due Oct 7
+
+### devlog 5, 100-150 word devlog entry about your midterm project
+- what did you do last week?
+- what are you going to do next?
+- what do you need help with? are you going to code help desk or 3D art help desk?
+- how do you feel about your progress so far?
+
+### iterate on your midterm prototype: start prototyping content / level / game world
+- finish your movement / input tuning; if you haven't prototyped all your mechanics, ASK FOR HELP ASAP
+- make a more complicated test level / game world now
+- start modeling the most important game-critical meshes in Maya now
+- don't forget to push / update your GitHub repo! 
+     - you just need to commit and push... see the [git guide](https://github.com/radiatoryang/fall2019_gamedev/blob/master/GitHub%20%2B%20Unity%20%2B%20SourceTree%2C%20Part%201.pdf)for help
+     - to **avoid losing credit on homework, you must push to your GitHub** anytime between Oct 3 - Oct 9
+	 
+### schedule swap next week: Mon, Oct 7 is lab; Weds, Oct 9 is lecture
+- Robert has to lecture in Games 101 next week, sorry
+
+
+
+
+
+
+
+
+
 ## WEEK 4: MIDTERM MILESTONE 1, due Sept 30
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
 - which of Michael Brough's steps seem most important to you? why?
