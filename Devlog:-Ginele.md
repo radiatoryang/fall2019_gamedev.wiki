@@ -26,6 +26,7 @@ Week 3
 
 Week 4 
 which of Michael Brough's steps seem most important to you? why?
+
 "Starting with the simplest thing possible" seems to be the most important step to creating anything to do with a game. I feel like as creators we develop so many ideas that we dream of executing but we can only do so much. People underestimate simplicity and how entertaining it can be and how you can avoid problems if you slowly build upon ideas. 
 
 so... what is your midterm game concept? (2-3 sentences maximum)
