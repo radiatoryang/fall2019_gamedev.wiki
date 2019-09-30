@@ -22,3 +22,17 @@ Week 3
 2) Scale, rotate, and 4 window options were all available
 3) 1994. 3D Games such as Tekken and The Need For Speed were released during this time. 
 4)There's a very recent program called Wings3D that's used for "low to mid-ranged polygons". Based on the list of features, I would most likely use it because it has the same tools as maya, however, it can only be used for modeling, not animation.
+
+
+Week 4 
+which of Michael Brough's steps seem most important to you? why?
+"Starting with the simplest thing possible" seems to be the most important step to creating anything to do with a game. I feel like as creators we develop so many ideas that we dream of executing but we can only do so much. People underestimate simplicity and how entertaining it can be and how you can avoid problems if you slowly build upon ideas. 
+
+so... what is your midterm game concept? (2-3 sentences maximum)
+A day at Retro Fitness. 
+
+what will happen in it? how big will your game world be? can you build all that?
+ The player will be interacting with stereotypical people you may see there every day and just working out. The game won't be too big, just about 3 AI that you'll be able to talk to (conversations are pre determined) and working out at about 3-4 stations in a relatively small makeshift gym.  
+
+what will be hard to make? foresee any difficulties? what do you need to learn to do?
+The only aspects I'm worried about is writing out interaction between the player and the AI, I've done a narrative game before and plan on structuring the code the same way in hopes it will work. Another thing that may be hard is starting the workout
