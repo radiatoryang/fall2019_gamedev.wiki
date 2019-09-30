@@ -25,3 +25,10 @@ A stand-out similarity between Maya and 3DS is the main ways to view and select 
 3DS 4 was released in 1994, the same year as games like System Shock and Doom 2.
 
 I know that Google Sketch-Up is a 3D design/modeling program, but it seems to be more focused on architecture and interior design. I've used it before, and while it is interesting to play around in, it is nowhere near as robust as something like Maya. It's not very good for what a game design student might want to do.
+
+
+# Week 4: How to do a game jam
+
+I think one of the more important steps is starting with the core interaction in the game. It helps fit into everything else since you can then have more time to test out that interaction and how it feels, plays, and meshes with everything else you put in.
+
+My midterm concept is going to be off of my experiences swiping into the subway station. I always end up having an inordinate amount of trouble swiping my metrocard, from running out of money at the worst times to just getting a string of it asking me to SWIPE CARD AGAIN AT THIS TURNSTILE. Your main task will be to make sure that you can swipe into the station before your train leaves. The world will be just one station, consisting of the turnstile in question, maybe a pay station, and a screen showing the train timings. Hopefully, it won't be too hard to make, the worst part will probably just be perfecting the controls for swiping in order to make it sufficiently wonky while not being too unintentionally clunky.
