@@ -52,3 +52,16 @@ I've used Google SketchUp before. It requires less processing power and is much 
 Source:
 https://winworldpc.com/product/3d-studio/4
 https://en.wikipedia.org/wiki/1994_in_video_gaming
+
+------------------
+06 Midterm Prototype
+Sep 30th/2019
+
+I'd personally say step 5 is to most important to me. To me, even you couldn't make a game ready for the game jam competition. Having a game mechanic ready to be used later is always helpful. Actually "winning" a game jam isn't what I would aim for anyway.
+
+My game is to simulate my way to school by bicycle uphill every day back in high school. The player will struggle to continuously peddle, while they have to constantly stop and dodge obstacles at the same time. The player won't be completely knocked out by obstacles but they have to get to school under time limit though.
+
+The road will always be the same every day, but the obstacles will continuously get more absurd with each level. For each, Every run should take at max 2 minutes (else it's game over), so I believe that as long as I place the camera correctly, I won't have to make a lot of buildings. It's the obstacles and physics of the bike that I'm more concerned with.
+
+Besides tinker more with physics, I will have to, for the first time, officially have a UI and have multiple scenes. I've never worked on 3d projects so I doubt my ability to make a build-in cutscene. I will definitely have to learn more about particle effects too (as I planned there to be meteor strikes in the final level).
+
