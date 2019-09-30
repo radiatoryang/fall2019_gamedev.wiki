@@ -47,7 +47,9 @@ https://georgemachado.itch.io/supplicate //
 https://github.com/George-Machado/SupplicateMidterm //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
 
-
+James:
+https://github.com/PAPAPAPAYA/midterm
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 
 ***
 
