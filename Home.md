@@ -82,6 +82,11 @@ https://phive.itch.io/uphill-bike-to-school <br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo <br>
 https://github.com/PPhive/Intermediate-Game-Dev-Midterm
 
+Sammy[unfinished]:
+https://penguincoco.itch.io/elf-trying-to-reach-the-shelf <br>
+https://github.com/penguincoco/IntGameDevMidterm <br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
+
 ***
 
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Rube_Goldberg%27s_%22Self-Operating_Napkin%22_%28cropped%29.gif)
