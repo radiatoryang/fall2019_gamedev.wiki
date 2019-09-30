@@ -1,3 +1,17 @@
+2019-9-29
+
+which of Michael Brough's steps seem most important to you? why?
+- To me the most important step seems to be tie all the things together, because when I was doing the GMTK this summer, our group didn't have enough time to finish up, but we really got some good animation and codes and elements that can still build as a game, even it didn't have the effect that we expected. I learned from that experience that the most important thing for a game is to look complete, even if it is not as complete as what you planned. For GMTK we didn't manage to finish up, but if i'm about to do it again I would try to wrap things up and tie them together at last.
+
+so... what is your midterm game concept? (2-3 sentences maximum)
+- My concept is to have multiple screens in my main scene, and the player can control a tv remote to turn on different screen, and each screen will have a different narrative game that tells the player a story about me.
+
+what will happen in it? how big will your game world be? can you build all that?
+- the game world would be just a small room full with screens, and each screen opens a different scene.
+
+what will be hard to make? foresee any difficulties? what do you need to learn to do?
+- I think the most difficult task for me is to manage the light source and think of the different small games that I can put into the screens.
+
 2019-9-21
 Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
 
