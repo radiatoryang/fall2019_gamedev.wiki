@@ -1,18 +1,18 @@
 week 4:
 ***
-which of Michael Brough's steps seem most important to you? why?
+1. which of Michael Brough's steps seem most important to you? why?
 ***
 Step three seems the most important because the two times I was at a game jam the programming part was the last to consider.
 ***
-so... what is your midterm game concept? (2-3 sentences maximum)
+2. so... what is your midterm game concept? (2-3 sentences maximum)
 ***
 So... I was thinking about a rhythm game in which you make plastic models, but then I figured that game should be 2D. I am thinking about a game in which the character sits in front of a PC, doing things on the screen and off the screen. Should be fun.
 ***
-what will happen in it? how big will your game world be? can you build all that?
+3. what will happen in it? how big will your game world be? can you build all that?
 ***
 The player can open Unity, maybe Github, experience Windows update and feel the frustration of making a video game while more interactions with the off-screen objects unlock. It should be a relatively small world but with many objects and actions. Maybe.
 ***
-what will be hard to make? foresee any difficulties? what do you need to learn to do?
+4. what will be hard to make? foresee any difficulties? what do you need to learn to do?
 ***
 Animations I guess. I haven't done any 3D animation in Unity.
 ***
