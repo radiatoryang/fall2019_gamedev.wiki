@@ -62,6 +62,11 @@ https://jacquelynz.itch.io/nyushuttlebusnevercomes3d-testlevel
 https://github.com/Jacquelynz/MidTermProject_shuttlebus
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
+Carsen:
+Itch page - 
+Devlog - https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
+Repo - https://github.com/carsendecker/IGD-Midterm-Game
+
 
 ***
 
