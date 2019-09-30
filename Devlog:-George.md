@@ -24,7 +24,7 @@ The shit that really bugged me out wat the fact that there is a glitch called â€
 4. Siemens Solid Edge is you exclusively by engineers and for the precise manufacture of parts both large and incredibly small. I normally wouldn't but I want to for making interesting alt controllers and installations
 
 
-# Devlog 4
+# Devlog 4:
 
 Step 7 in "how to do a game jam" seems the most salient and helpful to me. It frames how to reassess scope really succinctly in my opinion. The examples of combining half-finished systems and characters to create some new and not being particularly tied to the outcome because the next step is to playtest forever. It reminds me to not being so wedded to ideas and allowing them to grow and change.
 
