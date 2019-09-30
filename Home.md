@@ -59,7 +59,7 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
 Jacquelyn:
 https://jacquelynz.itch.io/nyushuttlebusnevercomes3d-testlevel
-https://github.com/zz2194/Midterm
+https://github.com/Jacquelynz/MidTermProject_shuttlebus
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
 
