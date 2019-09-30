@@ -63,8 +63,8 @@ https://github.com/Jacquelynz/MidTermProject_shuttlebus
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
 Carsen:
-Itch page - 
-Devlog - https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
+Itch page - https://loch-nesrac.itch.io/subway-swipe-prototype //
+Devlog - https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen //
 Repo - https://github.com/carsendecker/IGD-Midterm-Game
 
 Adam:
