@@ -77,6 +77,10 @@ https://ivoryx.itch.io/screnelife <br>
 https://github.com/ayesen/Midterm <br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
 
+Leo:
+https://phive.itch.io/uphill-bike-to-school <br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo <br>
+https://github.com/PPhive/Intermediate-Game-Dev-Midterm
 
 ***
 
