@@ -57,6 +57,12 @@ https://zz2194.itch.io/midterm-checkpoint1
 https://github.com/zz2194/Midterm
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
+Jacquelyn:
+https://jacquelynz.itch.io/nyushuttlebusnevercomes3d-testlevel
+https://github.com/zz2194/Midterm
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
+
+
 ***
 
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Rube_Goldberg%27s_%22Self-Operating_Napkin%22_%28cropped%29.gif)
