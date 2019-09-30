@@ -52,6 +52,11 @@ https://hoshikawaginza4chome.itch.io/mid-term
 https://github.com/PAPAPAPAYA/midterm
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 
+Frank:
+https://zz2194.itch.io/midterm-checkpoint1
+https://github.com/zz2194/Midterm
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
+
 ***
 
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Rube_Goldberg%27s_%22Self-Operating_Napkin%22_%28cropped%29.gif)
