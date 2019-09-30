@@ -72,6 +72,11 @@ https://adamax.itch.io/interdev-midterm-milestone-1
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 https://github.com/Adamaximum/InterDevMidterm
 
+Ivory:
+https://ivoryx.itch.io/screnelife <br>
+https://github.com/ayesen/Midterm <br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
+
 
 ***
 
