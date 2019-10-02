@@ -1,3 +1,13 @@
+# Devlog 5: October 9, 2019
+* **what did you do last week?**
+
+* **what are you going to do next?**
+
+* **what do you need help with? are you going to code help desk or 3D art help desk?**
+
+* **how do you feel about your progress so far?**
+
+
 # Devlog 4: September 30, 2019
 * **which of Michael Brough's steps seem most important to you? why?**
 
