@@ -61,3 +61,15 @@ what will be hard to make? foresee any difficulties? what do you need to learn t
 Some mechanics including camera moving and connecting the time table with the bus are foreseen to be hard. I'm also trying to create some mechanics that makes the player feel dizzy and tired along with the time passing and I think that's what I need to learn before making.
 
 # devlog 5
+
+what did you do last week?
+I prototyped the basic function of my game and created the very basic mechanics of my game.
+
+what are you going to do next?
+I'm trying to start modeling in maya because most of my mechanics are dependant on specific models and trying to prototype more functions.
+
+what do you need help with? are you going to code help desk or 3D art help desk?
+I think I might need help with some code in the future so maybe I will go to the code help desk when I meet problems. My models are not going to be so difficult to make but I will definitely go tyo the art help desk if I have problems with that.
+
+how do you feel about your progress so far?
+I feel I already have some progress but there's still more to be built.
