@@ -39,11 +39,11 @@ The main control would be moving around in a 2.5D "world" (the hospital ward), m
 I think the most difficult part would be the characters. A ward can't only have 1 surgeon and 1 nurse. I will also have to make their action look animated. 
 
 # **Week5**
-what did you do last week?  
+**what did you do last week?**  
 I mainly focused on figuring and scripting out how to pick up items in a working & smooth way. Also, I titled the camera angle to the preferrable view while configuring the input for the player.
-what are you going to do next?  
+**what are you going to do next?**  
 I will make an actual level(or scene since there is no conventional 'level1' 'level2' in my game.) with all the mechanics working.
-what do you need help with? are you going to code help desk or 3D art help desk?  
+**what do you need help with? are you going to code help desk or 3D art help desk?**  
 I think so far so good. I will get help when necessary.
-how do you feel about your progress so far?  
+**how do you feel about your progress so far?**  
 Feels like moving in the right direction.  
