@@ -59,3 +59,5 @@ I think I can build all of that. In my previous 2D version, I created some wind 
 
 what will be hard to make? foresee any difficulties? what do you need to learn to do?
 Some mechanics including camera moving and connecting the time table with the bus are foreseen to be hard. I'm also trying to create some mechanics that makes the player feel dizzy and tired along with the time passing and I think that's what I need to learn before making.
+
+# devlog 5
