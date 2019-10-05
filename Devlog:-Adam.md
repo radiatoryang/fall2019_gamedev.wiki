@@ -1,12 +1,19 @@
 # Devlog 5: October 9, 2019
 * **what did you do last week?**
 
+Last week, I had begun creating basic movement as well as a jump function, although the latter needed some work. I got help this week on how to make a better jump for my character.
+
 * **what are you going to do next?**
+
+I am going to implement my character's throw function, and hopefully begin on creating the AI that will throw objects at me.
 
 * **what do you need help with? are you going to code help desk or 3D art help desk?**
 
+The AI is likely something I will need help with, which would require me to visit the code help desk. Because my meshes in this game will be relatively simple, I don't think I will need to visit the art help desk this week.
+
 * **how do you feel about your progress so far?**
 
+I'm a little worried, because I wasn't entirely sure I could pull off the scope of the project within the amount of time I have. But I am still more than willing to try, as long as I can put my mind to it.
 
 # Devlog 4: September 30, 2019
 * **which of Michael Brough's steps seem most important to you? why?**
