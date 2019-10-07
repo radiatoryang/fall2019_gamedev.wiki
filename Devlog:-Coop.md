@@ -1,3 +1,15 @@
+# Week5_10.7
+1. **What did you do last week?**
+* Keep working on the AI system. So I still decide to make a racing game. I make the enemy move along a path(using the nodes).
+2. **What are you going to do next?**
+* First, finish the physics system. Second, finish the AI(now is 80%). If there is still time, model stuff.
+3. **What do you need help with? Are you going to code help desk or 3D art help desk?**
+* I am fine for now. But the physics system still kind of unrealistic and glitchy. No, I haven't. But I will. 
+4. **How do you feel about your progress so far?**
+* It's moving in general. But I need to speed up. Because maya works are time-consuming. 
+
+***
+
 # Week4_9.25
 1. **which of Michael Brough's steps seem most important to you? why?**
 * Keep playing the game. Because during game development, there would be lots of accidents. And playing the game can give you the direction.
