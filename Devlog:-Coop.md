@@ -6,7 +6,7 @@
 3. **What do you need help with? Are you going to code help desk or 3D art help desk?**
 * I am fine for now. But the physics system still kind of unrealistic and glitchy. No, I haven't. But I will. 
 4. **How do you feel about your progress so far?**
-* It's moving in general. But I need to speed up. Because maya works are time-consuming. 
+* It's moving in general. But I need to speed up. Because Maya works are time-consuming. 
 
 ***
 
