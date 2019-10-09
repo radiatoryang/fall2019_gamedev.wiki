@@ -52,3 +52,5 @@ I'm going to get the audio reaction of the father working, with a whole random.r
 I need help with textures and like applying them to models but I assume we are learning that in class tomorrow.
 ### How do you feel about your progress so far?
 I'm okay, definitely having to cut out some stuff just for my own emotional sake and for the sake of time and other projects/classes/work. I do enjoy what I'm making, but it's a little more vulnerable than what I'm used to making for my usual games.
+
+> ** ROBERT: ** I think navigating your personal boundaries, with what you're comfortable putting into your art, is a vital part of growing as an artist, so I'm glad you're reflecting on that. Also, I'm almost always a fan of scoping down, so good job with making that decision.
