@@ -37,3 +37,15 @@ what will happen in it? how big will your game world be? can you build all that?
 
 what will be hard to make? foresee any difficulties? what do you need to learn to do?
 The only aspects I'm worried about is writing out interaction between the player and the AI, I've done a narrative game before and plan on structuring the code the same way in hopes it will work. Another thing that may be hard is starting the workout
+
+
+Week 5 
+
+what did you do last week?
+  I spent time tweaking the mechanics of the players actions, fixing bugs, and adding a way to allow the player turn off scripts for different workout stations. 
+what are you going to do next?
+  I'm going to add a score system to make each workout more of a mini game for the player. Then I'm going to create a meter so the player can keep track of their progress.
+what do you need help with? are you going to code help desk or 3D art help desk?
+ I'm going to need help creating a meter that increases and decreases with the players actions.
+how do you feel about your progress so far?
+I'm happy about the progress I've made in the past week as I struggled with making the workout system smooth but now each workout station runs pretty smoothly.
