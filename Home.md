@@ -54,9 +54,9 @@ Jacquelyn: https://jacquelynz.itch.io/mid-term-test-2
 https://github.com/Jacquelynz/MidTermProject_shuttlebus
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
-
-
-
+Adam: https://adamax.itch.io/interdev-midterm-milestone-2
+https://github.com/Adamaximum/InterDevMidterm
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
 ## WEEK 4: MIDTERM MILESTONE 1, due Sept 30
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
