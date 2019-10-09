@@ -1,3 +1,16 @@
+2019-10-8
+what did you do last week?
+- I had a new idea and I decided to go with my new idea. The player is going to be act as my cat and jump around of my room. The goal is to knock all of the things down to the ground. I have already made the model and a sample scene and now i am going to do the animation.
+
+what are you going to do next?
+- I think the hardest part of this game is to make animation of the cat's leg so that the player will know that they are playing as a cat.
+
+what do you need help with? are you going to code help desk or 3D art help desk?
+- I think I might need a little help with 3D animation later but so far i'm good.
+
+how do you feel about your progress so far?
+- I feel like I am a little behind the schedule because I changed my idea several times, but most models and codes can be reused so I think I am able to catch up.
+
 2019-9-29
 
 which of Michael Brough's steps seem most important to you? why?
