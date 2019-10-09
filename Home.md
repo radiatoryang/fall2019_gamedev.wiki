@@ -18,6 +18,18 @@ your homework assignments will be listed below here...
 - must maintain a Git repo on GitHub and update it each week, or I will give you a lower midterm grade
 - TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED, NO OK GO MUSIC, ONLY A LITTLE ANIME ALLOWED (5% maximum)... you must write the majority of the code and make the majority of 3D assets
 
+# week 6, midterm milestone 3 due Oct 15
+### no school on Oct 14; instead, Monday schedule on Oct 15! SEE YOU ON TUESDAY
+
+### devlog 6, 100 word devlog entry
+- what did you do last week?
+- what are you going to do next?
+- do you need any help with anything? did you go to code help desk or 3D help desk?
+
+### iterate on midterm prototype: GAMEPLAY COMPLETE
+- your midterm project should be "gameplay complete", we should be able to complete or finish your game (or win/lose)
+- it's OK if it's ugly, but it must be FUNCTIONAL!
+
 # week 5, midterm milestone 2 due Oct 9
 
 ### schedule swap next week: Mon, Oct 7 is lab; Weds, Oct 9 is lecture
