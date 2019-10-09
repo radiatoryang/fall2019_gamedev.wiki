@@ -87,6 +87,9 @@ George: https://github.com/George-Machado/SupplicateMidterm//
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
 //https://georgemachado.itch.io/supplicate
 
+Carsen: https://github.com/carsendecker/IGD-Midterm-Game //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen //
+https://loch-nesrac.itch.io/subway-swipe-prototype
 
 
 ## WEEK 4: MIDTERM MILESTONE 1, due Sept 30
