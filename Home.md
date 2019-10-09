@@ -50,6 +50,9 @@ https://github.com/mickeytorres/ScaryHouse/wiki/Devlog//
 
 Frank: https://zz2194.itch.io/midterm-checkpoint-2 https://github.com/zz2194/Midterm https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
+Jacquelyn: https://jacquelynz.itch.io/mid-term-test-2
+https://github.com/Jacquelynz/MidTermProject_shuttlebus
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
 
 
