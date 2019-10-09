@@ -66,6 +66,11 @@ Ginele: https://gt1113.itch.io/gym-game-update https://github.com/gintanis/Gym-G
 Ivory: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory<br>
 https://github.com/ayesen/Midterm <br>
 
+Cooper: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
+https://splendid-mandax.itch.io/bike012
+https://github.com/Cooper-Yang/GamDevKeirin
+
+
 
 ## WEEK 4: MIDTERM MILESTONE 1, due Sept 30
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
