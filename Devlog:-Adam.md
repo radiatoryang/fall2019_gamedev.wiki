@@ -1,3 +1,11 @@
+# Devlog 6: October 15, 2019
+* **what did you do last week?**
+
+* **what are you going to do next?**
+
+* **do you need any help with anything? did you go to code help desk or 3D help desk?**
+
+
 # Devlog 5: October 9, 2019
 * **what did you do last week?**
 
