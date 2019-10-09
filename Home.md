@@ -82,6 +82,10 @@ Cooper: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
 https://splendid-mandax.itch.io/bike012
 https://github.com/Cooper-Yang/GamDevKeirin
 
+George: https://github.com/George-Machado/SupplicateMidterm//
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
+//https://georgemachado.itch.io/supplicate
+
 
 
 ## WEEK 4: MIDTERM MILESTONE 1, due Sept 30
