@@ -36,6 +36,17 @@ I have no idea how to texture things so I need to learn how to do that to make t
 
 
 
+# Devlog 5
+
+So I think I have all of my game's functionality complete and am ready to playtest tomorrow and am in tuning stages. I've refined all of the AI in my game and made so they can move around the space without bumping into anything or each other, the player's "emotional energy" meter is functioning the way I wanted. Also, the enemy "tweet" functionality is working with a coroutine. Currently working on modeling myself standing and prostrated which is difficult however the model for the floating twitter profiles is complete. 
+
+What I'm working on now is just art passing and tuning, having more trouble with it than expected tutorials for Maya are behind more paywalls than I thought there'd be, but I'm confident I can get it done. 3d art help desk happens to be an hour before class so getting to it has been difficult. 
+
+Overall though I feel good about the project and will be adding to it more after the midterm.
+
+
+
+
 
 
 
