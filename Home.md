@@ -73,6 +73,7 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 Sammy: https://penguincoco.itch.io/elf-trying-to-reach-the-shelf-week-2 
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 https://github.com/penguincoco/IntGameDevMidterm
+
 Ginele: https://gt1113.itch.io/gym-game-update https://github.com/gintanis/Gym-Game-Preview https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 
 Ivory: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory<br>
