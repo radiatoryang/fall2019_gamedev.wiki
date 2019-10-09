@@ -48,7 +48,7 @@ Mickey: https://mickeymouska.itch.io/scary-house-11 //
 https://github.com/mickeytorres/ScaryHouse //
 https://github.com/mickeytorres/ScaryHouse/wiki/Devlog// 
 
-
+Frank: https://zz2194.itch.io/midterm-checkpoint-2 https://github.com/zz2194/Midterm https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
 
 
