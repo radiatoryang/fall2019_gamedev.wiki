@@ -40,7 +40,9 @@ your homework assignments will be listed below here...
 ***
 add links to (1) WebGL prototype, (2) your GitHub repo, and (3) your devlog below here...
 ***
-
+Abby: https://kirijo.itch.io/practicing
+https://github.com/ASYelsub/Violin-Sim
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 
 
 
