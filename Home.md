@@ -61,7 +61,7 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 Sammy: https://penguincoco.itch.io/elf-trying-to-reach-the-shelf-week-2 
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 https://github.com/penguincoco/IntGameDevMidterm
-
+Ginele: https://gt1113.itch.io/gym-game-update https://github.com/gintanis/Gym-Game-Preview https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 ## WEEK 4: MIDTERM MILESTONE 1, due Sept 30
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
 - which of Michael Brough's steps seem most important to you? why?
