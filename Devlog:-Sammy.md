@@ -1,3 +1,9 @@
+# Week 5 - Midterm Project Milestone 2 
+
+I reorganised a lot of the code (putting the pick-up on the player instead of the box itself, changed the pick-up check to use raycasts rather than just checking for things in a range). Added a jump mechanic in order to actually be able to on top of the objects (I spent some time reading about implementing climbing and after bumbling around for a couple of hours, decided climbing was too complicated and not worth the amount of time being put into it (at least for this specific project)). I also added some small, but important, features, such as “press r to restart” and fixed some of the text elements so they spawn in the correct places and at the correct time. 
+I’m trying to think of a good way to stack items on top of one another, but haven’t gotten so far. I’m feeling “one stroke above par” for my project--all of my classes are out to get me for the first 2 weeks of October so I haven’t been able to put as much time as I would have liked into the project so far, but I feel confident that I can catch up still. 
+
+
 # Week 4 - "How to do a Game Jam" 
 
 _1. Which of Michael Brough's steps seem most important to you? Why?_
