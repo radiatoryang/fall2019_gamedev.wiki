@@ -1,11 +1,11 @@
 # Devlog 6: October 15, 2019
 * **what did you do last week?**
 
-After redoing my player's jump so it is more accurate, I added a function for my player to pick and throw objects (thank you to Frank for the help), with force of the throw being dependent on how long the mouse is held down. I also created a target dummy that can detect whether or not the player got a body or head shot.
+After redoing my player's jump so it is more accurate, I added a function for my player to pick up and throw objects (thank you to Frank for the help), with force of the throw being dependent on how long the mouse is held down before releasing. I also created a target dummy that can detect whether or not the player got a body or head shot.
 
 * **what are you going to do next?**
 
-I am going to add in more than one target, and hopefully figure a way to get them to throw objects back at me. A stretch goal would be to add in mechanics for catching, but that's not at the top of priorities at the moment.
+I am going to add in more than one target, and hopefully figure a way to get them to throw objects back at me. A stretch goal would be to add in mechanics for catching, but that's not at the top of priorities at the moment. After that, I should be able to create win or lose states.
 
 * **do you need any help with anything? did you go to code help desk or 3D help desk?**
 
