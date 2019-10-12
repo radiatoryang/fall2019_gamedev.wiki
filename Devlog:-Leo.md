@@ -73,4 +73,6 @@ As I'm told to not use the terrain tool under any circumstances, I instead used 
 
 I also modeled the Wheels of the bike, which are believed to be more of decoration instead of for actual colliders, I'm to be honest still wondering if the balancing of the bike should be part of the game.
 
-I've been trying to simulate the balance of the bike with a spring joint but it turned out to be much more unstable than I expected, I'm probably going to control the roll of the bike with transforms instead, I mean it's just Aesthetics for now.
+I've been trying to simulate the balance of the bike with a spring joint but it turned out to be much more unstable than I expected, I'm probably going to control the roll of the bike with transforms instead, I mean it's just Aesthetics for now. 
+
+I might make the game a first-person game to go around building the actual rider too, time is running low.
