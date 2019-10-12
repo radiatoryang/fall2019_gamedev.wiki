@@ -76,3 +76,7 @@ I also modeled the Wheels of the bike, which are believed to be more of decorati
 I've been trying to simulate the balance of the bike with a spring joint but it turned out to be much more unstable than I expected, I'm probably going to control the roll of the bike with transforms instead, I mean it's just Aesthetics for now. 
 
 I might make the game a first-person game to go around building the actual rider too, time is running low.
+
+Now it's definitely the time to implement the realistic peddling system according to the rotation of the wheel. I will have animated UI for that I guess.
+
+I definitely would like some help on the realistic steering, although for now, the transform might do as well. It now also part of my strech goal.
