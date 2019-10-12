@@ -65,3 +65,9 @@ The road will always be the same every day, but the obstacles will continuously 
 
 Besides tinker more with physics, I will have to, for the first time, officially have a UI and have multiple scenes. I've never worked on 3d projects so I doubt my ability to make a build-in cutscene. I will definitely have to learn more about particle effects too (as I planned there to be meteor strikes in the final level).
 
+------------------
+06 Midterm Process2
+Oct 12th/2019
+As I'm told to not use the terrain tool under any circumstances, I instead used Maya to create my track which consists of a starting branch (to simulate how I get out of my Hutong to hit the road), 2 ramp bridges, and several 90° Turns to hide obstacles.
+
+I also modeled the Wheels of the bike, which are believed to be more of decoration instead of for actual colliders, I'm to be honest still wondering if the balancing of the bike should be part of the game.
