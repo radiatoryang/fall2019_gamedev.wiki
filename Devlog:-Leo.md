@@ -68,6 +68,7 @@ Besides tinker more with physics, I will have to, for the first time, officially
 ------------------
 06 Midterm Process2
 Oct 12th/2019
+
 As I'm told to not use the terrain tool under any circumstances, I instead used Maya to create my track which consists of a starting branch (to simulate how I get out of my Hutong to hit the road), 2 ramp bridges, and several 90° Turns to hide obstacles.
 
 I also modeled the Wheels of the bike, which are believed to be more of decoration instead of for actual colliders, I'm to be honest still wondering if the balancing of the bike should be part of the game.
