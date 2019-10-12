@@ -91,6 +91,10 @@ Carsen: https://github.com/carsendecker/IGD-Midterm-Game //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen //
 https://loch-nesrac.itch.io/subway-swipe-prototype
 
+Leo:
+https://phive.itch.io/uphill-bike-to-school <br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo <br>
+https://github.com/PPhive/Intermediate-Game-Dev-Midterm
 
 ## WEEK 4: MIDTERM MILESTONE 1, due Sept 30
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
