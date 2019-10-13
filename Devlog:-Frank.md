@@ -47,3 +47,11 @@ I will make an actual level(or scene since there is no conventional 'level1' 'le
 I think so far so good. I will get help when necessary.  
 **how do you feel about your progress so far?**  
 Feels like moving in the right direction.
+
+# **Week6**
+what did you do last week?  
+At this point I'm really feeling the advantage of keeping the project small and concrete. In the first week I remember I thought of all the fancy things I wanted to put into my game then burst into frustration because there is no time for actually finishing them. For the last week, I've done all the basic function, as well as giving the "ugly" game a start and finish. In a sense this game is functionally complete, which clings to the requirement.  
+what are you going to do next?  
+For next week I'm planning on art passing the entire project (while, it's about to due, afterall). I kept a list of thing to model when doing this week's work so that I won't miss an object or two.
+do you need any help with anything? did you go to code help desk or 3D help desk?  
+So far so good. I did have a lot of quetions but Google answers them before I made it to the help desk, which is fantastic.  
