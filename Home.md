@@ -30,6 +30,16 @@ your homework assignments will be listed below here...
 - your midterm project should be "gameplay complete", we should be able to complete or finish your game (or win/lose)
 - it's OK if it's ugly, but it must be FUNCTIONAL!
 
+***
+add links to (1) gameplay complete WebGL prototype, (2) your GitHub repo, and (3) your devlog below here...
+***
+
+
+
+
+
+
+
 # week 5, midterm milestone 2 due Oct 9
 
 ### schedule swap next week: Mon, Oct 7 is lab; Weds, Oct 9 is lecture
