@@ -73,3 +73,13 @@ I think I might need help with some code in the future so maybe I will go to the
 
 how do you feel about your progress so far?
 I feel I already have some progress but there's still more to be built.
+
+# devlog 6
+what did you do last week?
+I did most of the 3D modeling of my mid term game and iterate on some functions.
+
+what are you going to do next?
+I'm going to code all the function this game will have such as checking timetables, instructions showing up and so on. I will have to make more models next week. My game is a little bit story-based so I also want to create enough story text for this. I will also make a better UI surface for my game.
+
+do you need any help with anything? did you go to code help desk or 3D help desk?
+For now, I'm able to fix every problems I have so I didn't go to. I think I can imagine how to code all the functions I want.
