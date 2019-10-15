@@ -31,4 +31,22 @@
      I'm not currently sure how to exaggerate the height aspect as being able to see outside into the Unity skybox sort of gives the impression of floating in space, but I wanted to make some assets to give the idea of being above a city or maybe some type of gap in land (a crevice?). If I do that though, it means I'll have to pull back on the detail and keep things pretty simple looking. 
 
 * What will be hard to make? Foresee any difficulties? What do you need to learn to do?
-     I think making a good immersion with assets and controls will probably be the hardest part (emphasizing the height). Also because I'll probably have to make a fair amount of assets, scoping the details might be a bit hard. I still need to learn to texture models in Maya, and most likely learn a but more about fine-tuning player movement. 
+     I think making a good immersion with assets and controls will probably be the hardest part (emphasizing the height). Also because I'll probably have to make a fair amount of assets, scoping the details might be a bit hard. I still need to learn to texture models in Maya, and most likely learn a but more about fine-tuning player movement.
+
+**Week 5 : Midterm Devlog 2** : 
+* What did you do last week?
+    I worked on fine-tuning and adding mechanics to my game. I decided to add a more interesting block interaction to my game, blocks that drop after you touch them, as well as added a death camera movement for a "game over" scene that I will add text to later on. I fine-tuned the jumping more, testing out the different methods of detecting on ground and off ground states. 
+* What are you going to do next?
+   I still need to add one more block interaction, just moving blocks, and then work on building a better level. 
+* What do you need help with? Are you going to code help desk or 3D art help desk?
+   I might need help fine-tuning some of my code this upcoming week and I'm planning on going to code help desk.
+* How do you feel about your progress so far?
+   I feel good about it, there's only just some gameplay mechanics that I need to tuneup, and then I can move onto more level building.
+
+**Week 6 : Midterm Devlog 3** : 
+* What did you do last week?
+      I worked on finalizing gameplay mechanics, such as block interactions between the player, as well as fine-tuning the movements and the physics of the player and the blocks. Also rewrote some of my code because there was a lot of redundancy and inefficiencies due to trying to working around bugs. I also had to fix some bugs involving the camera, which now has a sort of death "animation."
+* What are you going to do next?
+     I'm a bit behind due to being sick with a stomach bug and a cold, but I just need to build a better level and just a simple start and end scene. All the mechanics are done.
+* Do you need any help with anything? did you go to code help desk or 3D help desk?
+     I don't need help with too much, just need to catch up on my build.
