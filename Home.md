@@ -116,6 +116,10 @@ Leo: https://phive.itch.io/uphill-bike-to-school<br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo <br>
 https://github.com/PPhive/Intermediate-Game-Dev-Midterm
 
+Lianna: https://https://lp1826.itch.io/week-6-midterm<br>
+https://github.com/the-imitator/Fear-Factor<br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
+
 # week 5, midterm milestone 2 due Oct 9
 
 ### schedule swap next week: Mon, Oct 7 is lab; Weds, Oct 9 is lecture
