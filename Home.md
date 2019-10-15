@@ -112,6 +112,10 @@ Mickey: https://mickeymouska.itch.io/scary-house-1-2 <br>
 https://github.com/mickeytorres/ScaryHouse <br> 
 https://github.com/mickeytorres/ScaryHouse/wiki/Devlog
 
+Leo: https://phive.itch.io/uphill-bike-to-school<br> 
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo <br>
+https://github.com/PPhive/Intermediate-Game-Dev-Midterm
+
 # week 5, midterm milestone 2 due Oct 9
 
 ### schedule swap next week: Mon, Oct 7 is lab; Weds, Oct 9 is lecture
