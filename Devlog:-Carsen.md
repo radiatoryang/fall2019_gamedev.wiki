@@ -38,3 +38,11 @@ My midterm concept is going to be off of my experiences swiping into the subway 
 This past week, I focused mainly on actually prototyping the space that you will be playing in, trying to make a primitive subway station looking place before I model and add the more complex objects with Maya. I also worked on finishing my main swiping mechanic (with just one or 2 bugs to fix, which I will probably seek help with during class) before I work on the actual level design. I have rethought some of the main mechanics for my game, and instead will be focusing more on *getting* to the swiping machine being difficult rather than only the action of swiping itself (which will still not be too easy though). I'm thinking of putting in things like obstacles (mainly people most likely) that will impede your movement through the station to get to your goal.
 
 Overall, I think I am decently on-track with the game even though this week I ended up getting a little less done with the programming than I wished. Once that gets done, however, I think things will come together fast.
+
+# Week 6: Midterm Check-In 2
+
+For this week, I finished building out the map (there's a "train" now!) and am now testing out different avenues for the level design. You can now win and lose the game, as you are racing against the timer before the train leaves. I also added a few subway-goers to the station, who rudely bump you backwards if you run into them, making things harder to get to the turnstile. 
+
+Next week, I'll be looking to add the models I need to the game and to tweak the level design a bit to make things a bit more interesting and difficult. For the models, a nicer subway train, NPC character models, and some decorative elements would be priority. If I have time, I'm thinking of adding a random element to the levels, where every time you load the game the layout and challenges are a bit different. 
+
+Help wise, things are more or less working well. The main bugs that remain are ones that have already been discussed.
