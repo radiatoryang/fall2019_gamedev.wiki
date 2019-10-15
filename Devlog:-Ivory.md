@@ -14,6 +14,7 @@ do you need any help with anything? did you go to code help desk or 3D help desk
 - I may need help with 3D animation but that depends on if I have time. I also have a question about how to add the cat arm and make the effect of the arm pushing the objects.
 
 2019-10-8
+
 what did you do last week?
 - I had a new idea and I decided to go with my new idea. The player is going to be act as my cat and jump around of my room. The goal is to knock all of the things down to the ground. I have already made the model and a sample scene and now i am going to do the animation.
 
