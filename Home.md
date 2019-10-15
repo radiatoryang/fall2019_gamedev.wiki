@@ -66,6 +66,10 @@ Ivory: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory<br>
 https://github.com/ayesen/CatGame <br>
 https://ivoryx.itch.io/untiled-cat-game
 
+Ginele: https://gt1113.itch.io/chest-day-the-game 
+https://github.com/gintanis/Gym-Game-Preview
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
+
 # week 5, midterm milestone 2 due Oct 9
 
 ### schedule swap next week: Mon, Oct 7 is lab; Weds, Oct 9 is lecture
