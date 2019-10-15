@@ -41,8 +41,16 @@ free PDF: http://10print.org/ ... respond with ~100 words total...
 - What does the 10PRINT result resemble? How would you use it for a game?
 
 ***
-turn in your midterm here: https://itch.io/jam/gamedev-fall-2019-midterms
+turn in your midterm here: https://itch.io/jam/gamedev-fall-2019-midterms , but paste a link to your devlog 7 below:
 ***
+
+
+
+
+
+
+
+
 
 # week 6, midterm milestone 3 due Oct 15
 ### no school on Oct 14; instead, Monday schedule on Oct 15! SEE YOU ON TUESDAY
