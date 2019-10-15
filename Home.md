@@ -46,6 +46,10 @@ Jacquelyn: https://jacquelynz.itch.io/midterm-test-3
 https://github.com/Jacquelynz/MidTermProject_shuttlebus
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
+Cooper: 
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
+https://github.com/Cooper-Yang/GamDevKeirin
+
 Sammy: https://penguincoco.itch.io/the-elf-trying-to-reach-the-shelf-3
 https://github.com/penguincoco/IntGameDevMidterm
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
