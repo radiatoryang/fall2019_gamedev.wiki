@@ -45,6 +45,12 @@ What I'm working on now is just art passing and tuning, having more trouble with
 Overall though I feel good about the project and will be adding to it more after the midterm.
 
 
+# Devlog 6
+
+Still modeling, life got type crazy and I haven't really made any headway, however, the gameplay is mad complete and I just need to all the art. I've collected reference images for all the things I want to model for the mall think I'm gonna head in PS1 style low poly direction. 
+
+Excited to get painting stuff and doing it up in wild Memphis style for the mall. 
+
 
 
 
