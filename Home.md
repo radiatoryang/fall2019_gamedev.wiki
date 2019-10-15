@@ -74,6 +74,10 @@ Ginele: https://gt1113.itch.io/chest-day-the-game
 https://github.com/gintanis/Gym-Game-Preview
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 
+Mickey: https://mickeymouska.itch.io/scary-house-1-2 <br> 
+https://github.com/mickeytorres/ScaryHouse <br> 
+https://github.com/mickeytorres/ScaryHouse/wiki/Devlog
+
 # week 5, midterm milestone 2 due Oct 9
 
 ### schedule swap next week: Mon, Oct 7 is lab; Weds, Oct 9 is lecture
