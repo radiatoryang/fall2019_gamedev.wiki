@@ -61,4 +61,4 @@ I made the game finish-able from start to end. There is a start screen, there is
 ###What are you going to do next?
 I'm going to make another meter, which is like "practice gained" and then a goal for the player to get, which is a certian amount of "practice gained." The problem with gaining practice is that you need to be touching the violin, and if you are the dad will be berating you. I also need to put all of the audio files in, but that's pretty easy because I'd just need to make more room in the random.range i stuff in the programming. I also need to make the "dad" asset and the "abby body" asset and then the "behind the arch" asset. I'm not completely sure if I want to have clips of myself playing the violin in there, maybe getting better as the levels progress?
 ###Do you need any help with anything? did you go to code help desk or 3D help desk?
-I'm only having problems with UnityUI being buggy, I'll probably go to one of my programmer friends for help.
+I'm only having problems with UnityUI being buggy when built in WebGL, I'll probably go to one of my programmer friends for help.
