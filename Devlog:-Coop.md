@@ -1,3 +1,13 @@
+# Week6_10.14
+1. **what did you do last week?**
+* It is a short week so there is not much. I did some models of tracks and add the trigger.
+2. **what are you going to do next?**
+MayaMayaMayaMayaMayaMaya!!!
+3. **do you need any help with anything? did you go to code help desk or 3D help desk?**
+I need help with maya! I need to and I will.
+
+***
+
 # Week5_10.5
 1. **What did you do last week?**
 * Keep working on the AI system. So I still decide to make a racing game. I make the enemy move along a path(using the nodes).
