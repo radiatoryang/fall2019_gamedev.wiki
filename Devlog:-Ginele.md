@@ -49,3 +49,12 @@ what do you need help with? are you going to code help desk or 3D art help desk?
  I'm going to need help creating a meter that increases and decreases with the players actions.
 how do you feel about your progress so far?
 I'm happy about the progress I've made in the past week as I struggled with making the workout system smooth but now each workout station runs pretty smoothly.
+
+
+Week 6 
+what did you do last week?
+Last week I had added a text box that gives the player instructions on how to do a workout as well as a meter that increases as the player works out. 
+what are you going to do next?
+I'm going to make the game end a bit better since the player can win by working out at only one area. I'm also going to work on polishing the game controls and movement and then add things made in maya 
+do you need any help with anything? did you go to code help desk or 3D help desk?
+I will need help properly ending the game. The meter is able to rise when the player is at any of the 3 stations however I want it to be able to stop when the player works out at a station for a certain amount of time. 
