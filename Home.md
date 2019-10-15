@@ -62,6 +62,9 @@ Carsen: https://loch-nesrac.itch.io/subway-swipe-prototype //
 https://github.com/carsendecker/IGD-Midterm-Game //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
 
+Ivory: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory<br>
+https://github.com/ayesen/CatGame <br>
+https://ivoryx.itch.io/untiled-cat-game
 
 # week 5, midterm milestone 2 due Oct 9
 
