@@ -54,3 +54,11 @@ I need help with textures and like applying them to models but I assume we are l
 I'm okay, definitely having to cut out some stuff just for my own emotional sake and for the sake of time and other projects/classes/work. I do enjoy what I'm making, but it's a little more vulnerable than what I'm used to making for my usual games.
 
 > ** ROBERT: ** I think navigating your personal boundaries, with what you're comfortable putting into your art, is a vital part of growing as an artist, so I'm glad you're reflecting on that. Also, I'm almost always a fan of scoping down, so good job with making that decision.
+
+## Devlog for 10/15/2019
+###What did you do last week?
+I made the game finish-able from start to end. There is a start screen, there is an end screen. There are parameters for an end, but there isn't a difference between the "win" and "lose" state. Unsure if there should be a difference, I think if there is it should be an arcade type of game, where the end is always the same but you can get a better score the longer you last.
+###What are you going to do next?
+I'm going to make another meter, which is like "practice gained" and then a goal for the player to get, which is a certian amount of "practice gained." The problem with gaining practice is that you need to be touching the violin, and if you are the dad will be berating you. I also need to put all of the audio files in, but that's pretty easy because I'd just need to make more room in the random.range i stuff in the programming. I also need to make the "dad" asset and the "abby body" asset and then the "behind the arch" asset. I'm not completely sure if I want to have clips of myself playing the violin in there, maybe getting better as the levels progress?
+###Do you need any help with anything? did you go to code help desk or 3D help desk?
+I'm only having problems with UnityUI being buggy, I'll probably go to one of my programmer friends for help.
