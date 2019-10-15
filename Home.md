@@ -58,6 +58,11 @@ George: https://georgemachado.itch.io/supplicate-v3 //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George //
 https://github.com/George-Machado/SupplicateMidterm
 
+Carsen: https://loch-nesrac.itch.io/subway-swipe-prototype //
+https://github.com/carsendecker/IGD-Midterm-Game //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
+
+
 # week 5, midterm milestone 2 due Oct 9
 
 ### schedule swap next week: Mon, Oct 7 is lab; Weds, Oct 9 is lecture
