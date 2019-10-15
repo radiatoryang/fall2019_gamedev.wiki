@@ -34,9 +34,9 @@ your homework assignments will be listed below here...
 add links to (1) gameplay complete WebGL prototype, (2) your GitHub repo, and (3) your devlog below here...
 ***
 
-
-
-
+Adam: https://adamax.itch.io/interdev-midterm-milestone-3
+https://github.com/Adamaximum/InterDevMidterm
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
 
 
