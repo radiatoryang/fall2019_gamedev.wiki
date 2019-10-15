@@ -54,8 +54,8 @@ Abby: https://kirijo.itch.io/practicing
 https://github.com/ASYelsub/Violin-Sim
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 
-George: https://georgemachado.itch.io/supplicate-v3//
-https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George//
+George: https://georgemachado.itch.io/supplicate-v3 //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George //
 https://github.com/George-Machado/SupplicateMidterm
 
 # week 5, midterm milestone 2 due Oct 9
