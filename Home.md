@@ -46,6 +46,10 @@ Jacquelyn: https://jacquelynz.itch.io/midterm-test-3
 https://github.com/Jacquelynz/MidTermProject_shuttlebus
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
+Sammy: https://penguincoco.itch.io/the-elf-trying-to-reach-the-shelf-3
+https://github.com/penguincoco/IntGameDevMidterm
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
+
 # week 5, midterm milestone 2 due Oct 9
 
 ### schedule swap next week: Mon, Oct 7 is lab; Weds, Oct 9 is lecture
