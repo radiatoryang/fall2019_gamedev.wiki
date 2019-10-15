@@ -18,9 +18,9 @@ your homework assignments will be listed below here...
 - must maintain a Git repo on GitHub and update it each week, or I will give you a lower midterm grade
 - TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED, NO OK GO MUSIC, ONLY A LITTLE ANIME ALLOWED (5% maximum)... you must write the majority of the code and make the majority of 3D assets
 
-# MIDTERM MILESTONE 4, due October 
+# MIDTERM MILESTONE 4, due Oct 21
 
-### your midterm is due on Monday (Oct 21)... make sure you submit before the timer locks you out!
+### your midterm is due on Monday @ 4 PM... submit before the timer locks you out!
 the complete midterm deliverable is in the form of your itch.io WebGL project page: https://itch.io/jam/gamedev-fall-2019-midterms
 - you can update / patch your game afterwards, but no guarantee when I grade it
 - if you are sick / have a bad life situation / overwhelming workload, Slack DM me by Friday Oct 18 11:59pm for a possible extension on your due date
