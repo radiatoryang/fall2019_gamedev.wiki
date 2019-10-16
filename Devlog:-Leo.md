@@ -79,4 +79,12 @@ I might make the game a first-person game to go around building the actual rider
 
 Now it's definitely the time to implement the realistic peddling system according to the rotation of the wheel. I will have animated UI for that I guess.
 
-I definitely would like some help on the realistic steering, although for now, the transform might do as well. It now also part of my strech goal.
+I definitely would like some help on the realistic steering, although for now, the transform might do as well. It now also part of my stretch goal.
+
+------------------
+06 Midterm Process2
+Oct 12th/2019
+
+I fixed the broken model of wheels and managed to make a working turning system in the but bypassing constrained rigid bodies, but instead used a spring joint from above, which also provided this nice little shake while riding the bike. I also improved and revised the track to make it actually 2 min worthy while resetting the checkpoints.
+
+In terms of goals left. Fixing the climbing mechanic is definitely the top concern. I would definitely need to model cars and animated them. I also need to get the slippery ground done but I believe it won't be too hard. UI and sounds would definitely be prioritized. 
