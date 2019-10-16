@@ -120,6 +120,11 @@ Lianna: https://https://lp1826.itch.io/week-6-midterm<br>
 https://github.com/the-imitator/Fear-Factor<br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
 
+James:
+https://hoshikawaginza4chome.itch.io/mid-term <br>
+https://github.com/PAPAPAPAYA/midterm <br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
+
 # week 5, midterm milestone 2 due Oct 9
 
 ### schedule swap next week: Mon, Oct 7 is lab; Weds, Oct 9 is lecture
@@ -185,6 +190,11 @@ Leo:
 https://phive.itch.io/uphill-bike-to-school <br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo <br>
 https://github.com/PPhive/Intermediate-Game-Dev-Midterm
+
+James:
+https://hoshikawaginza4chome.itch.io/mid-term <br>
+https://github.com/PAPAPAPAYA/midterm <br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 
 ## WEEK 4: MIDTERM MILESTONE 1, due Sept 30
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
