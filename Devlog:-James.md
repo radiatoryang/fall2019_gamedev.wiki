@@ -1,4 +1,13 @@
-week 5:
+week 5:<br>
+what did you do last week?<br>
+I finished the basic gameplay. Details are in my commit messages.<br>
+what are you going to do next? <br>
+I am going to first fix some issues from the playtest. Then change the place holder art with actual art. Finally if there is time I would add simple animations, maybe. <br>
+what do you need help with? are you going to code help desk or 3D art help desk? <br>
+Currently I am good. <br>
+how do you feel about your progress so far? <br>
+I can say I am not too worried based on feedbacks from playtest.
+***
 week 4:
 ***
 1. which of Michael Brough's steps seem most important to you? why?
