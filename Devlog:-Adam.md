@@ -1,3 +1,11 @@
+# Devlog 7: October 21, 2019
+* **What is the difference between platform studies and critical code studies?**
+
+* **In the “RND(1)” in 10PRINT, What does the “1” do?**
+
+* **What does the 10PRINT result resemble? How would you use it for a game?**
+
+
 # Devlog 6: October 15, 2019
 * **what did you do last week?**
 
