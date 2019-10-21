@@ -1,3 +1,13 @@
+# Week7_10.20
+1. **What is the difference between platform studies and critical code studies?**
+* CCS contains platform studies, it also contains software studies.
+2. **In the “RND(1)” in 10PRINT, What does the “1” do?**
+* It means random between 0 and 1.
+3. **What does the 10PRINT result resemble? How would you use it for a game?**
+* It is a loop printing a random character. It could use to generate a random level. 
+
+***
+
 # Week6_10.14
 1. **what did you do last week?**
 * It is a short week so there is not much. I did some models of tracks and add the trigger.
