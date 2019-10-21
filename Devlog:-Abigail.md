@@ -62,3 +62,10 @@ I made the game finish-able from start to end. There is a start screen, there is
 I'm going to make another meter, which is like "practice gained" and then a goal for the player to get, which is a certian amount of "practice gained." The problem with gaining practice is that you need to be touching the violin, and if you are the dad will be berating you. I also need to put all of the audio files in, but that's pretty easy because I'd just need to make more room in the random.range i stuff in the programming. I also need to make the "dad" asset and the "abby body" asset and then the "behind the arch" asset. I'm not completely sure if I want to have clips of myself playing the violin in there, maybe getting better as the levels progress?
 ###Do you need any help with anything? did you go to code help desk or 3D help desk?
 I'm only having problems with UnityUI being buggy when built in WebGL, I'll probably go to one of my programmer friends for help.
+##Devlog for 10/21/2019
+###What is the difference between platform studies and critical code studies?
+Platform studies: hardware based, tech based, OS based. Critical code studies: CS Philosophy, considers platform studies and the language something is written in, coding conventions, etc.
+###In the “RND(1)” in 10PRINT, What does the “1” do?
+The 1 is the seed that the random number will be returned for. It's like seeds with minecraft world generation.
+###What does the 10PRINT result resemble? How would you use it for a game?
+The 10PRINT result prints shit endlessly until it's told to stop, it's a neverending loop until something interrupts it. Not completely sure what this is, though, may need to go more in-depth.
