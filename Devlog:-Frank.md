@@ -59,8 +59,8 @@ So far so good. I did have a lot of questions but Google answers them before I m
 
 # **Week7**
 **What is the difference between platform studies and critical code studies?**  
-CCS utilizes critical theories to explain the source code of a computer, using methods such as close reading while considering its historical, biographical, and social backgrounds; However, platform studies focus on the platform in which the code is written. Such as hardware systems, operating systems, or virtual machines.
+CCS utilizes critical theories to explain the source code of a computer, using methods such as close reading while considering its historical, biographical, and social backgrounds; However, platform studies focus on the platform in which the code is written. Such as hardware systems, operating systems, or virtual machines.  
 **In the “RND(1)” in 10PRINT, What does the “1” do?**  
-"1" is a 'seed' for the random number function. It ensures the random sequence is deterministic.
+"1" is a 'seed' for the random number function. It ensures the random sequence is deterministic.  
 **What does the 10PRINT result resemble? How would you use it for a game?**  
 The result seems similar to int = Random.Range(0,1) if(1) print '/'; if(2) print '\' as in Unity C#. I think it's great for world generation such as Minecraft or whatnot.  
