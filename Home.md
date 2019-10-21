@@ -54,6 +54,8 @@ Mickey: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
 
 Adam: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
+Frank: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
+
 
 ***
 
