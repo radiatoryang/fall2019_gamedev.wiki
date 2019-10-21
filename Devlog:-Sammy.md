@@ -3,7 +3,7 @@ _1. What is the difference between platform studies and critical code studies?_
 
 Platform studies focuses on the hardware and operating system on which the code runs. Critical code studies analyses code in a more holistic way--it takes platform studies into account, but also considers authorship, design process, function, coding conventions, language, etc… 
 
-_2. What is the “RND(1)” in 10PRINT? What does the “1” do? _
+_2. What is the “RND(1)” in 10PRINT? What does the “1” do?_
 
 It returns a “random” number between 0 and 1. The number, whilst hard to predict, is not truly random because it always still follows the same sequence--if RND is called consistently at the same moment (ex, at startup), it will always produce the same number. 
 The 1 is the seed with which RND will produce a number. 
