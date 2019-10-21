@@ -2,10 +2,13 @@ IDK What Week We're On Anymore: <br>
 
 * What is the difference between platform studies and critical code studies?
 
+Platform studies is what the program is running on, like whatever hardware it's on. Critical Code studies is more like the computer science philosophy. It goes over like the language the code is in, I think? I didn't fully understand. 
 
-* 
+* RND(1), what does 1 mean? 
+Not completely sure I understood what this meant, but I think it's a parameter? Is it binary, or can there be numbers between other than 0 or 1? 
 
-*
+* What can you use 10PRINT for? 
+For anything where you need repeated numbers, I had it explained to me that it would probably work for something like procedural generation, but again, I don't really get how this would work from the reading alone. I would probably need to hear it explained in class or see how it would work to understand it. 
 
 ***
 
