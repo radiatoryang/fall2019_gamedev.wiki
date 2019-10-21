@@ -42,21 +42,20 @@ free PDF: http://10print.org/ ... respond with ~100 words total...
 
 ***
 turn in your midterm here: https://itch.io/jam/gamedev-fall-2019-midterms , but paste a link to your devlog 7 below:
-
-Sammy: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
-Abby: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
-Carsen: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
-Mickey: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey //
-
 ***
 
+Sammy: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
+
+Abby: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
+
+Carsen: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
+
+Mickey: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey 
 
 
 
 
-
-
-
+***
 
 # week 6, midterm milestone 3 due Oct 15
 ### no school on Oct 14; instead, Monday schedule on Oct 15! SEE YOU ON TUESDAY
