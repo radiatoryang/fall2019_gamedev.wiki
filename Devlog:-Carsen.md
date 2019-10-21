@@ -46,3 +46,11 @@ For this week, I finished building out the map (there's a "train" now!) and am n
 Next week, I'll be looking to add the models I need to the game and to tweak the level design a bit to make things a bit more interesting and difficult. For the models, a nicer subway train, NPC character models, and some decorative elements would be priority. If I have time, I'm thinking of adding a random element to the levels, where every time you load the game the layout and challenges are a bit different. 
 
 Help wise, things are more or less working well. The main bugs that remain are ones that have already been discussed.
+
+# Week 7: 10 PRINT
+
+Critical Code Studies focuses a lot on applying critical theory and close reading, looking at all the different aspects (language, conventions, etc) of the source code of something. Conversely, platform studies looks at the actual hardware and operating system that the program is used on and how those influence how the code is written.
+
+I believe that the 1 is used as a seed for the RND function, which helps makes it produce basically the same output every time it is called.
+
+The result looks very much like a maze, which could be useful to make a game where you want an infinite/very large maze!
