@@ -44,6 +44,7 @@ free PDF: http://10print.org/ ... respond with ~100 words total...
 turn in your midterm here: https://itch.io/jam/gamedev-fall-2019-midterms , but paste a link to your devlog 7 below:
 
 Sammy: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
+Abby: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 
 ***
 
