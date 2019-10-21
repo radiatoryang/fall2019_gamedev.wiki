@@ -1,3 +1,18 @@
+# Week 7 - 10PRINT Introduction
+_1. What is the difference between platform studies and critical code studies?_
+
+Platform studies focuses on the hardware and operating system on which the code runs. Critical code studies analyses code in a more holistic way--it takes platform studies into account, but also considers authorship, design process, function, coding conventions, language, etc… 
+
+_2. What is the “RND(1)” in 10PRINT? What does the “1” do? _
+
+It returns a “random” number between 0 and 1. The number, whilst hard to predict, is not truly random because it always still follows the same sequence--if RND is called consistently at the same moment (ex, at startup), it will always produce the same number. 
+The 1 is the seed with which RND will produce a number. 
+
+_3. What does the 10PRINT result resemble? How would you use it for a game?_
+
+10PRINT will generate something and continue to run until it is interrupted. Perhaps this could be used for generating maps, environments, textures, etc…? 
+
+
 # Week 6 - Midterm Project Milestone 3
 I continued to work on the interaction between objects and tweaked the character movement. Added a lot of objects into the scene (both items that can be picked up and win items) now that the interactions are working a little better. Also added a (rather ugly, but functional) main menu. Changed the collection of bananas to entering a trigger zone rather than pressing a button like with all other objects (previous biggest bug). Most importantly, finished the win condition (collect all of the bananas in the scene and all controls will freeze themselves except for pressing 1 to restart). 
 This week I plan to create a new player model and a few more objects in Maya. I also plan to rework the actions that can be taken after collecting all of the bananas (such as adding buttons rather than just always pressing 1 to restart). There is one small bug that I have yet to tackle (that I will probably go to code help desk on Tuesday for)--the text saying “press ‘x’ to stack” is only appearing for the first instance of trying to stack one particular object. For subsequent times picking up that same object and approaching another one, the “stack” feature still works, but the text doesn’t show itself. 
