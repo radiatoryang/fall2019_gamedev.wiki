@@ -58,6 +58,8 @@ Frank: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
 Coop: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
 
+Jacquelyn: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
+
 ***
 
 # week 6, midterm milestone 3 due Oct 15
