@@ -1,3 +1,11 @@
+2019-10-21
+
+What is the difference between platform studies and critical code studies?
+In the “RND(1)” in 10PRINT, What does the “1” do?
+What does the 10PRINT result resemble? How would you use it for a game?
+
+
+
 2019-10-15
 
 what did you do last week?
