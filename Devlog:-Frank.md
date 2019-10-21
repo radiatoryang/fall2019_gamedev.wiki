@@ -55,3 +55,12 @@ At this point, I'm really feeling the advantage of keeping the project small and
 For next week I'm planning on art passing the entire project (while, it's about to due, after all). I kept a list of things to model when doing this week's work so that I won't miss an object or two.
 **do you need any help with anything? did you go to code help desk or 3D help desk?**  
 So far so good. I did have a lot of questions but Google answers them before I made it to the help desk, which is fantastic.  
+
+
+# **Week7**
+**What is the difference between platform studies and critical code studies?**  
+CCS utilizes critical theories to explain the source code of a computer, using methods such as close reading while considering its historical, biographical, and social backgrounds; However, platform studies focus on the platform in which the code is written. Such as hardware systems, operating systems, or virtual machines.
+**In the “RND(1)” in 10PRINT, What does the “1” do?**  
+"1" is a 'seed' for the random number function. It ensures the random sequence is deterministic.
+**What does the 10PRINT result resemble? How would you use it for a game?**  
+The result seems similar to int = Random.Range(0,1) if(1) print '/'; if(2) print '\' as in Unity C#. I think it's great for world generation such as Minecraft or whatnot.  
