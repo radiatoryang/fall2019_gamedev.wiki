@@ -83,3 +83,13 @@ I'm going to code all the function this game will have such as checking timetabl
 
 do you need any help with anything? did you go to code help desk or 3D help desk?
 For now, I'm able to fix every problems I have so I didn't go to. I think I can imagine how to code all the functions I want.
+
+# devlog 7
+What is the difference between platform studies and critical code studies?
+Platform studies focuses on e lower computational levels (platforms) while critical code studies is the application of critical theory and hermeneutics to the interpretation of computer source code incorporated with cultural and social backgrounds.
+
+In the “RND(1)” in 10PRINT, What does the “1” do?
+1 is the current seed of producing number when giving any positive value and the results are always the same.
+
+What does the 10PRINT result resemble? How would you use it for a game?
+Maze-like game? Games that requires huge random numbers?
