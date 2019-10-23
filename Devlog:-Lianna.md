@@ -50,3 +50,19 @@
      I'm a bit behind due to being sick with a stomach bug and a cold, but I just need to build a better level and just a simple start and end scene. All the mechanics are done.
 * Do you need any help with anything? did you go to code help desk or 3D help desk?
      I don't need help with too much, just need to catch up on my build.
+
+**Week 7 : 10PRINT Chapter 10 "Introduction"** : 
+* What is the difference between platform studies and critical code studies?
+     Platform studies is the study of the platform itself that code is used on, not so much code itself, while critical code studies is the study of code and its structures, communications, etc. Both are in the same field, but they focus on different parts of the field.
+* In the “RND(1)” in 10PRINT, What does the “1” do?
+     The 1 tells RND to produce a psuedorandom number based on the current seed.
+* What does the 10PRINT result resemble? How would you use it for a game?
+     10PRINT resembles a maze. I can imagine using something like this to make procgen maze dungeon or something.
+
+**Week 8 : 10PRINT Chapter 25 "REM Ports To Other Platforms"** : 
+* Which of the ports do you like most? What does the book say about it?
+     I like the Apple II port of 10PRINT the most. It's the one that looks the most similar to the original C64 one, both in code and in result. The book says this is like the sibling to the Commodore 64 because the processors are the same, so Apple II was like the easiest port to make.
+* What is an "esolang"? What's the point of an esolang?
+     An esolang is short for "esoteric (programming) language" and is basically a programming language that was created to "be unique, difficult to program in, or just plain weird" (according to the Esolang Wiki).
+* In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+     There are so many here I'd like to look more into.... Two that jump out to me are JSFuck and Whitespace because it seems like a good way to just prank someone by hiding code, especially since JSFuck works anywhere that can read JavaScript.
