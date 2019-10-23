@@ -24,7 +24,7 @@ respond with 100-ish words
 
 ## procedural generation tech demo
 - go to https://github.com/radiatoryang/nyu_vlambeerLab
-- FORK the repo to your account, then CLONE your fork to your laptop (in GitHub copy the ".git" Clone URL from the green button, then in SourceTree select "File > New / Clone" and paste the URL)
+- FORK the repo to your account, then CLONE your fork to your laptop (in GitHub copy the "https" Clone URL from the green button, then in SourceTree select "File > New / Clone" and paste the URL)
     - you MUST push your updated code to your fork, or else you will lose credit on this assignment
 - open the project folder in Unity, open Assets/scripts/Pathmaker.cs, and read the instructions!
 
