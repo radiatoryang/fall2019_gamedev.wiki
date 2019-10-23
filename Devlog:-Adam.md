@@ -1,3 +1,11 @@
+# Devlog 8: October 28, 2019
+* **Which of the ports do you like most? What does the book say about it?**
+
+* **What is an "esolang"? What's the point of an esolang?**
+
+* **In this list of esolangs, which is your favorite / which is most interesting to you? Why?**
+
+
 # Devlog 7: October 21, 2019
 * **What is the difference between platform studies and critical code studies?**
 
