@@ -5,6 +5,8 @@
 your homework assignments will be listed below here...
 ***
 
+![](https://camo.githubusercontent.com/eba64eead5a2cf051c8aa772e728d44e5b5c3678/687474703a2f2f7777772e766c616d626565722e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031332f30342f6c6576656c332e676966)
+
 # WEEK 8: PROC GEN LAB, due October 28
 - I'll have your midterm grades done next week...
 - if your midterm project and/or midterm grade is B- or less, I will Slack DM you written feedback / rationale
@@ -36,6 +38,8 @@ add links to (1) your prototype WebGL player, (2) your GitHub fork, and (3) your
 
 
 ***
+
+![](https://mymodernmet.com/wp/wp-content/uploads/2017/04/famous-self-portraits-thumbnail.jpg)
 
 # MIDTERM: AUTOBIO GAME, due Oct 21
 - choose a memory, moment, or aspect of your real life / daily routine / identity
