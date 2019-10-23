@@ -1,3 +1,11 @@
+# Week8_10.24
+1. **Which of the ports do you like most? What does the book say about it?**
+* Peral. Because it is more object-oriented and readable. But the output is graphically bad because it doesn't look like a maze.
+2. **What is an "esolang"? What's the point of an esolang?**
+* Esolang is a programming language designed to test the boundaries of codes. It's also a kind of art.
+3. **In this list of esolangs, which is your favorite / which is most interesting to you? Why?**
+* Shakespeare. It is artistic and poetic, though it is not very understandable. 
+
 # Week7_10.20
 1. **What is the difference between platform studies and critical code studies?**
 * CCS contains platform studies, it also contains software studies.
