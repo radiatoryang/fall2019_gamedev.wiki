@@ -5,6 +5,38 @@
 your homework assignments will be listed below here...
 ***
 
+# WEEK 8: PROC GEN LAB, due October 28
+- I'll have your midterm grades done next week...
+- if your midterm project and/or midterm grade is B- or less, I will Slack DM you written feedback / rationale
+- if you want feedback on your project / class performance no matter what, just DM me ("I'd like midterm feedback") and I will happily write you some
+
+## complete the "if statements" handout; we'll go over it next week
+- you won't be penalized for wrong answers; this is to practice your code fluency; spend 20 minutes on it
+- if you do this with a partner, make sure you understand your answers
+
+## devlog 8, read 10PRINT ch 25 "PORTS TO OTHER PLATFORMS" (free PDF at http://10print.org)
+respond with 100-ish words
+- Which of the ports do you like most? What does the book say about it?
+- What is an "esolang"? What's the point of an esolang?
+- In [this list of esolangs](https://en.wikipedia.org/wiki/Esoteric_programming_language#Examples), which is your favorite / which is most interesting to you? Why? 
+
+## procedural generation tech demo
+- go to https://github.com/radiatoryang/nyu_vlambeerLab
+- FORK the repo to your account, then CLONE your fork to your laptop (in GitHub copy the ".git" Clone URL from the green button, then in SourceTree select "File > New / Clone" and paste the URL)
+    - you MUST push your updated code to your fork, or else you will lose credit on this assignment
+- open the project folder in Unity, open Assets/scripts/Pathmaker.cs, and read the instructions!
+
+***
+add links to (1) your prototype WebGL player, (2) your GitHub fork, and (3) your devlog
+***
+
+
+
+
+
+
+***
+
 # MIDTERM: AUTOBIO GAME, due Oct 21
 - choose a memory, moment, or aspect of your real life / daily routine / identity
 - keep it small (you have 4 weeks), keep it short (1-4 minutes long)
