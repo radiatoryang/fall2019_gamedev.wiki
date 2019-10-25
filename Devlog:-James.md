@@ -1,3 +1,12 @@
+week 7?:<br>
+What is the difference between platform studies and critical code studies?<br>
+Platform studies focus on the platforms that the codes run, while CCS looks at the full context of the source code.<br>
+
+In the “RND(1)” in 10PRINT, What does the “1” do?<br>
+It is a seed for generating a set of random numbers.<br>
+What does the 10PRINT result resemble? How would you use it for a game?<br>
+A maze. Maybe I can use it to generate a map.<br><br>
+
 week 5:<br>
 what did you do last week?<br>
 I finished the basic gameplay. Details are in my commit messages.<br><br>
