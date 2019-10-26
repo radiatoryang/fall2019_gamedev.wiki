@@ -3,7 +3,7 @@
 
 * **What is an "esolang"? What's the point of an esolang?**
 
-* **In this list of esolangs, which is your favorite / which is most interesting to you? Why?**
+* **In [this list of esolangs](https://en.wikipedia.org/wiki/Esoteric_programming_language#Examples), which is your favorite / which is most interesting to you? Why?**
 
 
 # Devlog 7: October 21, 2019
