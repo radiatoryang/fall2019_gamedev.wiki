@@ -1,10 +1,15 @@
 # Devlog 8: October 28, 2019
 * **Which of the ports do you like most? What does the book say about it?**
 
+My favorite port is probably the Unicode Perl one, which can use certain characters to more-or-less recreate the Ten Print maze. The book said of ASCII Perl that its difference in kerning makes certain combinations of slashes wider than others, disrupting the clean connection of the maze being constructed. Printing the Unicode characters 9585 and 9586 in lieu of the slashes and telling Perl that it can output in Unicode makes a much more visually appealing image.
+
 * **What is an "esolang"? What's the point of an esolang?**
+
+An "esolang" or esoteric language, is created to test the limits of programming language design and comment on programming languages themselves. It strives for universality while being syntactically constrained. The point of an esolang is to confuse and amuse, giving it an intriguing property without necessarily understanding how the program works.
 
 * **In [this list of esolangs](https://en.wikipedia.org/wiki/Esoteric_programming_language#Examples), which is your favorite / which is most interesting to you? Why?**
 
+I think my favorite is ArnoldC. Creating a language based off of an actor's one-liners sounds incredibly fun, and potentially even more so when writing off of it. Especially if that actor is Arnold.
 
 # Devlog 7: October 21, 2019
 * **What is the difference between platform studies and critical code studies?**
