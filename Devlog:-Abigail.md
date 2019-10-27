@@ -75,4 +75,4 @@ The 10PRINT result prints shit endlessly until it's told to stop, it's a neveren
 ### Which of the ports do you like most? What does the book say about it?
 I like the Unicode Pearl port, just because it looks like a crazy maze like the original 10Print but more squashed together. For me, the lines connecting is really important, because then it gives the onlooker a meandering confused feeling of the original 10Print. The book says that instead of using / and \, it uses characters 9585 and 9586 to be printed because the contemporary slashes on that program don't fit the correct dimensions/aesthetics of the original 10Print, which I think is cool that we have power to manipulate and port in such a way where we can just make new characters to get what we want.
 ### What is an "esolang"? What's the point of an esolang?
-###I n this list of esolangs, which is your favorite / which is most interesting to you? Why?
+### In this list of esolangs, which is your favorite / which is most interesting to you? Why?
