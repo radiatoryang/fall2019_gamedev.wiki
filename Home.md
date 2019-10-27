@@ -31,7 +31,9 @@ respond with 100-ish words
 ***
 add links to (1) your prototype WebGL player, (2) your GitHub fork, and (3) your devlog
 ***
-
+Leo: https://phive.itch.io/maze-generator<br>
+https://github.com/PPhive/nyu_vlambeerLab<br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo
 
 
 
