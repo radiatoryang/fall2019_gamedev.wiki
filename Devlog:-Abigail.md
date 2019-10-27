@@ -1,6 +1,6 @@
 # Abigail Yaffe's devlog wiki page.
 
-## Devlog for 9/8/2918
+## Devlog for 9/8/2019
 ### Which industry role(s) sound the best and/or worst to you?
 So I have a lot of interests and I could see myself fitting comfortable into most roles in the industry. I'd be happy either being a creative director or an "underling," as long as I believe the creative director is doing good work. Of course it would take some time for me to get to my ideal position, which is creative director, but these other jobs are the things I think I'd have most fun doing in a meditative, service-giving way. I'm lucky to love so many parts of making games, and all of the things I've listed are things I've tried out on my own before.
 The best: art director, animator, composer, writer, gameplay programmer, level designer, creative director, UI designer
@@ -69,3 +69,10 @@ Platform studies: hardware based, tech based, OS based. Critical code studies: C
 The 1 is the seed that the random number will be returned for. It's like seeds with minecraft world generation.
 ###What does the 10PRINT result resemble? How would you use it for a game?
 The 10PRINT result prints shit endlessly until it's told to stop, it's a neverending loop until something interrupts it. Not completely sure what this is, though, may need to go more in-depth.
+
+##Devlog for 10/28/2019
+###Which of the ports do you like most? What does the book say about it?
+I like the Unicode Pearl port, just because it looks like a crazy maze like the original 10Print but more squashed together. For me, the lines connecting is really important, because then it gives the onlooker a meandering confused feeling of the original 10Print. The book says that instead of using / and \, it uses characters 9585 and 9586 to be printed because the contemporary slashes on that program don't fit the correct dimensions/aesthetics of the original 10Print, which I think is cool that we have power to manipulate and port in such a way where we can just make new characters to get what we want.
+###What is an "esolang"? What's the point of an esolang?
+
+###In this list of esolangs, which is your favorite / which is most interesting to you? Why?
