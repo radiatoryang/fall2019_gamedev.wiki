@@ -88,3 +88,11 @@ Oct 12th/2019
 I fixed the broken model of wheels and managed to make a working turning system in the but bypassing constrained rigid bodies, but instead used a spring joint from above, which also provided this nice little shake while riding the bike. I also improved and revised the track to make it actually 2 min worthy while resetting the checkpoints.
 
 In terms of goals left. Fixing the climbing mechanic is definitely the top concern. I would definitely need to model cars and animated them. I also need to get the slippery ground done but I believe it won't be too hard. UI and sounds would definitely be prioritized. 
+
+------------------
+08 PORTS TO OTHER PLATFORMS
+Oct 26th/2019
+
+My favorite port of 10 print has to be the Unicode Perl port. I love the diamond shape simply aesthetically. While it's not exactly loyal to the original code. It's smooth connections to me, excels even the original 10 print on BASIC.
+
+An Esolang is an experimental programming language designed not for public usability, but simply as a form of artistic expression or "inside communications". Out of the list of Esolang, my favorite is Befunge. I looked up the language online and noticed how it uses "arrows" like ">" "<" "v" to guide the flow of code, which is really interesting as despite the fact that it's actually a more graphical way to present flow of logic. It doesn't seem more convenient than real java, but its indeed an interesting way of looking at codes.
