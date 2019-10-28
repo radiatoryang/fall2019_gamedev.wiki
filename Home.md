@@ -72,7 +72,9 @@ Ivory: https://ivoryx.itch.io/procgen<br>
 https://github.com/ayesen/nyu_vlambeerLab/tree/newprocgen<br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
 
-
+Ginele: https://gt1113.itch.io/park-maker
+https://github.com/gintanis/nyu_vlambeerLab
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 ***
 
 ![](https://mymodernmet.com/wp/wp-content/uploads/2017/04/famous-self-portraits-thumbnail.jpg)
