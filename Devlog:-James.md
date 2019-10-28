@@ -1,10 +1,12 @@
-week8:
-Which of the ports do you like most? What does the book say about it?
-I like the third one which is done with PATH. It says the code to realize the maze is itself a maze. It is very interesting, partially because it is a very interesting programming language.
+week8:<br>
+Which of the ports do you like most? What does the book say about it?<br>
+I like the third one which is done with PATH. It says the code to realize the maze is itself a maze. It is very interesting, partially because it is a very interesting programming language.<br>
 
-What is an "esolang"? What's the point of an esolang?
+What is an "esolang"? What's the point of an esolang?<br>
+An "esolang" is an "esoteric language", a programming language that was created to be fun and interesting and confusing at the same time. To test the limit of programming language design and comment on the programming language.<br>
 
-In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+In this list of esolangs, which is your favorite / which is most interesting to you? Why?<br>
+There are a few that I like, but my favorite may be Pikachu due to the short but great description.<br>
 
 week 7?:<br>
 What is the difference between platform studies and critical code studies?<br>
