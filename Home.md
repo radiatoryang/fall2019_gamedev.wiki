@@ -48,7 +48,8 @@ https://github.com/Jacquelynz/nyu_vlambeerLab
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
 Adam: https://adamax.itch.io/street-prop-generator
-
+https://github.com/Adamaximum/nyu_vlambeerLab
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
 ***
 
