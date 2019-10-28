@@ -58,3 +58,14 @@ what are you going to do next?
 I'm going to make the game end a bit better since the player can win by working out at only one area. I'm also going to work on polishing the game controls and movement and then add things made in maya 
 do you need any help with anything? did you go to code help desk or 3D help desk?
 I will need help properly ending the game. The meter is able to rise when the player is at any of the 3 stations however I want it to be able to stop when the player works out at a station for a certain amount of time. 
+
+Week 9 
+
+Which of the ports do you like most? What does the book say about it?
+ The Unicode Perl port seems more pleasing to the eye compared to the others. I think when it comes down to code, smoothness should be considered highly important. 
+
+What is an "esolang"? What's the point of an esolang?
+ Esolang is a type of coding language that is used with other languages. In a way, it guides the code and comments on them. The point of it is not really serious since it's only experimental and not practical like other traditional languages.
+
+In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+ArnoldC is my favorite because it reminds me of the way I like to use random comments within my code to let me know what to do in a humorous way. 
