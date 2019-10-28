@@ -6,7 +6,7 @@ What is an "esolang"? What's the point of an esolang?<br>
 An "esolang" is an "esoteric language", a programming language that was created to be fun and interesting and confusing at the same time. To test the limit of programming language design and comment on the programming language.<br>
 
 In this list of esolangs, which is your favorite / which is most interesting to you? Why?<br>
-There are a few that I like, but my favorite may be Pikachu due to the short but great description.<br>
+There are a few that I like, but my favorite may be Pikachu due to the short but great description.<br><br>
 
 
 week 7?:<br>
