@@ -1,3 +1,16 @@
+# Week 8 - 10PRINT Chapter 25
+_1. Which of the ports do you like the most? What does the book say about it?_
+
+The Unicode Perl port of 10PRINT because it looks most like a complete maze. It’s also the port in which the lines look the smoothest. The use of Unicode characters is what gives the output its less pixelated, connected appearance. 
+
+_2. What is an “esolang”? What’s the point of an esolang?_
+An esolang--eso standing for “esoteric”--describes a programming language that was designed for experimentation, or a joke, rather than practical programming.
+
+_3. In this list of esolangs, which is your favorite/which is most interesting to you? Why?_
+
+Piet seems the most interesting because I like languages that have a more graphical output. Also, the output looks like modern art (literally looks like something straight out of MOMA), which makes me think about the “definition” of art. If a computer can replicate it perfectly, does it count as art? Is art and freedom of expression one of the things that’s being taken over by automation? 
+
+
 # Week 7 - 10PRINT Introduction
 _1. What is the difference between platform studies and critical code studies?_
 
