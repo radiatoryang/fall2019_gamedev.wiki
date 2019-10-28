@@ -1,3 +1,10 @@
+# Devlog 9: October 4, 2019
+* **what type of prototype is example 2, and why?**
+
+* **what type of prototype is example 10, and why?**
+
+* **what kind of prototype are you making for the final project, and why?**
+
 # Devlog 8: October 28, 2019
 * **Which of the ports do you like most? What does the book say about it?**
 
