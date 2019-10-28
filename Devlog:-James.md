@@ -1,6 +1,9 @@
 week8:
 Which of the ports do you like most? What does the book say about it?
+I like the third one which is done with PATH. It says the code to realize the maze is itself a maze. It is very interesting, partially because it is a very interesting programming language.
+
 What is an "esolang"? What's the point of an esolang?
+
 In this list of esolangs, which is your favorite / which is most interesting to you? Why?
 
 week 7?:<br>
