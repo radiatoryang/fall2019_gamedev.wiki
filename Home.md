@@ -68,6 +68,11 @@ Carsen:
 https://github.com/carsendecker/nyu_vlambeerLab //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
 
+Ivory: https://ivoryx.itch.io/procgen<br>
+https://github.com/ayesen/nyu_vlambeerLab/tree/newprocgen<br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
+
+
 ***
 
 ![](https://mymodernmet.com/wp/wp-content/uploads/2017/04/famous-self-portraits-thumbnail.jpg)
