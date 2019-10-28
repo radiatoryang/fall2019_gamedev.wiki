@@ -64,7 +64,7 @@ CCS utilizes critical theories to explain the source code of a computer, using m
 "1" is a 'seed' for the random number function. It ensures the random sequence is deterministic.  
 **What does the 10PRINT result resemble? How would you use it for a game?**  
 The result seems similar to int = Random.Range(0,1) if(1) print '/'; if(2) print '\' as in Unity C#. I think it's great for world generation such as Minecraft or whatnot.  
-# **Week7**
+# **Week8**
 **Which of the ports do you like most? What does the book say about it?**  
 Even though the functionality is not hard to copy, it's not going to be an easy port as 10 Print requires the precise font to from its world. Different systems will have different default fonts and each of them rotates a bit different from each other. I like the Javascript one. The book tells us about the tweak of using Unicode characters, which I thought was pretty cool.  
 **What is an "esolang"? What's the point of an esolang?**  
