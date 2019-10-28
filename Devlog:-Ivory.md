@@ -12,9 +12,13 @@ In this list of esolangs, which is your favorite / which is most interesting to 
 # 2019-10-21
 
 What is the difference between platform studies and critical code studies?
-In the “RND(1)” in 10PRINT, What does the “1” do?
-What does the 10PRINT result resemble? How would you use it for a game?
+- CCS contains both platform studies and software studies. CCS is a set of methodology for the exegesis code while platform studies focuses on the platforms that runs code.
 
+In the “RND(1)” in 10PRINT, What does the “1” do?
+- to let the code always produce the same number once the random number is generate
+
+What does the 10PRINT result resemble? How would you use it for a game?
+- it is a loop pringting random number. It can be used to generate random number, patterns or even levels.
 
 
 # 2019-10-15
