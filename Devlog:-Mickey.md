@@ -1,3 +1,12 @@
+* Which of the ports do you like most? What does the book say about it?
+I think the Unicode Perl looks the best with the 10PRINT, just because there's no gaps and look the most together out of all the ports they list. The book says that Perl uses two different characters to create the overlap between characters so there's no gaps like the other ports have when doing 10PRINT. 
+* What is an "esolang"? What's the point of an esolang?
+An esolang is short for an esoteric programming language. They are how a program is written, they can mainly be used to communicate something to a program efficiently and minimalistic. There's a lot of different reasons for why an esolang is structured a certain way, but overall they are how the program needs to be written.  
+* In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+LOLCODE looks so weird and hilarious, but also ArnoldC is super cool looking too. I feel like they would be relatively easy to remember just because of how absurd they are, while still being simple enough to understand how to use them. 
+
+***
+
 IDK What Week We're On Anymore: <br> 
 
 * What is the difference between platform studies and critical code studies?
