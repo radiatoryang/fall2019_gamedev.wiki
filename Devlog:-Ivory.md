@@ -1,4 +1,15 @@
-2019-10-21
+# 2019-10-28
+
+Which of the ports do you like most? What does the book say about it?
+- I like PATH because it is very concise seems hard to understand, kind of like a secret code language. The book said it borrows from Brainfuck and Befunge and turns a lot of words to symbols, like using the > < to express direction.
+
+What is an "esolang"? What's the point of an esolang?
+- an "esolang" is short for Esoteric programming language. This type of language is not used for mainstream programming but more like a type of art expressed by programming language or something more obescure to use while hacking.
+
+In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+- Befunge. The multiple dimension concept is really cool especially with writing the words upside down or flipped. 
+
+# 2019-10-21
 
 What is the difference between platform studies and critical code studies?
 In the “RND(1)” in 10PRINT, What does the “1” do?
@@ -6,7 +17,7 @@ What does the 10PRINT result resemble? How would you use it for a game?
 
 
 
-2019-10-15
+# 2019-10-15
 
 what did you do last week?
 - I finish making the level and complete the game. I wrote the script of pushing and counting scores and also a timer.
@@ -21,7 +32,7 @@ what are you going to do next?
 do you need any help with anything? did you go to code help desk or 3D help desk?
 - I may need help with 3D animation but that depends on if I have time. I also have a question about how to add the cat arm and make the effect of the arm pushing the objects.
 
-2019-10-8
+# 2019-10-8
 
 what did you do last week?
 - I had a new idea and I decided to go with my new idea. The player is going to be act as my cat and jump around of my room. The goal is to knock all of the things down to the ground. I have already made the model and a sample scene and now i am going to do the animation.
@@ -35,7 +46,7 @@ what do you need help with? are you going to code help desk or 3D art help desk?
 how do you feel about your progress so far?
 - I feel like I am a little behind the schedule because I changed my idea several times, but most models and codes can be reused so I think I am able to catch up.
 
-2019-9-29
+# 2019-9-29
 
 which of Michael Brough's steps seem most important to you? why?
 - To me the most important step seems to be tie all the things together, because when I was doing the GMTK this summer, our group didn't have enough time to finish up, but we really got some good animation and codes and elements that can still build as a game, even it didn't have the effect that we expected. I learned from that experience that the most important thing for a game is to look complete, even if it is not as complete as what you planned. For GMTK we didn't manage to finish up, but if i'm about to do it again I would try to wrap things up and tie them together at last.
@@ -49,7 +60,7 @@ what will happen in it? how big will your game world be? can you build all that?
 what will be hard to make? foresee any difficulties? what do you need to learn to do?
 - I think the most difficult task for me is to manage the light source and think of the different small games that I can put into the screens.
 
-2019-9-21
+# 2019-9-21
 Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
 
 - The user make renders because he wants to see if the shape is right and see the model's effect. We dont't regularly make renders in Maya because we can see the model instantly in Maya's render.
@@ -67,7 +78,7 @@ Google any 3D modeling tool other than Max, Maya, or Blender. What's it called? 
 - I found zbrush on Google and it was another famous 3D modeling tool. Many of the AAA games nowadays are using Zbrush like God of War. It seems like Zbrush can really make realistic and detailed models with various of textures, so I really want to try using it. Also, the system of Zbrush is more like a drawing system where you can use "pen" to carve out the shape like doing sculpture, so this makes this tool really convinient for details.
 
 
-2019-9-15
+# 2019-9-15
 
 Why do we rely on triangles instead of quads (squares) in 3D graphics?
 
@@ -87,7 +98,7 @@ Pick a part of the video where you thought either "wow that makes so much sense"
 > **ROBERT**: there's actually many types of AA too... MSAA is the common old-fashioned way (https://www.khronos.org/opengl/wiki/Multisampling) but many modern games use TAA (https://en.wikipedia.org/wiki/Temporal_anti-aliasing)
 
 
-2019-9-6
+# 2019-9-6
 
 The Door Problem Devlog: 
 
