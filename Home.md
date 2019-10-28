@@ -6,7 +6,7 @@ your homework assignments will be listed below here...
 ***
 
 # FINAL PROJECT: clone a game
-- Everyone is going to have to make at least 1 Maya model and code at least 1 system.
+- everyone must make at least 1 Maya model, and code at least 1 system.
 - I made Slack channels for each group to share files / links... I'm there and Suyi is there too
 - on Wednesday we will go over GitHub repo initialization, prototyping, and initial scope planning
 
