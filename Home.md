@@ -39,7 +39,9 @@ Abby: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 https://github.com/ASYelsub/nyu_vlambeerLab
  https://kirijo.itch.io/procgen
 
-
+Frank: https://zz2194.itch.io/procedural-generation
+https://github.com/zz2194/nyu_vlambeerLab
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
 ***
 
