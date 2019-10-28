@@ -1,4 +1,5 @@
 ### PART A: setup group collaboration systems (in-class)
+0. *make sure you're all using the same version of Unity!*
 1. one person should initialize a GitHub repo with a blank Unity project
 2. everyone should CLONE the repo
 3. in SourceTree, make a branch called "[your_name]-develop" (e.g. "robert-develop")
