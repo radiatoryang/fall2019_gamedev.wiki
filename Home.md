@@ -112,6 +112,10 @@ George: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George//
         https://github.com/George-Machado/nyu_vlambeerLab //
         https://georgemachado.itch.io/loose-boof-tech-demo
 
+Lianna: https://lp1826.itch.io/week-8-procgenlab <br>
+https://github.com/the-imitator/nyu_vlambeerLab <br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
+
 ***
 
 ![](https://mymodernmet.com/wp/wp-content/uploads/2017/04/famous-self-portraits-thumbnail.jpg)
