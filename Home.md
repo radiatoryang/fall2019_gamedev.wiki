@@ -5,6 +5,33 @@
 your homework assignments will be listed below here...
 ***
 
+# FINAL PROJECT: clone a game
+- Everyone is going to have to make at least 1 Maya model and code at least 1 system.
+- I made Slack channels for each group to share files / links... I'm there and Suyi is there too
+- on Wednesday we will go over GitHub repo initialization, prototyping, and initial scope planning
+
+## Week 09, Final milestone 1, due Nov 4
+
+### final project prep and prototyping
+go to our class wiki page ["LAB: starting your final project"](https://github.com/radiatoryang/fall2019_gamedev/wiki/LAB:-Starting-your-Final-Project)
+
+### devlog 10, "What Do Prototypes Prototype?"
+read this paper by Apple engineers http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.224.2119 and respond with ~100 words:
+- what type of prototype is example 2, and why?
+- what type of prototype is example 10, and why?
+- what kind of prototype are you making for the final project, and why?
+
+***
+link to your group's github repo and your devlog (no WebGL required this week)
+***
+
+
+
+
+
+
+***
+
 ![](https://camo.githubusercontent.com/eba64eead5a2cf051c8aa772e728d44e5b5c3678/687474703a2f2f7777772e766c616d626565722e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031332f30342f6c6576656c332e676966)
 
 # WEEK 8: PROC GEN LAB, due October 28
