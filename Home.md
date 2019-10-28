@@ -81,7 +81,8 @@ https://github.com/mickeytorres/nyu_vlambeerLab <br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
 
 George: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George//
-   https://github.com/George-Machado/nyu_vlambeerLab
+        https://github.com/George-Machado/nyu_vlambeerLab //
+        https://georgemachado.itch.io/loose-boof-tech-demo
 
 ***
 
