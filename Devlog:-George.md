@@ -51,6 +51,10 @@ Still modeling, life got type crazy and I haven't really made any headway, howev
 
 Excited to get painting stuff and doing it up in wild Memphis style for the mall. 
 
+# Devlog 8
+
+The Unicode pearl port of 10 print is my favorite because PETSCII is mad pretty. As for the esolangs JSFUCK IS RAD cause it says fuck
+
 
 
 
