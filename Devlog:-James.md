@@ -1,3 +1,8 @@
+week8:
+Which of the ports do you like most? What does the book say about it?
+What is an "esolang"? What's the point of an esolang?
+In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+
 week 7?:<br>
 What is the difference between platform studies and critical code studies?<br>
 Platform studies focus on the platforms that the codes run, while CCS looks at the full context of the source code.<br>
