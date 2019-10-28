@@ -59,6 +59,10 @@ James: https://hoshikawaginza4chome.itch.io/procgen-anticlimate-desert-maker<br>
 https://github.com/PAPAPAPAYA/nyu_vlambeerLab<br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 
+Cooper: https://splendid-mandax.itch.io/drunkgenerator
+https://github.com/Cooper-Yang/nyu_vlambeerLab
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
+
 Carsen: 
 //
 https://github.com/carsendecker/nyu_vlambeerLab //
