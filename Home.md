@@ -51,6 +51,10 @@ Adam: https://adamax.itch.io/street-prop-generator
 https://github.com/Adamaximum/nyu_vlambeerLab
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
+Sammy: https://penguincoco.itch.io/procedural-generation 
+https://github.com/penguincoco/nyu_vlambeerLab
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
+
 ***
 
 ![](https://mymodernmet.com/wp/wp-content/uploads/2017/04/famous-self-portraits-thumbnail.jpg)
