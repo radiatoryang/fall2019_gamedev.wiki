@@ -55,6 +55,10 @@ Sammy: https://penguincoco.itch.io/procedural-generation
 https://github.com/penguincoco/nyu_vlambeerLab
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 
+James: https://hoshikawaginza4chome.itch.io/procgen-anticlimate-desert-maker<br>
+https://github.com/PAPAPAPAYA/nyu_vlambeerLab<br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
+
 ***
 
 ![](https://mymodernmet.com/wp/wp-content/uploads/2017/04/famous-self-portraits-thumbnail.jpg)
