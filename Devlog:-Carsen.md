@@ -54,3 +54,11 @@ Critical Code Studies focuses a lot on applying critical theory and close readin
 I believe that the 1 is used as a seed for the RND function, which helps makes it produce basically the same output every time it is called.
 
 The result looks very much like a maze, which could be useful to make a game where you want an infinite/very large maze!
+
+# Week 8: 10 PRINT Chapter 25
+
+I think the Perl port looks the best in terms of recreating the original program, although a little squished, and the book affirms this with how the unicode characters approximate the original characters better. Although I am still kind of partial to the PATH implementation, just because it is so insanely different from the original 10 PRINT. I like what the book says on it as well, calling PATH "intentionally perverse" which the program output reflects well.
+
+An "esolang" is short for an "esoteric programming language", which is basically a language that is created to be intentionally weird or subversive of normal programming conventions. The point could be as a statement about programming languages or just as a joke/fun project.
+
+I really like Piet, as would likely be very hard to use, but is a much more visual language than the other crazy ones. This makes it much more pleasing since even if you have no idea what's going on in the program, it is still pretty to look at! 
