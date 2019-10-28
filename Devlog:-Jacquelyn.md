@@ -93,3 +93,13 @@ In the “RND(1)” in 10PRINT, What does the “1” do?
 
 What does the 10PRINT result resemble? How would you use it for a game?
 Maze-like game? Games that requires huge random numbers?
+
+# devlog 8
+Which of the ports do you like most? What does the book say about it?
+I like the port from Commodore 64 to AppleSoft BASIC. It says that it is like one of the "siblings" of Commodore 64 since it is very similar. AppleSoft BASIC uses the same processor and it also supports floating numbers. However, the output is not satisfying because the "/" and "\" slashes do not span the entire square so they don't meet each other.
+
+What is an "esolang"? What's the point of an esolang?
+An esolang is a kind of esoteric programming languages. The point is as a joke and it does not have any commercial values. It looks cool.
+
+In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+Brainfuck sounds the most interesting. Probably because of the name it has, it looks cool to code using a minimum number of characters (only eight). It is fun to using repeating characters.
