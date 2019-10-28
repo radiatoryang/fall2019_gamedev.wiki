@@ -8,6 +8,7 @@ An "esolang" is an "esoteric language", a programming language that was created 
 In this list of esolangs, which is your favorite / which is most interesting to you? Why?<br>
 There are a few that I like, but my favorite may be Pikachu due to the short but great description.<br>
 
+
 week 7?:<br>
 What is the difference between platform studies and critical code studies?<br>
 Platform studies focus on the platforms that the codes run, while CCS looks at the full context of the source code.<br>
