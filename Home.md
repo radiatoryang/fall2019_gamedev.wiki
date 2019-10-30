@@ -23,7 +23,7 @@ read this paper by Apple engineers http://citeseerx.ist.psu.edu/viewdoc/summary?
 - what kind of prototype are you making for the final project, and why?
 
 ***
-link to your group's github repo and your devlog (no WebGL required this week)
+link to (1) your personal branch on your group's github repo, and (2) your devlog... (no WebGL required this week)
 ***
 
 
