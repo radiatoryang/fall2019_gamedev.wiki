@@ -16,7 +16,7 @@ your homework assignments will be listed below here...
 - go to our class wiki page ["LAB: starting your final project"](https://github.com/radiatoryang/fall2019_gamedev/wiki/LAB:-Starting-your-Final-Project)
 - everyone should be ready to show their progress to the group
 
-### devlog 10, "What Do Prototypes Prototype?"
+### devlog 9, "What Do Prototypes Prototype?"
 read this paper by Apple engineers http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.224.2119 and respond with ~100 words:
 - what type of prototype is example 2, and why?
 - what type of prototype is example 10, and why?
