@@ -3,8 +3,9 @@
 1. one person should initialize a GitHub repo with a blank Unity project
 2. the repo owner should go into the repo settings, and add every group member's username as a "Collaborator"
 3. everyone should CLONE the repo
-4. in SourceTree, make a branch called "[your_name]-develop" (e.g. "robert-develop")
-5. make a new scene file called "[your_name]-scene", and commit and push that file to your branch... to start off, you should each work in your own scenes... don't work inside the same scene file for now!
+4. in SourceTree, make a BRANCH called "[your_name]-develop" (e.g. "robert-develop")
+5. make a new scene file called "[your_name]-scene", and COMMIT and PUSH that file to your branch
+    (for now, do not work inside the same scene file!)
 
 ### PART B: project planning (in-class)
 1. finalize group consensus: which game do you want to clone?
