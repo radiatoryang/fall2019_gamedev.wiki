@@ -104,7 +104,7 @@ An esolang is a kind of esoteric programming languages. The point is as a joke a
 In this list of esolangs, which is your favorite / which is most interesting to you? Why?
 Brainfuck sounds the most interesting. Probably because of the name it has, it looks cool to code using a minimum number of characters (only eight). It is fun to using repeating characters.
 
-#devlog 9
+# devlog 9
 what type of prototype is example 2, and why?
 Example 2 is a "look and feel" prototype because it was built to test and get direct feedback from the audience whether this is a good user interface. This prototype is not made to test the function or the actual implement that will be do with this user interface, so it's a "look and feel" prototype.
 
