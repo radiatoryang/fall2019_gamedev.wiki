@@ -71,3 +71,10 @@ Even though the functionality is not hard to copy, it's not going to be an easy 
 Esolang is to test the boundaries of a programming language. The whole point is to experiment with different kinds of programming art styles of a language.  
 **In this list of esolangs, which is your favorite / which is most interesting to you? Why?**  
 I think Brainfuck is pretty cool. Not only it has a cool name but it also embodies the soul of an esoteric language: weirdness and obfuscated.  
+# **Week9**
+**what type of prototype is example 2, and why?**  
+Example 2 is a perfect expression of a look-and-feel model. It discovers the appearance of the handle box so that the users can get quick feedback back to the designers.
+**what type of prototype is example 10, and why?**  
+This is a look-and-feel prototype as there is less of a functional and role aspect. The pizza box inspires the new portable design of a personal computer for a specific user base. It constructs the elementary shape and form of the product design. 
+**what kind of prototype are you making for the final project, and why?**  
+Our project is a heavily functionality-leaned prototype. It unfolds the implementation facets of the game as we made it systematically functions pretty much playable just like the real game.  
