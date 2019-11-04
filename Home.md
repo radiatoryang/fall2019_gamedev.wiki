@@ -1,6 +1,19 @@
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS: 
 - [tutorial slides (NYU login required)](https://docs.google.com/presentation/d/1QftsyvJcZOqQ2Gj3yvnNYLYK0187NpRHPtRa43u12Pw/)
 
+### MERGING WORK AS A GROUP
+a. how to send your files to everyone else: USE A "PULL REQUEST" TO PUT FILES IN MASTER
+    1. commit and push to your branch
+    2. go to github.com and make a PR
+    3. ask others to look at the PR
+		
+b. how to get files from others: MERGE MASTER INTO YOUR BRANCH
+    0. make sure you are on your own branch
+    1. click "Fetch" to update SourceTree
+    2. right-click on the origin/master branch
+    3. and select "Merge"
+    4. resolve merge conflicts, if any
+
 ***
 your homework assignments will be listed below here...
 ***
