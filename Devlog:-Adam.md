@@ -1,9 +1,15 @@
 # Devlog 9: November 4, 2019
 * **what type of prototype is example 2, and why?**
 
+Example 2 is a look and feel prototype, because it focuses on user interface and experience to gain feedback from a general audience on the look and feel. The programming was done in the service of this type of prototype and does not seriously explore the possibilities of the object's greater implementation.
+
 * **what type of prototype is example 10, and why?**
 
+Example 10 is a look and feel prototype, because it roughly is used by a general user as a placeholder for a laptop, to inform designers if a design based on the box is efficient or not, or if any adjustments need to be made to their own design.
+
 * **what kind of prototype are you making for the final project, and why?**
+
+The prototype my group is working on this week for the final project is primarily an implementation prototype, because we are designing systems that interact with the greater game environment. We are not focusing on trying to make the environment look or feel the way we want it to eventually be, nor on the role that interaction with the game would have.
 
 # Devlog 8: October 28, 2019
 * **Which of the ports do you like most? What does the book say about it?**
