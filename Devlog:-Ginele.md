@@ -73,10 +73,10 @@ ArnoldC is my favorite because it reminds me of the way I like to use random com
 
 Week 10 
 what type of prototype is example 2, and why?
-  Example 2 is a "look-and-feel" prototype. In 3D level design, it helps give the developer a sense of how the 3D object looks and feels through a user interface and whether it is promising or not. 
+  Example 2 is a "look-and-feel" (Implementation) prototype. In 3D level design, it helps give the developer a sense of how the 3D object looks and feels through a user interface and whether it is promising or not. 
 
 what type of prototype is example 10, and why?
- Example 10 is also a "look-and-feel" prototype as it is meant to determine how a portable computer should feel as far as weight and size. This prototype is more a physical one rather than using a 3D design.
+ Example 10 is also a "look-and-feel" (Role) prototype as it is meant to determine how a portable computer should feel as far as weight and size. This prototype is more a physical one rather than using a 3D design.
 
 what kind of prototype are you making for the final project, and why?
-I would say we are making more of a look and feel prototype in a digital space. In Doom, the layout of the map is rather unique with many narrow hallways, secret passageways, and architectural objects. Aside from enemies, the look and feel of Doom is a major part of the game. 
+I would say we are making more of a look and feel (Implementation) prototype in a digital space. In Doom, the layout of the map is rather unique with many narrow hallways, secret passageways, and architectural objects. Aside from enemies, the look and feel of Doom is a major part of the game. 
