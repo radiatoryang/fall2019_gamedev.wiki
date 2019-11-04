@@ -1,4 +1,4 @@
-# Devlog 9: October 4, 2019
+# Devlog 9: November 4, 2019
 * **what type of prototype is example 2, and why?**
 
 * **what type of prototype is example 10, and why?**
