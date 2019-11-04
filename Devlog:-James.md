@@ -1,3 +1,11 @@
+week9:<br>
+what type of prototype is example 2, and why?<br>
+It is a look-and-feel prototype because it was used to test if the handle box interface was promising.<br><br>
+what type of prototype is example 10, and why?<br>
+It is also a look-and-feel prototype because it was used to test what form the interactive artifact should have, and was given to an architect to carry it around.<br><br>
+what kind of prototype are you making for the final project, and why?<br>
+We are making an integrated prototype for the final project because we need to clone all the criteria like the player should play the game the same way as the original game, the clone should also look and feel the same with the original game as close as possible, and though we don't need to clone the implementation of the original game, we need to figure out ourselves how to make the actual clone.<br><br>
+
 week8:<br>
 Which of the ports do you like most? What does the book say about it?<br>
 I like the third one which is done with PATH. It says the code to realize the maze is itself a maze. It is very interesting, partially because it is a very interesting programming language.<br>
