@@ -5,7 +5,7 @@
 3. all collaborators should CLONE the repo to their laptops
 4. in SourceTree, everyone should make a BRANCH called `[your_name]-develop` (e.g. "robert-develop")
 5. make a new scene file called `[your_name]-scene`, and COMMIT and PUSH that file to your branch
-    (for now, do not work inside the same scene file!)
+    (for now, you should all work in separate scene files!)
 
 ### PART B: project planning (in-class)
 1. finalize group consensus: which game do you want to clone?
