@@ -14,7 +14,7 @@ your homework assignments will be listed below here...
 ### in-class playtest / check-in
 - aim to have core systems implemented and integrated, in a test level
 - Robert and Suyi will do basic playtesting for usability and debugging
-- you may begin any crucial 3D modeling tasks (main character, power-ups, etc) that significantly affect gameplay or feel
+- you may begin any crucial 3D modeling tasks (main character, power-ups, level design blockout, etc) that significantly affect gameplay or feel
     - remember: everyone must make at least 1 Maya model, and code at least 1 implemented system
 
 ### devlog 10
