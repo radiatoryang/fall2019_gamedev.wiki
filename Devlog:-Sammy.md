@@ -1,3 +1,16 @@
+# Week 9 - "What do Prototypes Prototype?"
+_1. What type of prototype is example 2, and why?_
+
+Example 2 is a “Look-and-Feel” prototype for a 3D space-planning application. The goal of this prototype was to get feedback from users as quickly as possible to see if using the application felt good. 
+
+_2. What type of prototype is example 10, and why?_
+
+Example 10, the “Pizza-box” prototype, is another look and feel prototype. Designers had an architect carry around a pizza box as a stand in for a laptop to observe how the carrier managed the weight and size. 
+
+_3. What kind of prototype are you making for the final project, and why?_
+
+Since the main goal of this project is to clone the systems of a game, my group’s Star Fox 64 clone is primarily an implementation prototype--a prototype concerned with techniques and components used to actually make a product function. 
+
 # Week 8 - 10PRINT Chapter 25
 _1. Which of the ports do you like the most? What does the book say about it?_
 
