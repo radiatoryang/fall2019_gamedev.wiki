@@ -9,6 +9,33 @@ your homework assignments will be listed below here...
 - more details will be provided later
 - everyone must make at least 1 Maya model, and code at least 1 system.
 
+## Week 10, Final milestone 2, due Nov 11
+
+### in-class playtest / check-in
+- aim to have core systems implemented and integrated, in a test level
+- Robert and Suyi will do basic playtesting for usability and debugging
+- you may begin any crucial 3D modeling tasks (main character, power-ups, etc) that significantly affect gameplay or feel
+    - remember: everyone must make at least 1 Maya model, and code at least 1 implemented system
+
+### devlog 10
+- how do you feel about the project?
+- what were you supposed to work on for this week?
+- what were you actually able to complete?
+- what needs to happen next?
+
+***
+link to (1) a PULL REQUEST you made for your branch between Nov 6-11, (2) your devlog
+***
+
+
+
+
+
+
+
+
+***
+
 ## Week 09, Final milestone 1, due Nov 4
 
 ### final project prep and prototyping
