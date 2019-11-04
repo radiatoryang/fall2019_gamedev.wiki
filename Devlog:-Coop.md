@@ -1,3 +1,13 @@
+# Week9_11.3
+1. **what type of prototype is example 2, and why?**
+* It is a "look and feel" prototype since it is focused on the user's experience and their feedback on how they are feeling about this.
+2. **what type of prototype is example 10, and why?**
+* It is also "look and feel". Because it is designed for how to implement the handle of a pizza box to the same size as a laptop and how they feel.
+3. **what kind of prototype are you making for the final project, and why?**
+* It is both a look and feel and implementation project because we want to make a Doom clone that is quite different from the shooters nowadays. But we are doing it differently because we are using a real 3D engine. 
+
+***
+
 # Week8_10.24
 1. **Which of the ports do you like most? What does the book say about it?**
 * Peral. Because it is more object-oriented and readable. But the output is graphically bad because it doesn't look like a maze.
@@ -5,6 +15,8 @@
 * Esolang is a programming language designed to test the boundaries of codes. It's also a kind of art.
 3. **In this list of esolangs, which is your favorite / which is most interesting to you? Why?**
 * Shakespeare. It is artistic and poetic, though it is not very understandable. 
+
+***
 
 # Week7_10.20
 1. **What is the difference between platform studies and critical code studies?**
