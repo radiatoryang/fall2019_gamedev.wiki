@@ -5,7 +5,7 @@ what type of prototype is example 10, and why?<br>
 It is also a look-and-feel prototype because it was used to test what form the interactive artifact should have, and was given to an architect to carry it around.<br><br>
 what kind of prototype are you making for the final project, and why?<br>
 We are making an integrated prototype for the final project because we need to clone all the criteria like the player should play the game the same way as the original game, the clone should also look and feel the same with the original game as close as possible, and though we don't need to clone the implementation of the original game, we need to figure out ourselves how to make the actual clone.<br><br>
-
+***
 week8:<br>
 Which of the ports do you like most? What does the book say about it?<br>
 I like the third one which is done with PATH. It says the code to realize the maze is itself a maze. It is very interesting, partially because it is a very interesting programming language.<br>
@@ -16,7 +16,7 @@ An "esolang" is an "esoteric language", a programming language that was created 
 In this list of esolangs, which is your favorite / which is most interesting to you? Why?<br>
 There are a few that I like, but my favorite may be Pikachu due to the short but great description.<br><br>
 
-
+***
 week 7?:<br>
 What is the difference between platform studies and critical code studies?<br>
 Platform studies focus on the platforms that the codes run, while CCS looks at the full context of the source code.<br>
