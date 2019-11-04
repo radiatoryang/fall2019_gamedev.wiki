@@ -1,3 +1,14 @@
+Another Week Later: 
+
+* what type of prototype is example 2, and why?<br>
+The prototype is a look-and-feel prototype, which is supposed to just give the general "look and feel" of the box thing they were showing in the user interface. It's interactive, but it's not actually functioning how it would function as a finished project, it's just focusing on the artistic aspects of it more than the code itself. 
+* what type of prototype is example 10, and why?<br>
+It was basically a look-and-feel prototype, but it mainly focused on the "feel" aspect. They weighed the inside of a pizza box to what they believed the general weight of the laptop would be, allowing them to figure out that the "laptop" would feel too clunky if it was so rigid. It's how they got the idea of rounded corners be "feel" softer than the pizza box. 
+* what kind of prototype are you making for the final project, and why?<br>
+We're doing an implementation prototype and a look-and-feel combined, Bec cause we need ours to feel like the game and we're implementing our best ways to mimic the systems within the game. 
+
+***
+Week IDK: 
 * Which of the ports do you like most? What does the book say about it?
 I think the Unicode Perl looks the best with the 10PRINT, just because there's no gaps and look the most together out of all the ports they list. The book says that Perl uses two different characters to create the overlap between characters so there's no gaps like the other ports have when doing 10PRINT. 
 * What is an "esolang"? What's the point of an esolang?
