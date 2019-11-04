@@ -66,3 +66,8 @@
      An esolang is short for "esoteric (programming) language" and is basically a programming language that was created to "be unique, difficult to program in, or just plain weird" (according to the Esolang Wiki).
 * In this list of esolangs, which is your favorite / which is most interesting to you? Why?
      There are so many here I'd like to look more into.... Two that jump out to me are JSFuck and Whitespace because it seems like a good way to just prank someone by hiding code, especially since JSFuck works anywhere that can read JavaScript.
+
+**Week 9 : "What Do Prototypes Prototype?"** : 
+* What type of prototype is example 2, and why?
+* What type of prototype is example 10, and why?
+* What kind of prototype are you making for the final project, and why?
