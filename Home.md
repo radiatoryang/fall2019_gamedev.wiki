@@ -46,7 +46,9 @@ https://github.com/ASYelsub/DoomClone
 George: https://github.com/mickeytorres/StarFox_GameDev //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George 
 
-Mickey: https://github.com/mickeytorres/StarFox_GameDev/tree/mickey-develop // https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
+Lianna:<br>
+- https://github.com/Adamaximum/TheStanleyParableClone/tree/Lianna-develop?files=1 <br>
+- https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna<br>
 
 ***
 
