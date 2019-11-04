@@ -34,6 +34,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 James: https://github.com/Adamaximum/TheStanleyParableClone/tree/James-develop <br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 
+Carsen: https://github.com/carsendecker/Stanley-Parable-Remake/tree/carsen-develop //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen
+
 
 ***
 
