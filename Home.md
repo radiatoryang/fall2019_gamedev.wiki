@@ -61,6 +61,11 @@ https://github.com/Jacquelynz/Stanley-Parable-Remake
 Ivory: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
 https://github.com/carsendecker/Stanley-Parable-Remake/branches
 
+Abby:
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
+https://github.com/ASYelsub/DoomClone/tree/Abby-develop
+
+
 ***
 
 
