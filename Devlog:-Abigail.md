@@ -78,3 +78,10 @@ I like the Unicode Pearl port, just because it looks like a crazy maze like the 
 An esolang is an "esoteric programming language." They are usually made for a purpose, either commentary on less "perverse" coding languages or to have a point with specific programs that are made from them.
 ### In this list of esolangs, which is your favorite / which is most interesting to you? Why?
 I like ModiScript because the idea of making a language of quotes just from some famous politician is hilarious. Like because I'm not from India and don't know the impact of Modi's administration in any way, I'm sure I can't comprehend its entire impact, but I still appreciate it in concept: taking the quotes of some person and making it into a programming language.
+## Devlog for 11/4/2019
+### What type of prototype is example 2, and why?
+Look & feel... the point is to get feedback from users and see if the object is the object feels promising or has potential to be "fun".
+### What type of prototype is example 10, and why?
+It's also a look and feel prototype, because by carrying the pizza box they can see how the laptop would feel when carried without having to actually make the laptop with the expensive parts. They can feel and see how it is in the person's hands for the size of the laptop. It's not a role prototype because the pizza box does not fulfill the role of the laptop.
+## What kind of prototype are you making for the final project, and why?
+Our game will be a look and feel prototype because it will not be filling the role of Doom which is already filled by Doom.
