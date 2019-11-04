@@ -69,5 +69,8 @@
 
 **Week 9 : "What Do Prototypes Prototype?"** : 
 * What type of prototype is example 2, and why?
+     Example 2 is more of a look and feel prototype because it focuses on what the experience of using a certain function of the program would be like, rather than implementation or what that function is in context of the whole program. There is, however, just a tad of role prototyping because of the space-planning tests and the fact that there was a clear image of a chair. 
 * What type of prototype is example 10, and why?
+     Example 10 is also a look and feel prototype because it is entirely about how a user would use the prospective architect computer in their every day life, how its shape and weight, adjusted to emulate what the final product would be like, was interacted with along with other tools. 
 * What kind of prototype are you making for the final project, and why?
+     I am making an implementation prototype for the interaction between player and object with a bit of role prototyping. My prototype has the scripts needed to integrate it into the game, but within my scene, there is a small interaction to show how it might be used in game.
