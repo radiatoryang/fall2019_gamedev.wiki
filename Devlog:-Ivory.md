@@ -1,3 +1,9 @@
+# 2019-11-4
+
+what type of prototype is example 2, and why?
+what type of prototype is example 10, and why?
+what kind of prototype are you making for the final project, and why?
+
 # 2019-10-28
 
 Which of the ports do you like most? What does the book say about it?
