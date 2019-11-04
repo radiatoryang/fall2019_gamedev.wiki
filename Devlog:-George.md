@@ -55,6 +55,14 @@ Excited to get painting stuff and doing it up in wild Memphis style for the mall
 
 The Unicode pearl port of 10 print is my favorite because PETSCII is mad pretty. As for the esolangs JSFUCK IS RAD cause it says fuck
 
+# Devlog 9
+
+Example 2 was a prototype to test the "look and feel" of the final artifact, the designers made it, to mock up how users might interact with objects in 3D space and how that might feel with a 2D mouse and get data on whether or not they were headed in the right direction. 
+
+Example 10 was a prototype of a an early laptop that was made with a weighted pizza box to test the "look and feel" --and to a very minimal extent the "role"-- of the final product. This was achieved by giving the box to an architect on a job site to see how it's form and shape worked for the user in their everyday life.  
+
+The prototype I'm currently working on for the final is our level and functionality. I would that this is testing "look and feel" and "implementation" because I'm tweaking variables of the very rudimentary shapes in the scene to see if they behave like the original which requires actual implementation of code.  
+
 
 
 
