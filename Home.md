@@ -65,6 +65,10 @@ Abby:
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 https://github.com/ASYelsub/DoomClone/tree/Abby-develop
 
+Leo: <br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo <br>
+https://github.com/mickeytorres/StarFox_GameDev/tree/leo-develop
+
 
 ***
 
