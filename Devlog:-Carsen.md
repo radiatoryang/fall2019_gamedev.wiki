@@ -62,3 +62,11 @@ I think the Perl port looks the best in terms of recreating the original program
 An "esolang" is short for an "esoteric programming language", which is basically a language that is created to be intentionally weird or subversive of normal programming conventions. The point could be as a statement about programming languages or just as a joke/fun project.
 
 I really like Piet, as would likely be very hard to use, but is a much more visual language than the other crazy ones. This makes it much more pleasing since even if you have no idea what's going on in the program, it is still pretty to look at! 
+
+# Week 9: What do Prototypes Prototype
+
+Example 2 is a type of prototype that focuses on look and feel, as its main goal was to find out whether users enjoyed the feel of interacting with the modeling software and interface, such as with moving a chair around the room.
+
+Example 10 was mainly a rough look and feel prototype. This is because the entire purpose and experimentation behind using the pizza box and such were to measure and approximate how it felt to carry around a laptop of that size and shape.
+
+Our prototype for the final project I think would primarily be a mix of both _look and feel_ and _implementation_. This is because we want to match the actual look and feel of the original game we are cloning, to make it feel as close to the original as possible to the player. It is also partly implementation because we are also taking a look at how exactly the systems we are cloning function and the techniques that were used in the original game, and attempting to replicate them.
