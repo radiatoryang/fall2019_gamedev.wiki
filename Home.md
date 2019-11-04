@@ -57,10 +57,13 @@ https://github.com/ASYelsub/DoomClone
 Jacquelyn：
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 https://github.com/Jacquelynz/Stanley-Parable-Remake
-***
 
 Ivory: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
 https://github.com/carsendecker/Stanley-Parable-Remake/branches
+
+***
+
+
 
 
 ![](https://camo.githubusercontent.com/eba64eead5a2cf051c8aa772e728d44e5b5c3678/687474703a2f2f7777772e766c616d626565722e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031332f30342f6c6576656c332e676966)
