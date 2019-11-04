@@ -96,3 +96,15 @@ Oct 26th/2019
 My favorite port of 10 print has to be the Unicode Perl port. I love the diamond shape simply aesthetically. While it's not exactly loyal to the original code. It's smooth connections to me, excels even the original 10 print on BASIC.
 
 An Esolang is an experimental programming language designed not for public usability, but simply as a form of artistic expression or "inside communications". Out of the list of Esolang, my favorite is Befunge. I looked up the language online and noticed how it uses "arrows" like ">" "<" "v" to guide the flow of code, which is really interesting as despite the fact that it's actually a more graphical way to present flow of logic. It doesn't seem more convenient than real java, but its indeed an interesting way of looking at codes.
+
+------------------
+09 Prototype
+Nov 11th/2019
+
+Example 2 is a partial sample aimed to be easily delivered and reviewed by users to make sure a specific (usually important) aspect of the product satisfies the player. Easily installed, and easily rendered to gain quick reactions. This can be done even before all aspects of a product are prototyped.
+
+Example 10
+
+
+I essentially already made an example 2 of our Starfox clone. I showed my teammates how our controls currently feel, while we don't have to build everything.
+
