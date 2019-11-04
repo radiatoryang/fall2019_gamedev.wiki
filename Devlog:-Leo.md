@@ -101,10 +101,9 @@ An Esolang is an experimental programming language designed not for public usabi
 09 Prototype
 Nov 11th/2019
 
-Example 2 is a partial sample aimed to be easily delivered and reviewed by users to make sure a specific (usually important) aspect of the product satisfies the player. Easily installed, and easily rendered to gain quick reactions. This can be done even before all aspects of a product are prototyped.
+It's a look and feel prototype. Example 2 is a partial sample aimed to be easily delivered and reviewed by users to make sure a specific (usually important) aspect of the product satisfies the player. Easily installed, and easily rendered to gain quick reactions. This can be done even before all aspects of a product are prototyped. 
 
-Example 10
-
+Example 10 a look and feel prototype. It's meant to figure out how an architect would carry their laptop around (which has a similar shape of a pizza box), how do they use it, when do they use it... etc without actually having to build the computer.
 
 I essentially already made an example 2 of our Starfox clone. I showed my teammates how our controls currently feel, while we don't have to build everything.
 
