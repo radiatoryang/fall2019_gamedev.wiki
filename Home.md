@@ -28,7 +28,8 @@ link to (1) your personal branch on your group's github repo, and (2) your devlo
 Adam: https://github.com/Adamaximum/TheStanleyParableClone/tree/Adam-Develop
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
-
+Sammy: https://github.com/mickeytorres/StarFox_GameDev/tree/sammy-develop
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 
 
 ***
