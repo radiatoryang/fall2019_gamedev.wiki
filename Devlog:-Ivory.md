@@ -1,8 +1,13 @@
 # 2019-11-4
 
 what type of prototype is example 2, and why?
+ - Example 2 is a look and feel prototype made to test the user interface and collect feed back. It is more focused on how a single object looks.
+
 what type of prototype is example 10, and why?
+ - Example 10 is also a look and feel prototype because the pizza box is a representation of how the computer's actual shape functioned in real life, so it also focused more on how an object looks.
+
 what kind of prototype are you making for the final project, and why?
+ - For our final project, the maya modeling is more of a look and feel prototype, but when we put it into the game environment and test it, it is more of a role prototype because it shows how the prototype works in an environment with other objects. The whole project is implementation prototype because it focused on how this prototype is used.For this week, i'm prototyping the opening and closing of a door and this is implementation prototype because it is actually modeling the function of the door.
 
 # 2019-10-28
 
