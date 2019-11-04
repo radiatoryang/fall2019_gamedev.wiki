@@ -31,6 +31,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 Sammy: https://github.com/mickeytorres/StarFox_GameDev/tree/sammy-develop
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 
+James: https://github.com/Adamaximum/TheStanleyParableClone/tree/James-develop <br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
+
 
 ***
 
