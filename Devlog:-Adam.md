@@ -1,3 +1,11 @@
+# Devlog 10: November 11, 2019
+
+* **how do you feel about the project?**
+
+* **what are you supposed to do for this week?**
+
+* **what needs to happen next? what is most important to do?**
+
 # Devlog 9: November 4, 2019
 * **what type of prototype is example 2, and why?**
 
