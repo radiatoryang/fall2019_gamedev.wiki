@@ -33,6 +33,9 @@ your homework assignments will be listed below here...
 - you may begin any crucial 3D modeling tasks (main character, power-ups, level design blockout, etc) that significantly affect gameplay or feel
     - remember: everyone must make at least 1 Maya model, and code at least 1 implemented system
 
+### complete the git branching handout
+- we will go over it next week
+
 ### devlog 10
 - how do you feel about the project?
 - what are you supposed to do for this week?
