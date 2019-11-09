@@ -6,7 +6,7 @@ So far, I feel pretty good. I think my group is on the right track and we are ma
 
 * **what are you supposed to do for this week?**
 
-I'm going to continue working on the layout of the main office area, creating more triggers for dialogue and other events.
+I'm going to continue working on the layout of the main office area, creating more triggers for dialogue and other scripted events.
 
 * **what needs to happen next? what is most important to do?**
 
