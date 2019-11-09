@@ -2,9 +2,15 @@
 
 * **how do you feel about the project?**
 
+So far, I feel pretty good. I think my group is on the right track and we are making good time. We have a clear vision of where this project is going to go, so all that's left now is to execute it.
+
 * **what are you supposed to do for this week?**
 
+I'm going to continue working on the layout of the main office area, creating more triggers for dialogue and other events.
+
 * **what needs to happen next? what is most important to do?**
+
+We need to start modeling the various props within the office, as well as set up the triggers so that they work properly. Once we have our two endings working, we can see about stretch goals to include more endings, but that all depends on our timing.
 
 # Devlog 9: November 4, 2019
 * **what type of prototype is example 2, and why?**
