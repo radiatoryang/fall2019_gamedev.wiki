@@ -74,3 +74,9 @@
      Example 10 is also a look and feel prototype because it is entirely about how a user would use the prospective architect computer in their every day life, how its shape and weight, adjusted to emulate what the final product would be like, was interacted with along with other tools. 
 * What kind of prototype are you making for the final project, and why?
      I am making an implementation prototype for the interaction between player and object with a bit of role prototyping. My prototype has the scripts needed to integrate it into the game, but within my scene, there is a small interaction to show how it might be used in game.
+
+
+**Week 10: Devlog 10 (Final, Week 2)** : 
+* How do you feel about the project?
+* What are you supposed to do for this week?
+* What needs to happen next? What is most important to do?
