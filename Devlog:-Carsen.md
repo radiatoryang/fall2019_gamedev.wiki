@@ -70,3 +70,11 @@ Example 2 is a type of prototype that focuses on look and feel, as its main goal
 Example 10 was mainly a rough look and feel prototype. This is because the entire purpose and experimentation behind using the pizza box and such were to measure and approximate how it felt to carry around a laptop of that size and shape.
 
 Our prototype for the final project I think would primarily be a mix of both _look and feel_ and _implementation_. This is because we want to match the actual look and feel of the original game we are cloning, to make it feel as close to the original as possible to the player. It is also partly implementation because we are also taking a look at how exactly the systems we are cloning function and the techniques that were used in the original game, and attempting to replicate them.
+
+# Week 10: Final Project Check-In
+
+I'm feeling pretty good so far about our project, the actual systems and scripted events aren't too hard to program, but there is just a lot of modeling to be done for the many rooms of the game.
+
+This week, I was supposed to get the narration triggers in working order, so when you pass a certain point a certain set of dialogue lines will start playing. 
+
+Next, we need to start doing more modeling and level design work, expanding the level we have right now and adding objects and narration to it as needed. Also possible avenues to do next are recording some dialogue.
