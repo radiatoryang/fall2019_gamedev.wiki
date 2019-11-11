@@ -74,7 +74,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 Mickey: https://github.com/mickeytorres/StarFox_GameDev/pull/19 //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
 
-
+James: https://github.com/Adamaximum/TheStanleyParableClone/pull/11
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 ***
 
 ## Week 09, Final milestone 1, due Nov 4
