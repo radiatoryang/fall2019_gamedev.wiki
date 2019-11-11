@@ -74,6 +74,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 Mickey: https://github.com/mickeytorres/StarFox_GameDev/pull/19 //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
 
+Frank: https://github.com/ASYelsub/DoomClone/pull/13
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
+
 James: https://github.com/Adamaximum/TheStanleyParableClone/pull/11
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 
