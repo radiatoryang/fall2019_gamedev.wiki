@@ -76,6 +76,11 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
 
 James: https://github.com/Adamaximum/TheStanleyParableClone/pull/11
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
+
+Leo: https://github.com/mickeytorres/StarFox_GameDev/tree/leo-develop<br>
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo
+
+
 ***
 
 ## Week 09, Final milestone 1, due Nov 4
