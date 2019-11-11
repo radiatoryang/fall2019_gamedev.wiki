@@ -63,7 +63,9 @@ Example 10 was a prototype of a an early laptop that was made with a weighted pi
 
 The prototype I'm currently working on for the final is our level and functionality. I would that this is testing "look and feel" and "implementation" because I'm tweaking variables of the very rudimentary shapes in the scene to see if they behave like the original which requires actual implementation of code.  
 
+# Devlog 10
 
+I feel really good about the project, terrible in general. I have a cold for like the fourth time this fall and it sucks. But, Star Fox 64 is going great. This week I'm going to have to create models for the asteroids, player pickups, and the bigger level set pieces. The most important thing for sure is finishing the rest of the level. I'm concerned about getting the UI right so I think it may be time to focus on that.
 
 
 
