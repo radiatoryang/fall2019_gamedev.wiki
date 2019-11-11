@@ -106,10 +106,20 @@ Brainfuck sounds the most interesting. Probably because of the name it has, it l
 
 # devlog 9
 what type of prototype is example 2, and why?
-Example 2 is a "look and feel" prototype because it was built to test and get direct feedback from the audience whether this is a good user interface. This prototype is not made to test the function or the actual implement that will be do with this user interface, so it's a "look and feel" prototype.
+Example 2 is a "look and feel" prototype because it was built to test and get direct feedback from the audience whether this is a good user interface. This prototype is not made to test the function or the actual implement that will be done with this user interface, so it's a "look and feel" prototype.
 
 what type of prototype is example 10, and why?
-This is also an "look and feel" prototype with "role" as a minor exploration. The pizza box serves as a model of the architect's computer to let the users actually feel how to carry them and how they weigh. It is designed to test the users' feeling towards this prototype with a little function prototyped. 
+This is also a "look and feel" prototype with "role" as a minor exploration. The pizza box serves as a model of the architect's computer to let the users actually feel how to carry them and how they weigh. It is designed to test the users' feelings towards this prototype with a little function prototyped. 
  
 what kind of prototype are you making for the final project, and why?
-I'm basically making a "role" prototype and also making a “look and feel" prototype in a minor way. I was making the narration triggering system which is a function in the game and also depends largely on the UI system. Thus, I'm also making it to see how people feel about this system. How much should I keep or take out? I think that largely belongs to the "look and feel” category.
+I'm basically making a "role" prototype and also making a “look and feel" prototype in a minor way. I was making the narration triggering system which is a function in the game and also depends largely on the UI system. Thus, I'm also making it see how people feel about this system. How much should I keep or take out? I think that largely belongs to the "look and feel” category.
+
+#devlog 10
+how do you feel about the project?
+I feel that this project looks easy but actually has a lot of work to do. I coded the narration system and I found that it is not simple. I definitely learned something new about coding especially the audio. Besides, I'm responsible for making the majority of models. I feel stressed because there are so many of them but I do think that I learned from doing this project.
+
+what are you supposed to do for this week?
+I was supposed to finish the narration system and make the main models in the first two rooms. I also need to arrange the models in the room and merge them with the code my group members wrote.
+
+what needs to happen next? what is most important to do?
+We need to make endings for the game and make it playable. The most important is the storyline that needs to be done. Despite of that, I will make more detailed models.
