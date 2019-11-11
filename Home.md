@@ -71,6 +71,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
 Ginele: https://github.com/ASYelsub/DoomClone/pull/15 
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 
+Mickey: https://github.com/mickeytorres/StarFox_GameDev/pull/19 //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
+
 
 ***
 
