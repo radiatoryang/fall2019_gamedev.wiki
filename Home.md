@@ -50,6 +50,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 Abby: https://github.com/ASYelsub/DoomClone/pull/16
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 
+Sammy: https://github.com/mickeytorres/StarFox_GameDev/pull/17
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
+
 
 
 
