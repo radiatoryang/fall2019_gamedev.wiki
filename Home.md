@@ -6,6 +6,12 @@ a. how to send your files to everyone else: USE A "PULL REQUEST" TO PUT FILES IN
 
     1. commit and push to your branch
     2. go to github.com and make a PR
+    3. if github says there are merge conflicts, then resolve merge conflicts in SourceTree
+        i. to see merge conflicts in SourceTree, merge master into your branch
+        ii. in SourceTree click "File Status" in sidebar, and look for "⚠️" icons under Unstaged Files
+            - simple resolve: right-click on the conflicted file > Resolve Conflicts... Using Mine / Using Theirs
+            - complex resolve: edit the code in a diff tool or in VS Code, then right-click > Resolve Conflicts > Mark Resolved
+        iii. click "Commit" at the bottom and finish the merge-commit... if you mess up, you can always use right-click > Resolve Conflicts > Restart Merge.
     3. ask others to look at the PR
 		
 b. how to get files from others: MERGE MASTER INTO YOUR BRANCH
