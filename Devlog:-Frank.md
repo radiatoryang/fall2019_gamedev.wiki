@@ -78,3 +78,10 @@ Example 2 is a perfect expression of a look-and-feel model. It discovers the app
 This is a look-and-feel prototype as there is less of a functional and role aspect. The pizza box inspires the new portable design of a personal computer for a specific user base. It constructs the elementary shape and form of the product design.  
 **what kind of prototype are you making for the final project, and why?**  
 Our project is a heavily functionality-leaned prototype. It unfolds the implementation facets of the game as we made it systematically functions pretty much playable just like the real game.  
+# **Week10**
+how do you feel about the project?  
+It's been a very marvelous journey working with team members using Github the first time. It opens the door for a newer level of collaboration. In the past projects, I used to share the file through Google Drive to other programmers, which slows down the progress and doesn't allow us to work at the same time. I ❤️ Github.  
+what are you supposed to do for this week?  
+I'm supposed to continue working on the functionality aspect of the game. I made the enemy AI and now worked out the pick-up system.  
+what needs to happen next? what is most important to do?  
+The next step is to focus on the feel of the game. To model and do art regarding the graphics of the game. Apart from that, another important nuance is to tune the attributes to a smoother experience.  
