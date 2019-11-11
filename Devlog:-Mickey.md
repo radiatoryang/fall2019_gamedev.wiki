@@ -1,3 +1,13 @@
+**Yet another week...** <br>
+* how do you feel about the project?<br>
+I think we're making really good progress on our game. As of right now we can have the player fly around well and have them hit asteroids. There's a basic health element, and we're working on integrating enemies into the code now. 
+* what are you supposed to do for this week?<br>
+for this week, I need to finish up the basic enemy movements, because the ones that make trails are giving me a hard time. At first I tried to just use a trail renderer but realized that there can't be colliders on a trail renderer without giving me a headache if at all, so I'm re-working how I want to do this. It should work similar to how snake would work but I need to figure out how that would work in a 3D space and to make the ai move in a specific pattern. 
+* what needs to happen next? what is most important to do?<br>
+It's most important to make sure we have enemies firing at the player more than even the trail-making enemies, they work now but we need to make it so that bullets are destroyed after entering the trigger and causing damage to either the player or the enemy. I think figuring that out and the health system and how it works with the companion ai is more important than really focusing on art right now. 
+
+***
+
 Another Week Later: 
 
 * what type of prototype is example 2, and why?<br>
