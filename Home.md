@@ -66,6 +66,7 @@ Lianna: https://github.com/Adamaximum/TheStanleyParableClone/pull/9 //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
 
 George: https://github.com/mickeytorres/StarFox_GameDev/pull/23 // 
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
 
 
 
