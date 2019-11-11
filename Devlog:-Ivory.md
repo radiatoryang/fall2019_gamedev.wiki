@@ -1,3 +1,13 @@
+# 2019-11-10
+how do you feel about the project?
+ - The project is fine so far, I was building some models and doing the door open and closing and it was not very hard.
+
+what are you supposed to do for this week?
+ - I am suppose to do more modeling and customize the door for different level and trigger
+
+what needs to happen next? what is most important to do?
+ - We should put everything together and create a game scene. It is important to merge our stuff together and create a prototype level
+
 # 2019-11-4
 
 what type of prototype is example 2, and why?
