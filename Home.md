@@ -44,9 +44,8 @@ your homework assignments will be listed below here...
 ***
 link to (1) a PULL REQUEST you made for your branch between Nov 6-11, (2) your devlog
 ***
-
-
-
+Adam: https://github.com/Adamaximum/TheStanleyParableClone/pull/10
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
 
 
