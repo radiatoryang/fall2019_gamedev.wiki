@@ -99,7 +99,7 @@ An Esolang is an experimental programming language designed not for public usabi
 
 ------------------
 09 Prototype
-Nov 11th/2019
+Nov 4th/2019
 
 It's a look and feel prototype. Example 2 is a partial sample aimed to be easily delivered and reviewed by users to make sure a specific (usually important) aspect of the product satisfies the player. Easily installed, and easily rendered to gain quick reactions. This can be done even before all aspects of a product are prototyped. 
 
@@ -107,3 +107,16 @@ Example 10 a look and feel prototype. It's meant to figure out how an architect 
 
 I essentially already made an example 2 of our Starfox clone. I showed my teammates how our controls currently feel, while we don't have to build everything.
 
+------------------
+09 Prototype
+Nov 11th/2019
+
+Despite having two patients on my team. I'm generally confident about our project in terms of process. I've truly experienced the feeling of being the "tool engineer" of a project. Developing universal prefabs that's easy for others to use and writing manuals is a truly interesting experience. 
+
+I've never felt so lucky about Moduliyzing my player game object and scripts. As I've encountered a major flaw in the design of moving regarding its coordination with the camera. Therefore I've had to rework the motion script, and thankfully, the modular design of my player script made it quite easy. 
+I also:
+--Modeled and practiced the texturing of explosions and lasers. I liked the way they turned out so far. 
+--Made a placeholder functional enemy as Mickey got sick. 
+--Made a google sheet that recorded the looks, placement, and behavior of all enemies in our game.
+
+I would say the entire team should start aiding Mickey on the Enemies. We should definitely start modeling some of the enemies. Since I've done enough modeling. I will implement the Sumersalt function together with George.
