@@ -1,3 +1,16 @@
+# Week 10 - Final Project Milestone 2
+
+_1. How do you feel about the project?_
+
+Feeling pretty good about it! We’ve made it a lot further than I thought we would have by now, which is good! The fundamental player character controls and actions are complete (flying around, shooting). The fundamentals of the scene itself are done as well (moving forward, enemies coming toward player). Also, the team has been working well together (no conflicts of interest or how to implement something, good communication when someone makes changes to someone else’s scripts or assets, etc…). 
+
+_2. What are you supposed to do for this week?_
+This past week I was responsible for fixing shooting scripts. This week the goal is to try and make shooting more general so it can be used by both player and enemy alike (the only difference would be enemy shoots automatically and player shoots with input). 
+
+_3. What needs to happen next? what is most important to do?_
+In terms of overall project, the player health UI element is being implemented this week. In terms of my own role, it’s time to model some assets (like the bomb) and possibly work on the AI for Team Star Fox characters, and possibly help with UI, but tasks for this week haven’t been divided completely yet. 
+
+
 # Week 9 - "What do Prototypes Prototype?"
 _1. What type of prototype is example 2, and why?_
 
