@@ -78,6 +78,7 @@ I like the Unicode Pearl port, just because it looks like a crazy maze like the 
 An esolang is an "esoteric programming language." They are usually made for a purpose, either commentary on less "perverse" coding languages or to have a point with specific programs that are made from them.
 ### In this list of esolangs, which is your favorite / which is most interesting to you? Why?
 I like ModiScript because the idea of making a language of quotes just from some famous politician is hilarious. Like because I'm not from India and don't know the impact of Modi's administration in any way, I'm sure I can't comprehend its entire impact, but I still appreciate it in concept: taking the quotes of some person and making it into a programming language.
+
 ## Devlog for 11/4/2019
 ### What type of prototype is example 2, and why?
 Look & feel... the point is to get feedback from users and see if the object is the object feels promising or has potential to be "fun".
@@ -85,3 +86,11 @@ Look & feel... the point is to get feedback from users and see if the object is 
 It's also a look and feel prototype, because by carrying the pizza box they can see how the laptop would feel when carried without having to actually make the laptop with the expensive parts. They can feel and see how it is in the person's hands for the size of the laptop. It's not a role prototype because the pizza box does not fulfill the role of the laptop.
 ## What kind of prototype are you making for the final project, and why?
 Our game will be a look and feel prototype because it will not be filling the role of Doom which is already filled by Doom.
+
+##Devlog for 11/11/2019
+### How do you feel about the project?
+I'm feeling good about the progress, I feel like we're all doing the different parts that we like and we all like this game enough for it not to be weird. I'm a little tired from my personal stuff but my teammates are competent and able to pick up in places where I'm tired. We've all done at least one system by now so that requirement is checked off!
+### What are you supposed to do for this week?
+I think I need to keep working on implementing UI with like the changing stats and such. I've pretty much taken up that task, which is cool because I'm starting to really get into doing UI for my personal projects. Maybe I can become a UI/UX gal and have infinite job opportunities. Hey Robert, if you know any AAA friends looking for a budding UI/UX intern please lmk. ;)
+### What needs to happen next? what is most important to do?
+We need to like block out the whole level so we can have people playtest running through it.
