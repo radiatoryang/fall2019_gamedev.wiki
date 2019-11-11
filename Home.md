@@ -83,6 +83,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 Leo: https://github.com/mickeytorres/StarFox_GameDev/tree/leo-develop<br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo
 
+Ivory: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
+https://github.com/carsendecker/Stanley-Parable-Remake/commit/df6514a114596381bf727e9e82755ca9bad1d413
+
 
 ***
 
