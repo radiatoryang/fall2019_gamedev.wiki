@@ -50,7 +50,7 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 Abby: https://github.com/ASYelsub/DoomClone/pull/16
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 
-Jacquelyn: 
+Jacquelyn: https://github.com/carsendecker/Stanley-Parable-Remake/pull/6
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
 
