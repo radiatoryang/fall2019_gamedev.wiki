@@ -46,7 +46,8 @@ link to (1) a PULL REQUEST you made for your branch between Nov 6-11, (2) your d
 ***
 Adam: https://github.com/Adamaximum/TheStanleyParableClone/pull/10
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
-
+Abby: https://github.com/ASYelsub/DoomClone/pull/16
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 
 
 
