@@ -68,6 +68,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
 George: https://github.com/mickeytorres/StarFox_GameDev/pull/23 // 
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
 
+Ginele: https://github.com/ASYelsub/DoomClone/pull/15 
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 
 
 ***
