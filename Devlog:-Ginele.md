@@ -80,3 +80,12 @@ what type of prototype is example 10, and why?
 
 what kind of prototype are you making for the final project, and why?
 I would say we are making more of a look and feel (Implementation) prototype in a digital space. In Doom, the layout of the map is rather unique with many narrow hallways, secret passageways, and architectural objects. Aside from enemies, the look and feel of Doom is a major part of the game. 
+
+
+Week 11 
+How do you feel about the project?
+ I feel really confident about our clone of DOOM. 
+what are you supposed to do for this week?
+ I'm working on remaking mission 1 in maya. As far as coding stuff I'm going to try to work on opening doors and/or moving platforms and obtaining the keys to open them. 
+what needs to happen next? what is most important to do?
+Right now the objects are the most important (health objects and ammo) as we need to work on picking them up and having the data transfer to the UI. Picking up objects work but there's still tuning that needs to be done
