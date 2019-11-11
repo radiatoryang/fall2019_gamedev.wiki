@@ -87,7 +87,7 @@ It's also a look and feel prototype, because by carrying the pizza box they can 
 ## What kind of prototype are you making for the final project, and why?
 Our game will be a look and feel prototype because it will not be filling the role of Doom which is already filled by Doom.
 
-##Devlog for 11/11/2019
+## Devlog for 11/11/2019
 ### How do you feel about the project?
 I'm feeling good about the progress, I feel like we're all doing the different parts that we like and we all like this game enough for it not to be weird. I'm a little tired from my personal stuff but my teammates are competent and able to pick up in places where I'm tired. We've all done at least one system by now so that requirement is checked off!
 ### What are you supposed to do for this week?
