@@ -1,3 +1,10 @@
+Week10_11.10
+1. **how do you feel about the project?**
+* It is doing ok. Everyone has something to do right now. It has the basic shooting and movement.
+2. **what are you supposed to do for this week?**
+* Make the movement and shooting perfect and implement the UI system
+3. **what needs to happen next? what is most important to do?**
+* We need to merge things together and find out what features do we need. 
 # Week9_11.3
 1. **what type of prototype is example 2, and why?**
 * It is a "look and feel" prototype since it is focused on the user's experience and their feedback on how they are feeling about this.
