@@ -1,3 +1,12 @@
+week10:
+how do you feel about the project?
+pretty good I should say, the door is getting to work, the dialogue is working, just need to figure out some side systems like the elevator and the triggers for doors.
+what are you supposed to do for this week?
+I am supposed to do the elevator and also start working on the models.
+what needs to happen next? what is most important to do?
+models! lots of them. Also need to continue to tackle the walk script.
+
+
 week9:<br>
 what type of prototype is example 2, and why?<br>
 It is a look-and-feel prototype because it was used to test if the handle box interface was promising.<br><br>
