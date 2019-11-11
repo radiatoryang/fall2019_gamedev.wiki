@@ -80,6 +80,6 @@
 * How do you feel about the project?
      Because there aren't as many mechanics but rather rooms and words,  parts of cloning the game become really really tedious like wall placements and trigger placements. 
 * What are you supposed to do for this week?
-     For this week I was supposed to finish up building the Red Door vs Blue Door area. I finished putting up the walls for the three levels, and tested out one way we could put textures on the walls later on, just as a look and feel prototype.
+     For this week I was supposed to finish up building the Red Door vs Blue Door area. I finished putting up the walls for the three levels, and tested out one way we could put textures on the walls later on, just as a look and feel prototype. I also tweaked the scale of the player and  the environment a lot to get the perceived size accurate to the original. 
 * What needs to happen next? What is most important to do?
      We need to start building the models used in the game. There are an intimidating amount in even just the endings we plan on building, as well as start getting more of the lines into the game. 
