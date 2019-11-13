@@ -30,6 +30,31 @@ your homework assignments will be listed below here...
 - more details will be provided later
 - everyone must make at least 1 Maya model, and code at least 1 system.
 
+## Week 11, Final milestone 3, due Nov 18
+
+### get core gameplay / features implemented!
+
+### prepare for code review on Monday
+- comment all of your code, be ready to explain what your code does
+
+### devlog 11
+
+for this devlog, you can choose:
+- OPTION A: regular devlog entry... what tasks did you complete over this past week, what are you aiming to do next, and how do you feel about your progress / project?
+- OPTION B: code review prep... summarize what each of your C# scripts does, and how the different C# scripts interact during the game (do you have any manager scripts? which scripts activate other scripts?)
+
+***
+link to (1) a PULL REQUEST you made for your branch between Nov 13-18, (2) your devlog
+***
+
+
+
+
+
+
+
+***
+
 ## Week 10, Final milestone 2, due Nov 11
 
 ### in-class playtest / check-in
