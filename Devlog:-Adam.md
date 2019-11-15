@@ -1,3 +1,10 @@
+# Devlog 11: November 18, 2019
+
+* **OPTION A: regular devlog entry... what tasks did you complete over this past week, what are you aiming to do next, and how do you feel about your progress / project?**
+
+* **OPTION B: code review prep... summarize what each of your C# scripts does, and how the different C# scripts interact during the game (do you have any manager scripts? which scripts activate other scripts?)**
+
+
 # Devlog 10: November 11, 2019
 
 * **how do you feel about the project?**
