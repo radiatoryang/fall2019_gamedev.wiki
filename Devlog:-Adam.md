@@ -4,6 +4,7 @@
 
 * **OPTION B: code review prep... summarize what each of your C# scripts does, and how the different C# scripts interact during the game (do you have any manager scripts? which scripts activate other scripts?)**
 
+I have thus far made 6 different scripts for my project. JumpToEnding is a simple Dev Tool designed to jump the game forward to a certain ending for testing. DoorState is placed on doors, that activate whether or not they are in a "closed" or "open" state, and what angles there are for either. EventTriggers are invisible objects that activate scripted events when the player reaches them, such as dialogue and changing door states. The DialogueManager takes in dialogue and subtitles in the EventTriggers and plays through them. Finally, MariellaCutscene is placed on the Camera of said cutscene and slowly rises and fades in/out depending on what line the DialogueManager is on.
 
 # Devlog 10: November 11, 2019
 
