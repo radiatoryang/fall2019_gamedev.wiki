@@ -89,3 +89,8 @@ what are you supposed to do for this week?
  I'm working on remaking mission 1 in maya. As far as coding stuff I'm going to try to work on opening doors and/or moving platforms and obtaining the keys to open them. 
 what needs to happen next? what is most important to do?
 Right now the objects are the most important (health objects and ammo) as we need to work on picking them up and having the data transfer to the UI. Picking up objects work but there's still tuning that needs to be done
+
+
+Week 12 
+Option A 
+This past week I worked on scripts for the doors to get it out of the way as we need to have a way to go from each part of the level to the next. I also worked on the code for the shooting animation. Though it needs work, i made it so that the sprite is an image on the canvas and does a shooting animation when the player presses the shoot button. I'm currently working on changing the images when the player switches weapons. 
