@@ -75,6 +75,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
 Carsen: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen //
 https://github.com/carsendecker/Stanley-Parable-Remake/pull/7
 
+Mickey: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey //
+https://github.com/mickeytorres/StarFox_GameDev/pull/32
+
 ***
 
 ## Week 10, Final milestone 2, due Nov 11
