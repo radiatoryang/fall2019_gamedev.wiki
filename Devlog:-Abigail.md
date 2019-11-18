@@ -94,3 +94,11 @@ I'm feeling good about the progress, I feel like we're all doing the different p
 I think I need to keep working on implementing UI with like the changing stats and such. I've pretty much taken up that task, which is cool because I'm starting to really get into doing UI for my personal projects. Maybe I can become a UI/UX gal and have infinite job opportunities. Hey Robert, if you know any AAA friends looking for a budding UI/UX intern please lmk. ;)
 ### What needs to happen next? what is most important to do?
 We need to like block out the whole level so we can have people playtest running through it.
+
+## Devlog for 11/18/2019
+### How do you feel about the project?
+I think it's going well. It's sort of at the back of my mind right now because I have so much to do for other classes, but I think my teammates have been really reliable and accommodating so far. I think the scope is way smaller than I was afraid it would have to be, given that I thought that we'd have to do every single portrait for the doom guy's face, but we don't. It just needs to look like somewhat okay.
+### What are you supposed to do this week?
+I told my teammates I can't do that much because I'm super busy with all my other things and studying for a Calc 2 placement exam, which really is a big amount of time commitment. I'm hoping to get one or two other sprites of the dude's face done. I got the basic prototype UI working with Frank last week but the graphics need to be updated, I'll probably do that in the upcoming weeks.
+### What needs to happen next? What's important to do?
+We're coming up to modeling and texturing, after that we need to tune the level design. I think right now art is paramount, Coop is handling sound. I'm a little unsure how to do 3d model texting which is stressing me out a bit but thankfully my group is letting me do the armor which should be easier to texture because the model is all green.
