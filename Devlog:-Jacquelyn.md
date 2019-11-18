@@ -123,3 +123,7 @@ I was supposed to finish the narration system and make the main models in the fi
 
 what needs to happen next? what is most important to do?
 We need to make endings for the game and make it playable. The most important is the storyline that needs to be done. Despite of that, I will make more detailed models.
+
+#devlog 11
+what tasks did you complete over this past week, what are you aiming to do next, and how do you feel about your progress / project?
+I did plenty of models in Maya and I'm aiming to put them onto the gameplay scene. I feel like we have all the basic function of our game and we just need to map them and develop different endings. My task is mainly to put objects around and model all the important models in the following week. I think since the main objects are completed, the basic feel of the game is almost there. I just need to debug some narration subtitles problems and that's not very essential so I can do that after making the game playable.
