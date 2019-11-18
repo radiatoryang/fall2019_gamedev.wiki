@@ -1,3 +1,15 @@
+# 2019-11-17
+how do you feel about the project?
+ - The project is working well with all the pieces together. I've been working on the door's function and how to customize it based on the situation and it works fine so far.
+
+what are you supposed to do for this week?
+ - I am suppose to do more modeling for the door and customize the door.
+
+what needs to happen next? what is most important to do?
+ - We should do the texture of the models and probably working on how to go up/down stairs.
+
+
+
 # 2019-11-10
 how do you feel about the project?
  - The project is fine so far, I was building some models and doing the door open and closing and it was not very hard.
