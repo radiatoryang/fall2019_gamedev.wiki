@@ -53,7 +53,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 Jacquelyn: 
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
-
+Cooper: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
+https://github.com/ASYelsub/DoomClone/tree/Cooper-develop
 
 ***
 
