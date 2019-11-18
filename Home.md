@@ -50,6 +50,9 @@ link to (1) a PULL REQUEST you made for your branch between Nov 13-18, (2) your 
 Frank: https://github.com/ASYelsub/DoomClone/pull/23
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
+Adam: https://github.com/Adamaximum/TheStanleyParableClone/pull/16
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
+
 Jacquelyn: 
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
