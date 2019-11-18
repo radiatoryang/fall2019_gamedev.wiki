@@ -59,6 +59,9 @@ https://github.com/ASYelsub/DoomClone/tree/Cooper-develop
 Sammy: https://github.com/mickeytorres/StarFox_GameDev/pull/31
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 
+Abby: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
+https://github.com/ASYelsub/DoomClone/pull/30
+
 ***
 
 ## Week 10, Final milestone 2, due Nov 11
