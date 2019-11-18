@@ -87,6 +87,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo
 George: https://github.com/mickeytorres/StarFox_GameDev/pull/18  //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
 
+James: https://github.com/Adamaximum/TheStanleyParableClone/pull/17 //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 
 ***
 
