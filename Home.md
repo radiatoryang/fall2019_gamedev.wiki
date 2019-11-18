@@ -62,6 +62,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 Abby: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 https://github.com/ASYelsub/DoomClone/pull/30
 
+Ginele: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
+https://github.com/ASYelsub/DoomClone/pull/28
+
 ***
 
 ## Week 10, Final milestone 2, due Nov 11
