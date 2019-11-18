@@ -1,3 +1,19 @@
+# Week 11 - Final Project Milestone 3
+Code Review Prep 
+
+_1. PlayerShoot.cs_
+The most heavy-duty script that I am responsible for. This script handles all forms of attacking the player can do: shooting various types of lasers, charging up blasts (and targeting enemies with charged blasts) and launching bombs. As the script that handles shooting, it instantiates prefabs that have the BlastMovement.cs script on them. PlayerScript.cs also enables the detection collider (which in turn also enables/disables LockOnManager.cs) for getting a targeted enemy when the laser is charged up. This script is quite complex as it handles hitting laser powerup objects to change the laser type. This is important because enemies rely on each laser’s tag/each individual blast knowing what type of laser it is to properly take damage. 
+
+_2. BlastMovement.cs_
+A script attached to ever type of blast the player can instantiate. It is responsible for the properties of each blast that the player can release. Properties include the target (if it was a targeted laser then it will just move toward the scope node, if it had a target, it will chase the target until it destroys it), the amount of damage it does, its movement speed and how long it was fly through space before it gets destroyed if it doesn’t hit something first. Although this script does not deal damage itself, it lets enemies know how much damage they must take when they are hit directly by a blast/within the radius of a bomb.
+
+_3. LockOnManager.cs_
+A helper script that is on a GameObject that is only turned on when the player has charged up a laser and has the capability of targeting an enemy object. Its status (as enabled or disabled) is managed by PlayerShoot.cs. When it is on, PlayerShoot.cs will continuously check LockOnManager.cs to see if it returns an object to target. 
+
+_4. LevelManager.cs_
+Currently is the most basic “press [R] to restart”, but will eventually be responsible for handling start conditions, in-game menus, etc…
+
+
 # Week 10 - Final Project Milestone 2
 
 _1. How do you feel about the project?_
