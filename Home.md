@@ -65,6 +65,9 @@ https://github.com/ASYelsub/DoomClone/pull/30
 Ginele: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 https://github.com/ASYelsub/DoomClone/pull/28
 
+Ivory: https://github.com/carsendecker/Stanley-Parable-Remake/commit/df6514a114596381bf727e9e82755ca9bad1d413
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
+
 ***
 
 ## Week 10, Final milestone 2, due Nov 11
