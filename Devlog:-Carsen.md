@@ -78,3 +78,7 @@ I'm feeling pretty good so far about our project, the actual systems and scripte
 This week, I was supposed to get the narration triggers in working order, so when you pass a certain point a certain set of dialogue lines will start playing. 
 
 Next, we need to start doing more modeling and level design work, expanding the level we have right now and adding objects and narration to it as needed. Also possible avenues to do next are recording some dialogue.
+
+# Week 11: Final Check-In 2
+
+Still feeling alright about the project, however we will probably be scaling down the scope a bit more based on the speed we're getting things done. This week I continued grayboxing, however one frustration that occurred recently was that I realized the implementation for the endless hallway section was different than how we initially thought. On further playing of the original game, it is a much more random and modular placement of the different sections of hallway rather than the single hallway block repeating multiple times. So now I'll have to change the level layout to reflect that, and facilitate the functionality of the original better.
