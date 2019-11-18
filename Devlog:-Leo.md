@@ -108,7 +108,7 @@ Example 10 a look and feel prototype. It's meant to figure out how an architect 
 I essentially already made an example 2 of our Starfox clone. I showed my teammates how our controls currently feel, while we don't have to build everything.
 
 ------------------
-09 Prototype
+10 Progress
 Nov 11th/2019
 
 Despite having two patients on my team. I'm generally confident about our project in terms of process. I've truly experienced the feeling of being the "tool engineer" of a project. Developing universal prefabs that's easy for others to use and writing manuals is a truly interesting experience. 
@@ -120,3 +120,10 @@ I also:
 --Made a google sheet that recorded the looks, placement, and behavior of all enemies in our game.
 
 I would say the entire team should start aiding Mickey on the Enemies. We should definitely start modeling some of the enemies. Since I've done enough modeling. I will implement the Sumersalt function together with George.
+
+------------------
+11 Noting
+Nov 18th/2019
+
+I don't usually comment on my code or does it really casually. But that might be due to the fact that usually work on my own. It was a brand new experience, as I've been the one making placeholder scripts for everyone all the time, and prefab templates. Having overly modular scripts does make commenting codes a bit more complicated, as most codes are only parts of a prefab.
+For next week I would really need to get the somersault in, also animate the camera with the boosting and braking.
