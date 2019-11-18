@@ -90,5 +90,5 @@ The next step is to focus on the feel of the game. To model and do art regarding
 I've tried to do the 2D drawing of the facial pixel artworks and wrap up the code regarding weapon switching. However, it appears that I might not be the best candidate to draw 2D arts. I, therefore, told my teammates that I will move on to the 3D modeling of things.  
 **what are you aiming to do next?**  
 I'm aiming to bring finished 3D models to the table next time. And we will talk about what else have to be coded, considering our system should already be done.  
-**how do you feel about your progress / project?**
+**how do you feel about your progress / project?**  
 I feel a bit overwhelmed by the artwork. I'm worried about the fact that Abby is the only one on our team who can do 2D art well. Perhaps, we should reconsider our priorities.  
