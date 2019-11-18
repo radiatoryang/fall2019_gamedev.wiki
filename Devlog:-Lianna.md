@@ -83,3 +83,10 @@
      For this week I was supposed to finish up building the Red Door vs Blue Door area. I finished putting up the walls for the three levels, and tested out one way we could put textures on the walls later on, just as a look and feel prototype. I also tweaked the scale of the player and  the environment a lot to get the perceived size accurate to the original. 
 * What needs to happen next? What is most important to do?
      We need to start building the models used in the game. There are an intimidating amount in even just the endings we plan on building, as well as start getting more of the lines into the game. 
+
+
+**Week 10: Devlog 11 (Final, Week 3)** : 
+For this devlog, you can choose:
+*OPTION A:* regular devlog entry... what tasks did you complete over this past week, what are you aiming to do next, and how do you feel about your progress / project?
+*OPTION B:* code review prep... summarize what each of your C# scripts does, and how the different C# scripts interact during the game (do you have any manager scripts? which scripts activate other scripts?)
+* I worked worked on two scripts for our clone, an interaction script and a receiver script. 
