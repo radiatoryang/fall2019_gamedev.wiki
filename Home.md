@@ -81,6 +81,9 @@ https://github.com/mickeytorres/StarFox_GameDev/pull/32
 Leo: https://github.com/mickeytorres/StarFox_GameDev/tree/leo-develop<br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo
 
+George: https://github.com/mickeytorres/StarFox_GameDev/pull/18//
+
+
 ***
 
 ## Week 10, Final milestone 2, due Nov 11
