@@ -53,7 +53,7 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 Adam: https://github.com/Adamaximum/TheStanleyParableClone/pull/16
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
-Jacquelyn: 
+Jacquelyn: https://github.com/carsendecker/Stanley-Parable-Remake/pull/9
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
 Cooper: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
