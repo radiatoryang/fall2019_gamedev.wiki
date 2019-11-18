@@ -1,10 +1,23 @@
-Week10_11.10
+# Week11_11.17
+1. **what tasks did you complete over this past week?**
+* I finish the movement and also the sound system. The ratio of the transform between level and player is a bit off and we need to fix it still. Shooting is working but not perfect. 
+2. **what are you aiming to do next?**
+* Doing some models and tune the movement and shooting
+3. **how do you feel about your progress/project?**
+* It is still going well. But there are a lot of things to be down, especially the juice.
+
+***
+
+# Week10_11.10
 1. **how do you feel about the project?**
 * It is doing ok. Everyone has something to do right now. It has the basic shooting and movement.
 2. **what are you supposed to do for this week?**
 * Make the movement and shooting perfect and implement the UI system
 3. **what needs to happen next? what is most important to do?**
 * We need to merge things together and find out what features do we need. 
+
+***
+
 # Week9_11.3
 1. **what type of prototype is example 2, and why?**
 * It is a "look and feel" prototype since it is focused on the user's experience and their feedback on how they are feeling about this.
