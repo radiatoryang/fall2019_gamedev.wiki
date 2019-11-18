@@ -67,6 +67,9 @@ The prototype I'm currently working on for the final is our level and functional
 
 I feel really good about the project, terrible in general. I have a cold for like the fourth time this fall and it sucks. But, Star Fox 64 is going great. This week I'm going to have to create models for the asteroids, player pickups, and the bigger level set pieces. The most important thing for sure is finishing the rest of the level. I'm concerned about getting the UI right so I think it may be time to focus on that.
 
+# Devlog 11
+
+Didn't code much this week spent time modeling assets for the level. Having a hard time in general so got a lot less done than I usually do. For next week I need to make sure I finish the level layout as well get the player health system finished.
 
 
 
