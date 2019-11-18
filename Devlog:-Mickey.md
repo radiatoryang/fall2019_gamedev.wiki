@@ -1,3 +1,8 @@
+Week 11? <br>
+
+My code is all on the behaviors of the enemies in our game, so I've been focusing on making sure the enemies fly the way their supposed to and tuning numbers. It's weirdly broke last night right after it worked when I showed my friends, so I went in and changed a few things around. I have a ton of comments in my code, and some of them are just notes to myself or notes to the group as a whole, just some questions whenever I run into something that confuses me. <br> <br> 
+There are a few scripts that manage how the bullets work that were placeholders, so I'm figuring out how to do that and put them with my enemy behaviour script efficiently so the game doesn't run any slower. 
+***
 **Yet another week...** <br>
 * how do you feel about the project?<br>
 I think we're making really good progress on our game. As of right now we can have the player fly around well and have them hit asteroids. There's a basic health element, and we're working on integrating enemies into the code now. 
