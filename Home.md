@@ -32,9 +32,11 @@ your homework assignments will be listed below here...
 
 ## Week 12, Final milestone 4, due Nov 25
 
+### no class on Weds, Nov 27
+
 ### get core gameplay / features implemented!
 
-### prepare for playtest next week
+### prepare for playtest in class on Monday
 
 ### devlog 12
 - what tasks did you complete over this past week
