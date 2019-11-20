@@ -1,3 +1,14 @@
+# Devlog 12: November 20, 2019
+
+* **what tasks did you complete over this past week**
+
+* **what are you aiming to do next**
+
+* **how do you feel about the project**
+
+* **did anything surprise you in the past week**
+
+
 # Devlog 11: November 18, 2019
 
 * **OPTION A: regular devlog entry... what tasks did you complete over this past week, what are you aiming to do next, and how do you feel about your progress / project?**
