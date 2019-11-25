@@ -32,7 +32,9 @@ your homework assignments will be listed below here...
 
 ## Week 13, Final milestone 5, due Dec 2
 
-### finalize core gameplay systems... peer playtest again on Dec 2
+### finalize core gameplay systems
+
+### peer playtest again on Dec 2, submit a PR between Nov 27 - Dec 2
 
 ### devlog 13
 - what tasks did you complete over this past week?
