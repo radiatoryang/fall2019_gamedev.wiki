@@ -1,3 +1,9 @@
+Week ##? <br> 
+
+This week I fixed up my code to make it look better and took out unnecessary variables. I also created a turret enemy to attach to enemies. This is supposed to just attach onto the enemies and shoot at the player. I have the turret aiming for the player by using LookAt(), but right now it's just firing a bullet every frame so I need to work on doing a coroutine which I'm not super familiar with, so I'll need to play around with it for a little bit and will probably end up asking for help on it if I somehow still don't understand or if it's not working for some reason. This week I'm gonna focus on cleaning up the scripts to make them more efficient as well as adding the red/white screen flashes and explosions when enemies lose all their health. 
+
+***
+
 Week 11? <br>
 
 My code is all on the behaviors of the enemies in our game, so I've been focusing on making sure the enemies fly the way their supposed to and tuning numbers. It's weirdly broke last night right after it worked when I showed my friends, so I went in and changed a few things around. I have a ton of comments in my code, and some of them are just notes to myself or notes to the group as a whole, just some questions whenever I run into something that confuses me. <br> <br> 
