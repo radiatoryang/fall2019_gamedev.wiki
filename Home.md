@@ -46,6 +46,8 @@ this past week
 - did anything surprise you in the past week
 
 ***
+link to (1) a PULL REQUEST you made for your branch between Nov 20-25, (2) your devlog
+***
 Abby: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 https://github.com/ASYelsub/DoomClone/pull/35
 
@@ -54,10 +56,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
 Frank: https://github.com/ASYelsub/DoomClone/pull/36
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
-***
 
-
-
+Adam: https://github.com/Adamaximum/TheStanleyParableClone/pull/20
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
 
 
