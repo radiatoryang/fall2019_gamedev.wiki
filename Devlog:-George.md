@@ -71,5 +71,9 @@ I feel really good about the project, terrible in general. I have a cold for lik
 
 Didn't code much this week spent time modeling assets for the level. Having a hard time in general so got a lot less done than I usually do. For next week I need to make sure I finish the level layout as well get the player health system finished.
 
+# Devlog 12
+
+Added all the models for the level that I made in Maya and starting doing the layout. Excited for the break because I feel like it will make the rest of the work easier. I have to make animations and script triggers to start them this week. Feeling pretty good about getting it all done. None of the things I'm tasked with doing this week are that difficult or complicated. Very excited to sleep enough to do them well. 
+
 
 
