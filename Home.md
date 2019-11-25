@@ -51,6 +51,9 @@ https://github.com/ASYelsub/DoomClone/pull/35
 
 Jacquelyn:https://github.com/carsendecker/Stanley-Parable-Remake/pull/14
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
+
+Frank: https://github.com/ASYelsub/DoomClone/pull/36
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 ***
 
 
