@@ -97,4 +97,5 @@ I feel a bit overwhelmed by the artwork. I'm worried about the fact that Abby is
 **what are you aiming to do next**  
 **how do you feel about the project**  
 **did anything surprise you in the past week**  
-![](https://ibb.co/1qvpMd7) This.
+![](https://ibb.co/1qvpMd7)
+This.
