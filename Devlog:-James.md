@@ -1,14 +1,17 @@
 week12:
-what tasks did you complete over this past week
-
-what are you aiming to do next
-how do you feel about the project
-did anything surprise you in the past week
-
-week11:
+what tasks did you complete over this past week<br>
+This past week I studied how to do a cut scene with timeline and cinemachine and put together a rough opening cut scene.<br><br>
+what are you aiming to do next<br>
+I am aiming to do a lot of modeling.<br><br>
+how do you feel about the project<br>
+The core mechanics are pretty much done, so I am not too worried. Just gotta do lots of modeling.<br><br>
+did anything surprise you in the past week<br>
+After I updated Unity my Visual Studio Code doesn't work anymore, so I reinstalled Visual Studio. Also, I found that the asset store in the Unity editor is actually pretty old and many assets stopped updating on it, instead I need to download from another place.<br><br>
+***
+week11:<br>
 I have done the scripts for character movement, the mouselook, the elevator, and the stairs. The elevator script is built on Lianna's button script which lets the player presses a button and a sound is played. In the script for the elevator, I set it up so once we integrate the levels together the speed and the distance it moves can be changed easily. For the stairs script, I am using a trigger collider and the script to detect if the player is going up or going down, if the player is going down then a downward force is applied to the player to keep the camera on the ground, if otherwise then there won't be a force applied since we want the player to go up and go down the stairs with same speed. Also, the trigger is for detecting if the player is staying still on stairs, if so then it locks the player position since the character would slide down the slope.
 ***
-week10:
+week10:<br>
 how do you feel about the project?<br>
 pretty good I should say, the door is getting to work, the dialogue is working, just need to figure out some side systems like the elevator and the triggers for doors.<br><br>
 what are you supposed to do for this week?<br>
