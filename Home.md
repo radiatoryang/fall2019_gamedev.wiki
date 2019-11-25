@@ -60,7 +60,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 Adam: https://github.com/Adamaximum/TheStanleyParableClone/pull/20
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
-
+Sammy: https://github.com/mickeytorres/StarFox_GameDev/pull/37
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 
 
 ***
