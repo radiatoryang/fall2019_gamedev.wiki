@@ -30,6 +30,23 @@ your homework assignments will be listed below here...
 - more details will be provided later
 - everyone must make at least 1 Maya model, and code at least 1 system.
 
+## Week 13, Final milestone 5, due Dec 2
+
+### finalize core gameplay systems... peer playtest again on Dec 2
+
+### devlog 13
+- what tasks did you complete over this past week?
+- what are you aiming to do next? why?
+- how do you feel about progress on the project? has it been slow or fast? why or why not?
+
+***
+link to (1) a PULL REQUEST you made for your branch between Nov 27-Dec 2, (2) your devlog
+***
+
+
+
+
+
 ## Week 12, Final milestone 4, due Nov 25
 
 ### no class on Weds, Nov 27
@@ -39,8 +56,7 @@ your homework assignments will be listed below here...
 ### prepare for playtest in class on Monday
 
 ### devlog 12
-- what tasks did you complete over 
-this past week
+- what tasks did you complete over this past week
 - what are you aiming to do next
 - how do you feel about the project
 - did anything surprise you in the past week
