@@ -1,3 +1,19 @@
+# Week 12 - Final Project Milestone 4
+_1. What tasks did you complete over this past week?_
+Worked on modelling some of the powerups (bomb replenish pickup, upgrade laser, silver ring, gold ring). I also refactored some elements of PlayerShoot.cs (using enums) and tried to use a state machine for it as well (to make locked-on charging less buggy and take fewer lines of code), but turns out that will take a lot of time and work and isn’t the best use of energy at this moment. 
+
+_2. What are you aiming to do next?_
+More modelling (I’m going to be working on some enemy models). 
+Over the Thanksgiving break, I’d like to start taking a crack at implementing shooting using a state machine, but again, only if time permits. 
+Refactoring some elements or the shoot script as is (implementing target found) and adding conditions for targeted shot (lose it if the enemy goes off screen, gets destroyed before releasing, etc…) 
+
+_3. How do you feel about the project?_
+It went really well in the first couple of weeks, but it’s starting to slow down a little bit. We’re going into the final chunk of the semester and people are starting to have less and less time. But I still feel like we’re where we should be (since we dashed in the beginning, slowing down the last couple of weeks was okay).
+
+_4. Did anything surprise you in the past week?_
+How difficult it would be to implement the state machine for shooting! It's not that I thought it would be easy, but when I showed it to a friend for help, he said it would take a rather long time, more than I might have. Conceptually, it’s easy, but it’s going to take a lot of work to actually implement. However, other than refactoring code, I was a little at a loss for what I should be doing. It feels like we’ve done the most "fundamental" parts of the clone (player controller, enemies, etc… basically things that involve code) and we're starting to move into the more “surface” components (modelling, texturing, etc…). In terms of code, the biggest thing left is scripting the level.
+
+
 # Week 11 - Final Project Milestone 3
 Code Review Prep 
 
