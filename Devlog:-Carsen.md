@@ -82,3 +82,7 @@ Next, we need to start doing more modeling and level design work, expanding the 
 # Week 11: Final Check-In 2
 
 Still feeling alright about the project, however we will probably be scaling down the scope a bit more based on the speed we're getting things done. This week I continued grayboxing, however one frustration that occurred recently was that I realized the implementation for the endless hallway section was different than how we initially thought. On further playing of the original game, it is a much more random and modular placement of the different sections of hallway rather than the single hallway block repeating multiple times. So now I'll have to change the level layout to reflect that, and facilitate the functionality of the original better.
+
+# Week 12: Final Check-In 3
+
+I finally finished the grayboxing and basic functionality of our first ending, so now you can walk through the game and get narration and everything up until that point. The more specific scripted elements of the first ending are still needed, and will probably be my next focus so we can have at least one ending as fully implemented as possible. It took awhile to get the endless hallway spawning working properly, but despite a couple small inconsistencies with how the rooms fit together, it works pretty well!
