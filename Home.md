@@ -70,6 +70,10 @@ James: <br>
 https://github.com/Adamaximum/TheStanleyParableClone/pull/21<br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 
+Lianna: <br>
+https://github.com/Adamaximum/TheStanleyParableClone/pull/22 //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
+
 George: https://github.com/mickeytorres/StarFox_GameDev/pull/38 //
         
 
