@@ -1,3 +1,14 @@
+# Week12_11.24
+1. **what tasks did you complete over this past week**
+The gun swing.
+2. **what are you aiming to do next**
+The barrel model and the script. and merge everything together.
+3. **how do you feel about the project**
+It's a little bit behind. 
+4. **did anything surprise you in the past week**
+Not at all, but it's a very tiring week. Should be better next week.
+
+
 # Week11_11.17
 1. **what tasks did you complete over this past week?**
 * I finish the movement and also the sound system. The ratio of the transform between level and player is a bit off and we need to fix it still. Shooting is working but not perfect. 
