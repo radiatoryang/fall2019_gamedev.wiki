@@ -85,8 +85,14 @@
      We need to start building the models used in the game. There are an intimidating amount in even just the endings we plan on building, as well as start getting more of the lines into the game. 
 
 
-**Week 10: Devlog 11 (Final, Week 3)** : 
+**Week 11: Devlog 11 (Final, Week 3)** : 
 For this devlog, you can choose:
 *OPTION A:* regular devlog entry... what tasks did you complete over this past week, what are you aiming to do next, and how do you feel about your progress / project?
 *OPTION B:* code review prep... summarize what each of your C# scripts does, and how the different C# scripts interact during the game (do you have any manager scripts? which scripts activate other scripts?)
      I worked worked on two scripts for our clone, an interaction script and a receiver script. The interaction script is placed on the player while the receiver script is placed on any object the player will interact with. How it works is that the receiver script is a template that allows for custom code for whatever object it's placed on. The script has an IsActivated boolean that is switched on by the interaction script, aka when the player hits the 'use' button on an interactable object (an object that has a receiver script). Since the player only interacts with the environment directly by using things in the mod, this would be an easy way to implement the interaction for objects that each activate differently.
+
+**Week 12: Devlog 12 (Final, Week 4)** : 
+* What tasks did you complete over this past week?
+* What are you aiming to do next?
+* How do you feel about the project?
+* Did anything surprise you in the past week?
