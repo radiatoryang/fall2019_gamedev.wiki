@@ -2,12 +2,19 @@
 
 * **what tasks did you complete over this past week**
 
+We managed to set a standard for the size of our ProBuilder walls, as well as make a basic version of the most common wall's texture. I coded in some more scripted events involving the second ending we are doing, but it is not finished yet.
+
 * **what are you aiming to do next**
+
+Add in the rest of the walls and textures, and program in the second ending.
 
 * **how do you feel about the project**
 
+I feel we are doing well. I think we're a little behind compared to my expectations, but not to the extent that it will cause an issue.
+
 * **did anything surprise you in the past week**
 
+Not really, everything is going normally as far as I can tell.
 
 # Devlog 11: November 18, 2019
 
