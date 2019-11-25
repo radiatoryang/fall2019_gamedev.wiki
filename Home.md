@@ -85,6 +85,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
 
 Leo: https://github.com/mickeytorres/StarFox_GameDev/tree/leo-develop<br>
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo
+
+Ginele: https://github.com/ASYelsub/DoomClone/pull/34
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
         
 
 
