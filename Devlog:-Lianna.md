@@ -93,6 +93,10 @@ For this devlog, you can choose:
 
 **Week 12: Devlog 12 (Final, Week 4)** : 
 * What tasks did you complete over this past week?
+     I started creating some of the textures for the game as well as tried to find a plausible way to organically create ones similar enough to the game. I think I will have to find some real life bases for some of them and edit them. I also started using ProBuilder to replace the walls for our map in the Red vs Blue area since we've decided that that'll be the easiest to put textures on rather than individually making textures for each wall.  
 * What are you aiming to do next?
+     I plan on finishing placing all the walls in this area and perhaps helping out in another. I will also continue making the rest of the textures and then help with some of the models. 
 * How do you feel about the project?
+     I'm a little surprised at how much actually goes into even just cloning a game, and not even a super complex one. There's a lot of details that you have to think about early on so you're not caught with figuring out how to implement them with your stuff later on. 
 * Did anything surprise you in the past week?
+     Yes, I thought ProBuilder would be easier to use but there's little things that clash with Unity's own functions that I keep having to work around because I forget they're a thing. 😔 
