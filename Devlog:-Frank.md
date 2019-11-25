@@ -92,3 +92,9 @@ I've tried to do the 2D drawing of the facial pixel artworks and wrap up the cod
 I'm aiming to bring finished 3D models to the table next time. And we will talk about what else have to be coded, considering our system should already be done.  
 **how do you feel about your progress / project?**  
 I feel a bit overwhelmed by the artwork. I'm worried about the fact that Abby is the only one on our team who can do 2D art well. Perhaps, we should reconsider our priorities.  
+# **Week12**
+**what tasks did you complete over this past week**  
+**what are you aiming to do next**  
+**how do you feel about the project**  
+**did anything surprise you in the past week**  
+![](https://ibb.co/1qvpMd7) This.
