@@ -94,8 +94,10 @@ I'm aiming to bring finished 3D models to the table next time. And we will talk 
 I feel a bit overwhelmed by the artwork. I'm worried about the fact that Abby is the only one on our team who can do 2D art well. Perhaps, we should reconsider our priorities.  
 # **Week12**
 **what tasks did you complete over this past week**  
+I've done two guns and finished the damage system. Those guns are maybe too realistic for the game, I made the texture in a way so that it resembles the look and feel of real metal. Also, I've done the UV mapping prior to the material photoshopping. I created some scratch effects for the gun so they don't look like toys.  
 **what are you aiming to do next**  
+Next week, I will continue my 3D modeling journey and craft more items for art-passing the project.  
 **how do you feel about the project**  
+I think apart from the fact that I might have spent too much time on the details of the guns, the project is progressing like never before. We have to keep up and we are fine.  
 **did anything surprise you in the past week**  
-![](https://ibb.co/1qvpMd7)
-This.
+Yes, gosh, I think the guns I made are beyond my imagination. I want to 3D print them since they look so nice to me. Hopefully, it will look good to our players as well.   
