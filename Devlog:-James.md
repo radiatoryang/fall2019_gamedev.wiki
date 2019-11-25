@@ -1,13 +1,20 @@
+week12:
+what tasks did you complete over this past week
+
+what are you aiming to do next
+how do you feel about the project
+did anything surprise you in the past week
+
 week11:
 I have done the scripts for character movement, the mouselook, the elevator, and the stairs. The elevator script is built on Lianna's button script which lets the player presses a button and a sound is played. In the script for the elevator, I set it up so once we integrate the levels together the speed and the distance it moves can be changed easily. For the stairs script, I am using a trigger collider and the script to detect if the player is going up or going down, if the player is going down then a downward force is applied to the player to keep the camera on the ground, if otherwise then there won't be a force applied since we want the player to go up and go down the stairs with same speed. Also, the trigger is for detecting if the player is staying still on stairs, if so then it locks the player position since the character would slide down the slope.
 ***
 week10:
-how do you feel about the project?
-pretty good I should say, the door is getting to work, the dialogue is working, just need to figure out some side systems like the elevator and the triggers for doors.
-what are you supposed to do for this week?
-I am supposed to do the elevator and also start working on the models.
-what needs to happen next? what is most important to do?
-models! lots of them. Also need to continue to tackle the walk script.
+how do you feel about the project?<br>
+pretty good I should say, the door is getting to work, the dialogue is working, just need to figure out some side systems like the elevator and the triggers for doors.<br><br>
+what are you supposed to do for this week?<br>
+I am supposed to do the elevator and also start working on the models.<br><br>
+what needs to happen next? what is most important to do?<br>
+models! lots of them. Also need to continue to tackle the walk script.<br><br>
 
 ***
 week9:<br>
