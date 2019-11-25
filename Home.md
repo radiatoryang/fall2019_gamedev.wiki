@@ -39,7 +39,8 @@ your homework assignments will be listed below here...
 ### prepare for playtest in class on Monday
 
 ### devlog 12
-- what tasks did you complete over this past week
+- what tasks did you complete over 
+this past week
 - what are you aiming to do next
 - how do you feel about the project
 - did anything surprise you in the past week
@@ -47,6 +48,9 @@ your homework assignments will be listed below here...
 ***
 Abby: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 https://github.com/ASYelsub/DoomClone/pull/35
+
+Jacquelyn:https://github.com/carsendecker/Stanley-Parable-Remake/pull/14
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 ***
 
 
