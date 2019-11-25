@@ -1,4 +1,4 @@
-week12:
+week12:<br>
 what tasks did you complete over this past week<br>
 This past week I studied how to do a cut scene with timeline and cinemachine and put together a rough opening cut scene.<br><br>
 what are you aiming to do next<br>
