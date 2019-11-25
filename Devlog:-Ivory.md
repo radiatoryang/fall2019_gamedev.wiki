@@ -1,3 +1,14 @@
+# 2019-11-24
+what tasks did you complete over this past week
+ - I finished the UV map for doors and some other texture
+what are you aiming to do next
+ - finish more texture for models and make some models
+how do you feel about the project
+ - we are doing pretty good, just there are many texturing and modeling
+did anything surprise you in the past week
+ - Some of the modeling is really complicated like piano and sofa so we need to work harder on them
+
+
 # 2019-11-17
 how do you feel about the project?
  - The project is working well with all the pieces together. I've been working on the door's function and how to customize it based on the situation and it works fine so far.
