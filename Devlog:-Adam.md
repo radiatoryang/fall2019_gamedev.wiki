@@ -6,7 +6,7 @@ We managed to set a standard for the size of our ProBuilder walls, as well as ma
 
 * **what are you aiming to do next**
 
-Add in the rest of the walls and textures, and program in the second ending.
+Add in the rest of the walls and textures, and program in the second ending. We also don't have many models yet, so shifting focus to 3D modeling might be a good idea.
 
 * **how do you feel about the project**
 
