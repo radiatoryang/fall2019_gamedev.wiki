@@ -45,7 +45,7 @@ your homework assignments will be listed below here...
 - did anything surprise you in the past week
 
 ***
-link to (1) a PULL REQUEST you made for your branch between Nov 20-25, (2) your devlog
+Abby: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 ***
 
 
