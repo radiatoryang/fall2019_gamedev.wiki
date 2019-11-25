@@ -127,3 +127,13 @@ We need to make endings for the game and make it playable. The most important is
 #devlog 11
 what tasks did you complete over this past week, what are you aiming to do next, and how do you feel about your progress / project?
 I did plenty of models in Maya and I'm aiming to put them onto the gameplay scene. I feel like we have all the basic function of our game and we just need to map them and develop different endings. My task is mainly to put objects around and model all the important models in the following week. I think since the main objects are completed, the basic feel of the game is almost there. I just need to debug some narration subtitles problems and that's not very essential so I can do that after making the game playable.
+
+#devlog 12
+what tasks did you complete over this past week
+I did more main models that leads to the first ending in Stanley Parable.
+what are you aiming to do next
+I'm aiming to do some small items modeling in this game. If I have time, I'll add the narration subtitles to our game.
+how do you feel about the project
+I feel like our project is going well since the mechanics are not hard to make. However, the modeling work is heavy. I think the modeling will be easier after I did all the main models. Besides, I have to communicate with my group members to clone the game and put objects into the scene better.
+did anything surprise you in the past week
+The only thing that surprised me is that the way of doing the "arm" of the armchair is much harder than I thought before.
