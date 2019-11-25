@@ -102,3 +102,15 @@ I think it's going well. It's sort of at the back of my mind right now because I
 I told my teammates I can't do that much because I'm super busy with all my other things and studying for a Calc 2 placement exam, which really is a big amount of time commitment. I'm hoping to get one or two other sprites of the dude's face done. I got the basic prototype UI working with Frank last week but the graphics need to be updated, I'll probably do that in the upcoming weeks.
 ### What needs to happen next? What's important to do?
 We're coming up to modeling and texturing, after that we need to tune the level design. I think right now art is paramount, Coop is handling sound. I'm a little unsure how to do 3d model texting which is stressing me out a bit but thankfully my group is letting me do the armor which should be easier to texture because the model is all green.
+
+## Devlog for 11/28/2019
+### What tasks did you complete over this past week?
+I did the goal of the two of the Doom dude's faces and I also started on the model of the armor that's picked up.
+
+### What are you aiming to do next?
+My goal is to  emulate the soundtrack for the first level of Doom. This will probably take the rest of the time.
+
+### How do you feel about the project
+I'm definitely very sick of it. I would rather have an opportunity to make my own games. I tend to work best when I'm pushing my weaknesses in my game dev skills through my own creativity. Example, in Clara's class I struggle with 2d visual art and color, so I am trying to figure out how to really make my art work this way while my teammates handle other aspects. I also think I'm very good at ideas and game design and writing and this project has literally none of that, those things make it easier for me to get through making games. This project just makes me stressed and sad. Not that Doom sucks but like, once the stuff is programmed it's no fun because the assets are so boring to make.
+### Did anything surprise you in the past week?
+I really like 3d modeling and wish there were more 3d models in Doom. They're way more fun for me to do than 2d art.
