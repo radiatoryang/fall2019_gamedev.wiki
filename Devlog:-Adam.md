@@ -1,3 +1,11 @@
+# Devlog 13: December 2, 2019
+
+* **what tasks did you complete over this past week?**
+
+* **what are you aiming to do next? why?**
+
+* **how do you feel about progress on the project? has it been slow or fast? why or why not?**
+
 # Devlog 12: November 20, 2019
 
 * **what tasks did you complete over this past week**
