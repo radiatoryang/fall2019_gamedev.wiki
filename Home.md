@@ -45,8 +45,8 @@ your homework assignments will be listed below here...
 link to (1) a PULL REQUEST you made for your branch between Nov 27-Dec 2, (2) your devlog
 ***
 
-
-
+Sammy: https://github.com/mickeytorres/StarFox_GameDev/pull/44
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 
 
 ## Week 12, Final milestone 4, due Nov 25
