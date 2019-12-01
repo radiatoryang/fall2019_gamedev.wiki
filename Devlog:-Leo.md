@@ -127,3 +127,11 @@ Nov 18th/2019
 
 I don't usually comment on my code or does it really casually. But that might be due to the fact that usually work on my own. It was a brand new experience, as I've been the one making placeholder scripts for everyone all the time, and prefab templates. Having overly modular scripts does make commenting codes a bit more complicated, as most codes are only parts of a prefab.
 For next week I would really need to get the somersault in, also animate the camera with the boosting and braking.
+
+------------------
+13 Explosions
+Nov 30th/2019
+
+Before adding anything. I've fixed the bug about how the bullets kept going through targets instead of destroying themselves by making the enemy health system detect bullets. In fact, I made a universal health script from George's script that any enemies can use.
+As planned, I've created the explosions for charged laser and bombs. As for the AOE aspect of the explosions. I came up with a surprisingly elegant solution. I simply recycled Sammy's code for bullets, added a few lines of codes and conditions to make each bullet spawn something after they touch an enemy. OnDestroy() is truly a useful method.
+Next week, I will be animating more of the enemies and hopefully start modeling the boss.
