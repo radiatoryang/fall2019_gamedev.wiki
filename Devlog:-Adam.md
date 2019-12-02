@@ -2,7 +2,7 @@
 
 * **what tasks did you complete over this past week?**
 
-I personally was able to wrap up some programming in the endings, and mostly model the in-game structures. I also Maya-modeled two prop objects.
+I personally was able to wrap up some programming in the endings, and mostly model the in-game structures that I am responsible for. I also Maya-modeled two prop objects.
 
 * **what are you aiming to do next? why?**
 
