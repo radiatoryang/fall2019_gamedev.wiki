@@ -70,6 +70,9 @@ Lianna:
 https://github.com/Adamaximum/TheStanleyParableClone/pull/27
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
 
+Ginele: https://github.com/ASYelsub/DoomClone/pull/43 
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
+
 
 ## Week 12, Final milestone 4, due Nov 25
 
