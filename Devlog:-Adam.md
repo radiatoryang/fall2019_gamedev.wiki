@@ -2,9 +2,15 @@
 
 * **what tasks did you complete over this past week?**
 
+I personally was able to wrap up some programming in the endings, and mostly model the in-game structures. I also Maya-modeled two prop objects.
+
 * **what are you aiming to do next? why?**
 
+I want to shift the group's focus to modeling, as there is a lot to do in that department. Now that most of the programming is done, I want to start cleaning up the game's presentation.
+
 * **how do you feel about progress on the project? has it been slow or fast? why or why not?**
+
+Progress started out fairly fast, I think, but gradually slowed as we had to do remodels and make adjustments. Now I think is the time to start speeding up again, because there is still a lot to do and we are further behind schedule than I would like us to be at the moment.
 
 # Devlog 12: November 20, 2019
 
