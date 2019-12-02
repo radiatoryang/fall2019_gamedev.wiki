@@ -95,6 +95,16 @@ Week 12
 Option A 
 This past week I worked on scripts for the doors to get it out of the way as we need to have a way to go from each part of the level to the next. I also worked on the code for the shooting animation. Though it needs work, i made it so that the sprite is an image on the canvas and does a shooting animation when the player presses the shoot button. I'm currently working on changing the images when the player switches weapons. 
 
+Week 12 (part 2) 
+what tasks did you complete over this past week
+Finished doing the maya model for the entire level (adding secret passageways and structures) as well as finish the. 
+what are you aiming to do next
+Adding a billboarding script and finding a way to have the sprites change properly when moving. 
+how do you feel about the project
+Pretty good, a lot of the harder parts have been finished and the only thing we have to do is make the level look more like DOOM. 
+did anything surprise you in the past week
+The way texturing works when you make something in maya. I didn't realize that textures will map on to places you don't intend it to. It was very frustrating considering I modeled the entire first level in maya and I have to go back to edit little parts that interfere with the texturing process.  
+
 Week 13 
 what tasks did you complete over this past week?
 I completed the Door code so that it is able to open when the player approaches any door, I also worked on the enemy system. For the enemies, I created a billboarding script so that the sprites are able to follow the player. 
