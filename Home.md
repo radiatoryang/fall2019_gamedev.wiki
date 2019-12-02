@@ -48,6 +48,8 @@ link to (1) a PULL REQUEST you made for your branch between Nov 27-Dec 2, (2) yo
 Sammy: https://github.com/mickeytorres/StarFox_GameDev/pull/44
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 
+Ivory: https://github.com/carsendecker/Stanley-Parable-Remake/pull/18
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
 
 ## Week 12, Final milestone 4, due Nov 25
 
