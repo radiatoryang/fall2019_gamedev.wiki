@@ -60,6 +60,10 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 Frank: https://github.com/ASYelsub/DoomClone/pull/45
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
+Jacquelyn: https://github.com/carsendecker/Stanley-Parable-Remake/pull/20
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
+
+
 ## Week 12, Final milestone 4, due Nov 25
 
 ### no class on Weds, Nov 27
