@@ -1,3 +1,11 @@
+# Week13_12.1
+1. **what tasks did you complete over this past week?**
+Merge Everything!!!!!!
+2. **what are you aiming to do next? why?**
+Continue to merge and there are many bugs!!!
+3. **how do you feel about progress on the project? has it been slow or fast? why or why not?**
+It is a little bit behind, but it's still going. We may need some crunch. Because I haven't done a lot of works on Thanksgiving.
+
 # Week12_11.24
 1. **what tasks did you complete over this past week**
 The gun swing.
