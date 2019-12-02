@@ -78,6 +78,10 @@ James:
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James <br>
 https://github.com/Adamaximum/TheStanleyParableClone/pull/28 // it's lianna's request, but she merged mine and Adam's so I just need to merge the master to mine.<br>
 
+Carsen:
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen //
+https://github.com/carsendecker/Stanley-Parable-Remake/pull/19
+
 
 ## Week 12, Final milestone 4, due Nov 25
 
