@@ -1,3 +1,11 @@
+# 2019-12-1
+what tasks did you complete over this past week?
+ - I finished the UV map for some other models and I also put the doors into the main game scene
+what are you aiming to do next? why?
+ - I will try doing all the UV map and make the models look better
+how do you feel about progress on the project? has it been slow or fast? why or why not?
+ - I think we are on the right track, the only thing that we need a bit more attention about is the lighting and the looping of the room
+
 # 2019-11-24
 what tasks did you complete over this past week
  - I finished the UV map for doors and some other texture
