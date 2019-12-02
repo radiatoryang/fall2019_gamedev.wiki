@@ -28,7 +28,8 @@ your homework assignments will be listed below here...
 
 # FINAL PROJECT: clone a game
 - more details will be provided later
-- everyone must make at least 1 Maya model, and code at least 1 system.
+- everyone must make at least 1 Maya model, and code at least 1 system
+- probably need: start screen, instructions, and end screen / restart prompt?
 
 ## Week 13, Final milestone 5, due Dec 2
 
