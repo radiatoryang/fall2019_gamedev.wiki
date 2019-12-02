@@ -114,6 +114,8 @@ Carsen:
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen //
 https://github.com/carsendecker/Stanley-Parable-Remake/pull/19
 
+Cooper: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
+https://github.com/ASYelsub/DoomClone/tree/Cooper-develop
 
 ## Week 12, Final milestone 4, due Nov 25
 
