@@ -63,6 +63,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 Jacquelyn: https://github.com/carsendecker/Stanley-Parable-Remake/pull/20
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
+George: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George//
+https://github.com/mickeytorres/StarFox_GameDev/pull/43
+
 
 ## Week 12, Final milestone 4, due Nov 25
 
