@@ -51,6 +51,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
 Ivory: https://github.com/carsendecker/Stanley-Parable-Remake/pull/18
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
 
+Abby: https://github.com/ASYelsub/DoomClone/pull/44
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
+
 ## Week 12, Final milestone 4, due Nov 25
 
 ### no class on Weds, Nov 27
