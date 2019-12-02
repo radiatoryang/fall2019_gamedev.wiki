@@ -100,3 +100,11 @@ For this devlog, you can choose:
      I'm a little surprised at how much actually goes into even just cloning a game, and not even a super complex one. There's a lot of details that you have to think about early on so you're not caught with figuring out how to implement them with your stuff later on. 
 * Did anything surprise you in the past week?
      Yes, I thought ProBuilder would be easier to use but there's little things that clash with Unity's own functions that I keep having to work around because I forget they're a thing. 😔 
+
+**Week 13: Devlog 13 (Final, Week 5)** : 
+* What tasks did you complete over this past week?
+     Finished replacing the walls of the Red vs Blue scene, but still need to figure out the ceiling and floor. Also did the basic button model for the elevator. Also sourced some more materials I can edit into textures to use for the game, but now it might just end up being simple colors for timing purposes.
+* What are you aiming to do next? Why?
+     It's model and texture crunch time, boyz. The code and implementation is all done. Not sure how to fix the sticky walls thing, so we might just have to leave that in. But the first thing I'm doing next is the full elevator model.
+* How do you feel about progress on the project? Has it been slow or fast? Why or why not?
+     I feel like it's been going slow on my end. Haven't been able to get as much done as I would like due to other obligations and trying to complete projects/assignments due earlier than this. So we're a little behind now. We just gotta start getting the models and textures done to fill out the presentation side of things.
