@@ -137,3 +137,11 @@ how do you feel about the project
 I feel like our project is going well since the mechanics are not hard to make. However, the modeling work is heavy. I think the modeling will be easier after I did all the main models. Besides, I have to communicate with my group members to clone the game and put objects into the scene better.
 did anything surprise you in the past week
 The only thing that surprised me is that the way of doing the "arm" of the armchair is much harder than I thought before.
+
+#devlog 13
+what tasks did you complete over this past week?
+I created almost every model included in the first ending so I guess we can get a basic feeling of the first ending now.
+what are you aiming to do next? why?
+I'm going to work with my group members and find a correct way to make the textures and UV maps of these models and attach them to these models. I will also try to make models in the second ending which are more challenging.
+how do you feel about progress on the project? has it been slow or fast? why or why not?
+I feel this project is doing good since our gameplay systems are okay however my modeling speed is not fast enough to do more endings so I will focus on the first two endings.
