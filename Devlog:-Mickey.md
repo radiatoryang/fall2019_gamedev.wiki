@@ -1,3 +1,9 @@
+Another week closer to the final due date...<br> 
+
+I didn't get to work on much over the break due to some personal stuff. But! I got some texturing started and mainly focused on that when I had time to work. I spent a lot of time looking more into coroutines for figuring out how to space the turret's bullets, but realized I could do the same thing with an InvokeRepeating which is less of a headache for me. I'm going to start modeling the butterfly enemy and the turret, and then people are sending me UV maps to texture. 
+
+***
+
 Week ##? <br> 
 
 This week I fixed up my code to make it look better and took out unnecessary variables. I also created a turret enemy to attach to enemies. This is supposed to just attach onto the enemies and shoot at the player. I have the turret aiming for the player by using LookAt(), but right now it's just firing a bullet every frame so I need to work on doing a coroutine which I'm not super familiar with, so I'll need to play around with it for a little bit and will probably end up asking for help on it if I somehow still don't understand or if it's not working for some reason. This week I'm gonna focus on cleaning up the scripts to make them more efficient as well as adding the red/white screen flashes and explosions when enemies lose all their health. 
