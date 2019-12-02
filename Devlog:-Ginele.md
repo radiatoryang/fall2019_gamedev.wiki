@@ -94,3 +94,11 @@ Right now the objects are the most important (health objects and ammo) as we nee
 Week 12 
 Option A 
 This past week I worked on scripts for the doors to get it out of the way as we need to have a way to go from each part of the level to the next. I also worked on the code for the shooting animation. Though it needs work, i made it so that the sprite is an image on the canvas and does a shooting animation when the player presses the shoot button. I'm currently working on changing the images when the player switches weapons. 
+
+Week 13 
+what tasks did you complete over this past week?
+I completed the Door code so that it is able to open when the player approaches any door, I also worked on the enemy system. For the enemies, I created a billboarding script so that the sprites are able to follow the player. 
+what are you aiming to do next? why?
+I'm going to work on how the enemies react when the player comes into contact with them (changing sprites when they are walking, or when the player is in certain distance form them. I'm doing this to meet system requirements, and it's also interesting to see how doom uses 2D sprites that you have to interact with and shoot at in a 3d game.
+how do you feel about progress on the project? has it been slow or fast? why or why not?
+I'm more confident about the progress of the project. However in the past few weeks it's been somewhat slow due to approaching final exams and projects we all have to do and not knowing exactly what needs to be done to finish up the game. 
