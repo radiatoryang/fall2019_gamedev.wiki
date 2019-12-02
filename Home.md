@@ -66,6 +66,10 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 George: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George//
 https://github.com/mickeytorres/StarFox_GameDev/pull/43
 
+Lianna: 
+https://github.com/Adamaximum/TheStanleyParableClone/pull/27
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
+
 
 ## Week 12, Final milestone 4, due Nov 25
 
