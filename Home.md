@@ -54,6 +54,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
 Abby: https://github.com/ASYelsub/DoomClone/pull/44
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 
+Adam: https://github.com/Adamaximum/TheStanleyParableClone/pull/25
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
+
 ## Week 12, Final milestone 4, due Nov 25
 
 ### no class on Weds, Nov 27
