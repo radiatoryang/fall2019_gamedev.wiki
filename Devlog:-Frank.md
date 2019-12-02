@@ -101,3 +101,10 @@ Next week, I will continue my 3D modeling journey and craft more items for art-p
 I think apart from the fact that I might have spent too much time on the details of the guns, the project is progressing like never before. We have to keep up and we are fine.  
 **did anything surprise you in the past week**  
 Yes, gosh, I think the guns I made are beyond my imagination. I want to 3D print them since they look so nice to me. Hopefully, it will look good to our players as well.   
+# **Week13**
+**what tasks did you complete over this past week?**  
+I was working on fireball assets, lighting in-game, and level textures. We have a nicely organized to-do list on Slack, I found it very handy.  
+**what are you aiming to do next? why?**  
+I'm aiming to finish texturing the health pack, etc, since I've done UV maps and stuff, which gives me a productivity advantage over the other members. (so that I'm suitable for the job)  
+**how do you feel about progress on the project? has it been slow or fast? why or why not?**  
+It's been a rather normal week. Things are on track. The game should be 90% ready by next week! To define 90%, I meant all the functionalities and art-passes done, only tunning left!  
