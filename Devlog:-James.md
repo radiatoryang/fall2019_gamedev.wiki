@@ -1,3 +1,11 @@
+week13:<br>
+what tasks did you complete over this past week?<br>
+I did the stairs model and pro built the basement level prefab.<br><br>
+what are you aiming to do next? why?<br>
+Modelling!! Cause we have little done.<br><br>
+how do you feel about progress on the project? has it been slow or fast? why or why not?<br>
+Pretty good, the game is basically playable, I guess it is because we scoped it right.<br><br>
+***
 week12:<br>
 what tasks did you complete over this past week<br>
 This past week I studied how to do a cut scene with timeline and cinemachine and put together a rough opening cut scene.<br><br>
