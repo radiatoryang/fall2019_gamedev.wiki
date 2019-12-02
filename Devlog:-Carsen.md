@@ -86,3 +86,7 @@ Still feeling alright about the project, however we will probably be scaling dow
 # Week 12: Final Check-In 3
 
 I finally finished the grayboxing and basic functionality of our first ending, so now you can walk through the game and get narration and everything up until that point. The more specific scripted elements of the first ending are still needed, and will probably be my next focus so we can have at least one ending as fully implemented as possible. It took awhile to get the endless hallway spawning working properly, but despite a couple small inconsistencies with how the rooms fit together, it works pretty well!
+
+# Week 13: Final Check-In 4
+
+This week, I completed most of the scripted events in the endless hallway ending, and their triggers. I also started experimenting a bit with lighting and some post-processing since I was getting a little tired of the dark lighting-less office! I also got a few textures in as well. I feel like we might have to scale back a bit from the two big endings we had planned, and maybe just do this one big ending and some smaller ones, just due to how time constraints work. Next, I've got one more part to do to get the ending fully scripted, then I will probably look to making a model or two for the game, implementing some more textures, and some more small endings that don't require as much work.
