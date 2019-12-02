@@ -27,9 +27,41 @@ your homework assignments will be listed below here...
 ***
 
 # FINAL PROJECT: clone a game
-- more details will be provided later
 - everyone must make at least 1 Maya model, and code at least 1 system
-- probably need: start screen, instructions, and end screen / restart prompt?
+- consider adding: start screen, instructions, controls screen, end screen / restart prompt?
+
+## Final deliverable, due Dec 18
+- one per group: an itch.io page
+    - working WebGL player
+    - 1 paragraph text description: what is this, how much of the game did you clone, etc.
+    - 3+ screenshots (upload to game page + embed in page description)
+- one per person: process documentation (Slack DM to Robert)
+    - a screenshot of the Maya model you made
+    - a GitHub link to the C# script you wrote for the project
+        - the script needs to be mostly your work and/or substantially modified by you... DO NOT COPY & PASTE SOMEONE ELSE'S CODE AND SAY YOU WROTE IT
+    - 150 words that summarize all your contributions to the project
+- one per person: brief peer reviews (Slack DM to Robert)
+    - write 1 sentence about each of your group member's ability to collaborate / cooperate... this will not be shared with them, but I will factor it into their final grade
+
+## Week 14, Final milestone 6, due Dec 9
+
+### cut any systems or features that you haven't prototyped... SCOPE DOWN!
+
+### fix bugs and finish-up existing content... tie up loose ends, don't create more loose ends
+
+### devlog 14 (last devlog!!!)
+- what are you aiming to do next?
+- we are nearing the end... does the project feel finished? do you see the finish line in sight? why or why not?
+- if you had to redo this project, what is one thing you would've done differently?
+
+***
+link to (1) a PULL REQUEST you made for your branch between Dec 4-9, (2) your last devlog
+***
+
+
+
+
+
 
 ## Week 13, Final milestone 5, due Dec 2
 
