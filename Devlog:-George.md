@@ -75,5 +75,12 @@ Didn't code much this week spent time modeling assets for the level. Having a ha
 
 Added all the models for the level that I made in Maya and starting doing the layout. Excited for the break because I feel like it will make the rest of the work easier. I have to make animations and script triggers to start them this week. Feeling pretty good about getting it all done. None of the things I'm tasked with doing this week are that difficult or complicated. Very excited to sleep enough to do them well. 
 
+# Devlog 13 
+
+I reworked some of the models this week and reimported them. Had a hard time figuring out how to do the layout mostly because getting the timing for when things came into view given the draw distance, and then just dropping things in the void of space with no reference made it harder. I landed on a two pronged approach where I timestamped every major event in a recording of the level we're cloning and placed planes in the scene equally distanced and sized as markers. 
+
+I definitely have to finish having everything laid out by tuesday evening and the events in the level scripted by saturday.
+I have solid plan for doing that and am not too worried. Also need to start thinking about remaking the skybox.   
+
 
 
