@@ -1,3 +1,12 @@
+# Devlog 14: December 9, 2019
+
+* **what are you aiming to do next?**
+
+* **we are nearing the end... does the project feel finished? do you see the finish line in sight? why or why not?**
+
+* **if you had to redo this project, what is one thing you would've done differently?**
+
+
 # Devlog 13: December 2, 2019
 
 * **what tasks did you complete over this past week?**
