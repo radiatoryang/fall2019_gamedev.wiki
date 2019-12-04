@@ -108,7 +108,7 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 
 James:
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James <br>
-https://github.com/Adamaximum/TheStanleyParableClone/pull/28 // it's lianna's request, but she merged mine and Adam's so I just need to merge the master to mine.<br>
+https://github.com/Adamaximum/TheStanleyParableClone/pull/28 // it's lianna's request, but they merged mine and Adam's so I just need to merge the master to mine.<br>
 
 Carsen:
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen //
