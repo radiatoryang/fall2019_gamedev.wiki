@@ -110,7 +110,7 @@ I'm aiming to finish texturing the health pack, etc, since I've done UV maps and
 It's been a rather normal week. Things are on track. The game should be 90% ready by next week! To define 90%, I meant all the functionalities and art-passes done, only tunning left!  
 # **Week14**
 **what tasks did you complete over this past week?**  
-Finished the touch-up and applied the texture. I've also helped to resolve the collider leftovers after the separation of the level model into pieces.
+Finished the touch-up and applied the texture. I've also helped to resolve the collider leftovers after the separation of the level model into pieces.  
 **what are you aiming to do next? why?**  
 We as a group are trying to get the first WebGL version built. I will help with whatever needed basically.  
 **how do you feel about progress on the project? has it been slow or fast? why or why not?**  
