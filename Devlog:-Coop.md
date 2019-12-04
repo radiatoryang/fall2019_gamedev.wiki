@@ -1,3 +1,11 @@
+# Week14_12.7
+1. **what are you aiming to do next?**
+I will try to tune the game. The model and lighting are still kind of off.
+2. **we are nearing the end... does the project feel finished? do you see the finish line in sight? why or why not?**
+Yes, it does. Although the lights don't look like the original one, we have tried. We may need to change the graphics a little bit. 
+3. **if you had to redo this project, what is one thing you would've done differently?**
+Definitely the model stuff. They were much difficult then we thought. They are complex and buggy.
+
 # Week13_12.1
 1. **what tasks did you complete over this past week?**
 Merge Everything!!!!!!
