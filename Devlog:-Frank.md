@@ -108,3 +108,10 @@ I was working on fireball assets, lighting in-game, and level textures. We have 
 I'm aiming to finish texturing the health pack, etc, since I've done UV maps and stuff, which gives me a productivity advantage over the other members. (so that I'm suitable for the job)  
 **how do you feel about progress on the project? has it been slow or fast? why or why not?**  
 It's been a rather normal week. Things are on track. The game should be 90% ready by next week! To define 90%, I meant all the functionalities and art-passes done, only tunning left!  
+# **Week14**
+**what tasks did you complete over this past week?**  
+Finished the touch-up and applied the texture. I've also helped to resolve the collider leftovers after the separation of the level model into pieces.
+**what are you aiming to do next? why?**  
+We as a group are trying to get the first WebGL version built. I will help with whatever needed basically.  
+**how do you feel about progress on the project? has it been slow or fast? why or why not?**  
+The game is pretty much finished I would say. But, at the same time, it seems there are a lot of small details being ignored. I can't tell which things are ignored but just feeling like it. Maybe it's better phrased to say "I'm anxious."  
