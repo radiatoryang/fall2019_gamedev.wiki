@@ -117,6 +117,10 @@ https://github.com/carsendecker/Stanley-Parable-Remake/pull/19
 Cooper: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop
 https://github.com/ASYelsub/DoomClone/tree/Cooper-develop
 
+Leo: https://github.com/mickeytorres/StarFox_GameDev/tree/leo-develop<br>
+https://github.com/mickeytorres/StarFox_GameDev/pull/42
+
+
 ## Week 12, Final milestone 4, due Nov 25
 
 ### no class on Weds, Nov 27
