@@ -120,6 +120,7 @@ https://github.com/ASYelsub/DoomClone/tree/Cooper-develop
 Leo: https://github.com/mickeytorres/StarFox_GameDev/tree/leo-develop<br>
 https://github.com/mickeytorres/StarFox_GameDev/pull/42
 
+Mickey: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey  // https://github.com/mickeytorres/StarFox_GameDev/pull/47
 
 ## Week 12, Final milestone 4, due Nov 25
 
@@ -178,6 +179,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo
 
 Ginele: https://github.com/ASYelsub/DoomClone/pull/34
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
+
+Mickey: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey // https://github.com/mickeytorres/StarFox_GameDev/pull/39
         
 
 
