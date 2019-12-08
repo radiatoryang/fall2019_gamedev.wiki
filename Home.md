@@ -58,7 +58,8 @@ your homework assignments will be listed below here...
 link to (1) a PULL REQUEST you made for your branch between Dec 4-9, (2) your last devlog
 ***
 
-
+Frank: https://github.com/ASYelsub/DoomClone/pull/58
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
 
 
