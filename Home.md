@@ -82,6 +82,10 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
 Lianna: 
 https://github.com/Adamaximum/TheStanleyParableClone/pull/30
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
+
+Cooper:
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Coop   //
+https://github.com/ASYelsub/DoomClone/commits/Cooper-develop
       
 
 ## Week 13, Final milestone 5, due Dec 2
