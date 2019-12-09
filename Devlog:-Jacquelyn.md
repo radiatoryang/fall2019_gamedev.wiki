@@ -145,3 +145,13 @@ what are you aiming to do next? why?
 I'm going to work with my group members and find a correct way to make the textures and UV maps of these models and attach them to these models. I will also try to make models in the second ending which are more challenging.
 how do you feel about progress on the project? has it been slow or fast? why or why not?
 I feel this project is doing good since our gameplay systems are okay however my modeling speed is not fast enough to do more endings so I will focus on the first two endings.
+
+#devlog 14
+what are you aiming to do next?
+I'm aiming to double check the narration and subtitles system to make sure it works for every trigger, and I will finish doing the uv maps and models, add colliders to every model and put them in the right place.
+
+we are nearing the end... does the project feel finished? do you see the finish line in sight? why or why not?
+It feels finished as we expected. We chose an ending that we wanted to make and we focused on making it better. We almost finished every function in this ending and don't cut anything so I can see the finish line.
+
+if you had to redo this project, what is one thing you would've done differently?
+I may paint the uv map more carefully. Also, I will talk to my group members about the code they've written since my group member and I build two different systems in a same script, it makes me feel a little bit difficult to write code this week. However, my group members are very helpful and explain the code inside the script which is really helpful. As a result, the system is well done and I think we can finish in time.
