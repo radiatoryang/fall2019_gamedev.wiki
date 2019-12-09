@@ -90,3 +90,7 @@ I finally finished the grayboxing and basic functionality of our first ending, s
 # Week 13: Final Check-In 4
 
 This week, I completed most of the scripted events in the endless hallway ending, and their triggers. I also started experimenting a bit with lighting and some post-processing since I was getting a little tired of the dark lighting-less office! I also got a few textures in as well. I feel like we might have to scale back a bit from the two big endings we had planned, and maybe just do this one big ending and some smaller ones, just due to how time constraints work. Next, I've got one more part to do to get the ending fully scripted, then I will probably look to making a model or two for the game, implementing some more textures, and some more small endings that don't require as much work.
+
+# Week 14: Final Final Check-In Final Real
+
+Next, I'll be aiming to get my model stuff done, as well as the remaining texturing and lighting needed. Also, very importantly, I need to record the narration voice lines! I feel like the project is looking good, I think the look of the game is getting decently close to the original. Unfortunately, we had to cut a lot of the content that we had planned on at the beginning, but that's game dev I guess! If I were to redo this, I think a better organization system for pushing changes might have helped, since we only have one main scene that everyone is trying to access, it gets complicated and a lot of merge conflicts show up due to us not fully communicating when everyone is working in the main scene.
