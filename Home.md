@@ -61,8 +61,8 @@ link to (1) a PULL REQUEST you made for your branch between Dec 4-9, (2) your la
 Frank: https://github.com/ASYelsub/DoomClone/pull/58
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 
-
-
+Jacquelyn: https://github.com/carsendecker/Stanley-Parable-Remake/pull/26
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
 ## Week 13, Final milestone 5, due Dec 2
 
