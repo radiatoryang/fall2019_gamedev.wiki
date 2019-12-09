@@ -78,6 +78,10 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 
 George: https://github.com/mickeytorres/StarFox_GameDev/pull/54 //
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
+
+Lianna: 
+https://github.com/Adamaximum/TheStanleyParableClone/pull/30
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Lianna
       
 
 ## Week 13, Final milestone 5, due Dec 2
