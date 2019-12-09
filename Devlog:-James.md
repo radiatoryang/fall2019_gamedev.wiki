@@ -1,3 +1,13 @@
+week14:<br>
+what are you aiming to do next?<br>
+work together to make the transition between intro cut scene to game and also tweak the cut scene.<br>
+I also need to work on more modeling and most importantly the humanoid model.<br>
+We are not aiming to do a very detailed one but I'm still a little worried about the animation, cause last time when we learned that in class I couldn't get the models to work.<br><br>
+we are nearing the end... does the project feel finished? do you see the finish line in sight? why or why not?<br>
+I do see the finish line, the game is basically playable but still needs a lot of models, and if there is time more detailed textures. <br><br>
+if you had to redo this project, what is one thing you would've done differently?<br>
+One thing I would've done differently is maybe to cut down an ending and focus on only one ending. I am happy that we have two implemented but if there is only one maybe we can push to make the game more exact to the original one.<br><br>
+***
 week13:<br>
 what tasks did you complete over this past week?<br>
 I did the stairs model and pro built the basement level prefab.<br><br>
