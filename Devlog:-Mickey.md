@@ -1,3 +1,9 @@
+Last week, oh geez. <br> 
+
+I worked mainly on more texturing this week, and I went to look at the health manager script yesterday but I'm a bit confused about which I should be using, so I'm trying to figure out how to get everything into just one of them instead of having two confusingly in the Enemy Scripts folder. I'm working on modeling one final enemy type and then I'll be texturing that and it should be done by tomorrow night. For the texturing I just uploaded them as .png files into their own folder in Assets, so that George could slap them onto their corresponding things. If they don't look exactly right or even good I'll just fix things up, no problem.  
+
+***
+
 Another week closer to the final due date...<br> 
 
 I didn't get to work on much over the break due to some personal stuff. But! I got some texturing started and mainly focused on that when I had time to work. I spent a lot of time looking more into coroutines for figuring out how to space the turret's bullets, but realized I could do the same thing with an InvokeRepeating which is less of a headache for me. I'm going to start modeling the butterfly enemy and the turret, and then people are sending me UV maps to texture. 
