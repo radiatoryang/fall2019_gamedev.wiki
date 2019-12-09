@@ -1,3 +1,11 @@
+# 2019-12-8
+what are you aiming to do next?
+ - Finish the texture and the sound of the door and BGM
+we are nearing the end... does the project feel finished? do you see the finish line in sight? why or why not?
+ - Yes, it is almost done with all the essential things. We are now just polishing the game.
+if you had to redo this project, what is one thing you would've done differently?
+ - I would probably try doing the door using raycast or a different auto close trigger
+
 # 2019-12-1
 what tasks did you complete over this past week?
  - I finished the UV map for some other models and I also put the doors into the main game scene
