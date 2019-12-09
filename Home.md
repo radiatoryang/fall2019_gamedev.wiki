@@ -67,6 +67,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 Adam: https://github.com/Adamaximum/TheStanleyParableClone/pull/31
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
 
+Sammy: https://github.com/mickeytorres/StarFox_GameDev/pull/55
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Sammy
+
 ## Week 13, Final milestone 5, due Dec 2
 
 ### finalize core gameplay systems
