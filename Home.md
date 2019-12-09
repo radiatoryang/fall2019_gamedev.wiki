@@ -89,6 +89,9 @@ https://github.com/ASYelsub/DoomClone/commits/Cooper-develop
 
 Carsen: https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Carsen //
 https://github.com/carsendecker/Stanley-Parable-Remake/pull/25
+
+Ivory: https://github.com/carsendecker/Stanley-Parable-Remake/pull/24
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
       
 
 ## Week 13, Final milestone 5, due Dec 2
