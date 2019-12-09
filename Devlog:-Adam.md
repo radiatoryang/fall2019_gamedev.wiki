@@ -2,10 +2,15 @@
 
 * **what are you aiming to do next?**
 
+I intend to do some last bug tests, as well as wrap up things that aren't yet finished, like voice acting and certain cutscenes.
+
 * **we are nearing the end... does the project feel finished? do you see the finish line in sight? why or why not?**
+
+It does feel like it is nearing the goal my group set out to accomplish at the beginning of the project, so yes, it does feel somewhat finished. Although I wish we could have done more, I am happy with what we have and believe that we will be able to finish at a level we are all happy with.
 
 * **if you had to redo this project, what is one thing you would've done differently?**
 
+I probably should have made better attempts to map out the playspace of the game, so I could've avoided having to re-adjust everything partway through like I did earlier in the project.
 
 # Devlog 13: December 2, 2019
 
