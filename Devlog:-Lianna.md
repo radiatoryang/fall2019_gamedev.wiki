@@ -108,3 +108,12 @@ For this devlog, you can choose:
      It's model and texture crunch time, boyz. The code and implementation is all done. Not sure how to fix the sticky walls thing, so we might just have to leave that in. But the first thing I'm doing next is the full elevator model.
 * How do you feel about progress on the project? Has it been slow or fast? Why or why not?
      I feel like it's been going slow on my end. Haven't been able to get as much done as I would like due to other obligations and trying to complete projects/assignments due earlier than this. So we're a little behind now. We just gotta start getting the models and textures done to fill out the presentation side of things.
+
+
+**Week 14: Devlog 14 (Final, Week 6)** : 
+* What are you aiming to do next?
+     We're gonna be working only on the models and textures at this point. All the gameplay is done, and we only have to work on presentation as well as the final merge into one. 
+* We are nearing the end... does the project feel finished? Do you see the finish line in sight? Why or why not?
+     The project is definitely not finished. The blocking is pretty much done but there's a lot of other stuff to fill in in terms of looks. The finish line is a bit farther than I would like it to be, but I think it's in sight. We started out strong but things slowed down, especially now that we've all been bogged down with finals and other projects. 
+* If you had to redo this project, what is one thing you would've done differently?
+     I think I would've liked to try to redo the original game rather than the mod. It would be even harder but a change in scenery seems nice at this point. But if I had to do the mod again, I would've perhaps shifted the focus to models earlier for at least one of us. There was an unprecedented amount of models to be included, and I underestimated how hard it is to do nice textures. 
