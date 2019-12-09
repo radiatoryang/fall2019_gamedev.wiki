@@ -112,3 +112,12 @@ what are you aiming to do next? why?
 I'm going to work on how the enemies react when the player comes into contact with them (changing sprites when they are walking, or when the player is in certain distance form them. I'm doing this to meet system requirements, and it's also interesting to see how doom uses 2D sprites that you have to interact with and shoot at in a 3d game.
 how do you feel about progress on the project? has it been slow or fast? why or why not?
 I'm more confident about the progress of the project. However in the past few weeks it's been somewhat slow due to approaching final exams and projects we all have to do and not knowing exactly what needs to be done to finish up the game. 
+
+Week 14 
+what are you aiming to do next?
+I'm aiming to tweak the the animation of the enemies. This mostly has to do with how the enemy behavior is coded  which also needs to be fixed. After that I'll do the end of the game (pressing button to end the mission). 
+ 
+we are nearing the end... does the project feel finished? do you see the finish line in sight? why or why not?
+The project feels finished since the only thing that needs to be done is a bit more texturing, fixing the enemy behavior, and animations. The mechanics for the game are functioning (shooting, killing enemies, changing weapons, etc). 
+if you had to redo this project, what is one thing you would've done differently?
+I most likely would've planned my time a bit better. Also come up with a consistent system to know what everyone is going to do for the week. I felt that a lot of times the communication got mixed up and we wouldn't know who was doing what. However, we managed to fix that. 
