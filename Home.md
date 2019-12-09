@@ -37,6 +37,7 @@ your homework assignments will be listed below here...
     - 3+ screenshots (upload to game page + embed in page description)
 - one per person: process documentation (Slack DM to Robert)
     - a screenshot of the Maya model you made
+        - turn on wireframe overlay in maya
     - a GitHub link to the C# script you wrote for the project
         - the script needs to be mostly your work and/or substantially modified by you... DO NOT COPY & PASTE SOMEONE ELSE'S CODE AND SAY YOU WROTE IT
     - 150 words that summarize all your contributions to the project
