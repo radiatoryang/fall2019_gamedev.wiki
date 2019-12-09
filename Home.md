@@ -96,6 +96,8 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ivory
 
 James: https://github.com/Adamaximum/TheStanleyParableClone/pull/31 // worked on modeling last week, so didn't make changes to Unity files. This is Adam's pull request, he was fixing bugs.
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
+
+Mickey: https://github.com/mickeytorres/StarFox_GameDev/pull/57 //https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
       
 
 ## Week 13, Final milestone 5, due Dec 2
