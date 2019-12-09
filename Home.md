@@ -76,6 +76,10 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Abigail
 Ginele: https://github.com/ASYelsub/DoomClone/pull/64
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Ginele
 
+George: https://github.com/mickeytorres/StarFox_GameDev/pull/54 //
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-George
+      
+
 ## Week 13, Final milestone 5, due Dec 2
 
 ### finalize core gameplay systems
