@@ -82,5 +82,12 @@ I reworked some of the models this week and reimported them. Had a hard time fig
 I definitely have to finish having everything laid out by tuesday evening and the events in the level scripted by saturday.
 I have solid plan for doing that and am not too worried. Also need to start thinking about remaking the skybox.   
 
+#Devlog 14
+
+I'd like to put put some finishing touches on the game, like getting the track for the level in, putting the right colors in for the health and energy bar, some extra movement flair for the level objects, and dust particle effects. But, my priority is getting the level finished I'm about 2/3rd of the way though that and should have it in before then end of lab today. 
+
+In terms of not whether or not I feel like the project is finished the answer is no. But I do feel like we'll absolutely hit our goals by the date of delivery. Whether or not that'll FEEL finished is a different story, I doubt I'd feel that way unless we had finished a 1:1 clone of the original game even though I KNOW that wouldn't have been possible for us given the time we had to do this project. I'm still proud of what we do have, Star Fox 64 was something put dozens of hours into as a kid and remaking it now was a pretty sentimental and nostalgic experience, and tbh I wish I would have tried it sooner. 
+
+If I had to this all over again I wouldn't have changed anything. I made a lot of mistakes and had to redo a few things but learned a fuck ton in the process. I'm much more comfortable with Maya and version control because of the constant edits and throwing stuff out and redoing them. My ability to prototype things using C# is also much improved so I'm actually p happy with how things went.
 
 
