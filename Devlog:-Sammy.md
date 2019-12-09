@@ -1,3 +1,18 @@
+# Week 14 - Final Project Milestone 6
+
+_1. What are you aiming to do next?_
+
+Wrap up audio design. Polish up UI and model a new player character (our player ship was a highly functional prototype, but it wasn’t an actual Maya model, so it’s time to turn it into one!). Make the new SkyBox (again, our previous SkyBox was a highly functional prototype, but time to make a real one!)
+
+_2. We are nearing the end… Does the project feel finished? Do you see the finish line in sight? Why or why not?_
+
+This project doesn’t feel finished, partially because we wanted to do the boss, but we cut it. But in terms of removing the boss fight, the project feels close to finished, but it’s disappointing that we had to scope down. At this point, a lot of the changes to be made feel more “cosmetic”--replacing things that already work in their jobs with something better. 
+
+_3. If you had to redo this project, what is one thing you would've done differently?_
+
+Ah, jeez, use a state machine for the shooting instead of writing the pure spaghetti code that I did. Probably also started working on the audio earlier as well. It was frustrating this past weekend trying to figure out how to make some of the sounds that come up in Star Fox (like lasers, and weird, specific
+
+
 # Week 13 - Final Project Milestone 5
 
 _1. What tasks did you complete over this past week?_
