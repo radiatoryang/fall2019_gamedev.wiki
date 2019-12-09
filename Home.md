@@ -64,6 +64,9 @@ https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Frank
 Jacquelyn: https://github.com/carsendecker/Stanley-Parable-Remake/pull/26
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Jacquelyn
 
+Adam: https://github.com/Adamaximum/TheStanleyParableClone/pull/31
+https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Adam
+
 ## Week 13, Final milestone 5, due Dec 2
 
 ### finalize core gameplay systems
