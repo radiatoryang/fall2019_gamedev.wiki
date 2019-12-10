@@ -98,7 +98,9 @@ James: https://github.com/Adamaximum/TheStanleyParableClone/pull/31 // worked on
 https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-James
 
 Mickey: https://github.com/mickeytorres/StarFox_GameDev/pull/57 //https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Mickey
-      
+
+Leo: https://github.com/mickeytorres/StarFox_GameDev/pull/53<br>
+//https://github.com/radiatoryang/fall2019_gamedev/wiki/Devlog:-Leo
 
 ## Week 13, Final milestone 5, due Dec 2
 
