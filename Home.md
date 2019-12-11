@@ -31,7 +31,7 @@ your homework assignments will be listed below here...
 - consider adding: start screen, instructions, controls screen, end screen / restart prompt?
 
 ## Final deliverable, due Dec 18
-- one per group: an itch.io page
+- one per group: an itch.io page, [submit to this itch.io jam before it closes](https://itch.io/jam/fall-2019-intermediate-game-dev-002)
     - working WebGL player
     - 1 paragraph text description: what is this, how much of the game did you clone, etc.
     - 3+ screenshots (upload to game page + embed in page description)
